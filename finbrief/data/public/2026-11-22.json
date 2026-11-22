@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-22",
+  "timestamp": "2026-11-22T02:26:35.267Z",
+  "newsCount": 45,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 10,
+    "rating": "extreme fear",
+    "timestamp": "2026-11-20T23:59:52+00:00"
+  },
+  "oneWayIndex": {
+    "score": 59,
+    "direction": "bear",
+    "label": "Moderate Trend",
+    "components": {
+      "adx": 30,
+      "maAlignment": 67,
+      "rsiTrend": 40,
+      "bbWidth": 100,
+      "vix": 90,
+      "volume": 40,
+      "fearGreed": 90
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "Middle East Tensions Escalate Following Multiple Naval and Air Incidents",
+        "summary": "Reports confirm Iran's claims of striking U.S. radars in Bahrain, with Saudi Arabia intercepting missiles, while separate incidents involve two tanker attacks near Oman and a vessel hit by a mine east of Hormuz. These events mark a significant broadening of direct conflict actions within the critical Middle East region, threatening key energy infrastructure. The immediate consequence is a heightened geopolitical risk premium for energy markets and global trade routes, raising the specter of supply disruptions.",
+        "sentiment": "bear",
+        "reason": "Increased regional conflict risk warrants defensive positioning in energy-sensitive sectors and a flight to safety in sovereign bonds."
+      },
+      {
+        "title": "Tech Sector Rout Intensifies as Nvidia Suffers Longest Losing Streak Since 2008",
+        "summary": "Nvidia stock plunged 14%, marking its longest weekly losing streak since the 2008 financial crisis, leading a broader global stocks rout where Treasury yields fell. This sharp correction in a bellwether stock signals a significant reassessment of high-growth technology valuations. Investors are likely rotating out of speculative growth assets into more defensive positions, anticipating sustained pressure on tech sector earnings.",
+        "sentiment": "bear",
+        "reason": "A shift from growth to value and defensive equities is underway, indicating caution for broad technology sector exposure."
+      },
+      {
+        "title": "China AI Stocks Lose $1.7 Trillion Amid Deepening Tech Sell-off",
+        "summary": "Chinese AI stocks experienced a massive $1.7 trillion evaporation in value as the technology sell-off intensified. This substantial capital destruction highlights both global tech market contagion and specific regulatory/economic headwinds facing China's technology sector. The event signals persistent risks in Chinese growth equities, prompting a re-evaluation of market access and growth assumptions for the region.",
+        "sentiment": "bear",
+        "reason": "Prudence dictates reduced exposure to speculative Chinese technology stocks, given ongoing valuation corrections and regulatory uncertainty."
+      },
+      {
+        "title": "US Housing Market Shifts as Record Low Sales Empower Buyers",
+        "summary": "U.S. home sales have fallen to a record low, giving buyers unprecedented leverage as they \"are out for blood\" in negotiations. This reflects the sustained impact of higher interest rates on affordability and buyer demand, fundamentally altering market dynamics. Expect continued price softness in residential real estate and a prolonged period of suppressed transaction volumes, impacting related financial sectors.",
+        "sentiment": "bear",
+        "reason": "Declining transaction volumes and potential price drops in housing indicate headwinds for real estate investment trusts (REITs) and mortgage-related financial institutions."
+      },
+      {
+        "title": "AI Valuations Face Reality Check After Anthropic IPO Stumble",
+        "summary": "Anthropic's record IPO coincided with Wall Street's worst tech week since 2020, followed by an immediate stumble post-debut that delivered a reality check for the broader AI trade. This trend suggests investors are increasingly differentiating between genuine AI potential and inflated valuations, especially in nascent public offerings. Expect continued pressure on high-multiple AI companies and a more discerning approach to new technology investments.",
+        "sentiment": "bear",
+        "reason": "Reassess valuations of high-growth AI and technology stocks, anticipating further consolidation and a focus on profitability over pure potential."
+      },
+      {
+        "title": "EU Proposes Digital Tax to Fund Budget Amid Member State Divisions",
+        "summary": "The EU budget chief has proposed a significant €40 billion budget cut and a new digital tax plan, aimed at funding the bloc's budget amidst existing member state divisions. This initiative signals Europe's intent to extract more revenue from the highly profitable digital sector, potentially impacting major technology companies. Companies with significant European digital revenues face new compliance burdens and potential margin compression, prompting re-evaluation of regional operating models.",
+        "sentiment": "bear",
+        "reason": "Large cap technology companies with significant European exposure face new tax liabilities, impacting earnings forecasts and valuation multiples."
+      },
+      {
+        "title": "Goldman Sachs Upgrades China H-Shares on Improved Earnings Outlook",
+        "summary": "Goldman Sachs upgraded China H-shares, citing a faster earnings growth outlook for Chinese companies. This bullish call offers a contrarian perspective amidst broader market negativity regarding Chinese equities and economic slowdown concerns. The upgrade suggests potential selective opportunities for investors willing to look beyond prevailing sentiment, particularly in sectors demonstrating resilient earnings.",
+        "sentiment": "bull",
+        "reason": "Reconsider selective long positions in China H-shares, focusing on companies with demonstrated earnings growth potential despite macro headwinds."
+      },
+      {
+        "title": "Value Stocks Outperform as AI-Driven Bull Market Rolls Over",
+        "summary": "Stocks previously considered \"most hated\" are now outperforming as the AI-driven bull market appears to be rolling over. This indicates a broader sector rotation, moving capital away from speculative growth and towards value-oriented or more defensive industries. Investors should rebalance portfolios to favor companies with strong cash flows, stable dividends, and reasonable valuations, anticipating a prolonged period of higher rates.",
+        "sentiment": "neutral",
+        "reason": "Reallocate capital towards value, industrials, and defensive sectors, reducing exposure to high-beta technology and growth segments."
+      },
+      {
+        "title": "Nvidia CEO to Testify Before Senate Banking Panel on AI Oversight",
+        "summary": "Nvidia CEO Jensen Huang is scheduled to testify publicly before the Senate banking panel, addressing questions about AI oversight. This signals increasing regulatory scrutiny on the artificial intelligence sector, particularly concerning market dominance and ethical implications. The testimony could foreshadow future legislative efforts impacting AI development, data usage, and the competitive landscape for chipmakers.",
+        "sentiment": "bear",
+        "reason": "Increased regulatory and antitrust risk for the semiconductor and artificial intelligence sectors warrants caution for long-term growth projections."
+      },
+      {
+        "title": "Russian Cargo Ship Ablaze in Baltic Sea After Drone Strike",
+        "summary": "A Russian cargo ship caught fire in the Baltic Sea after reportedly being struck by a drone, leading to the evacuation of its crew. This incident represents an escalation of conflict in a vital European waterway, increasing the risk to commercial shipping and regional stability. Maritime insurance premiums could rise, and supply chains dependent on Baltic Sea routes face increased disruption potential.",
+        "sentiment": "bear",
+        "reason": "Higher geopolitical risk in the Baltic region impacts shipping and logistics sectors, potentially driving up costs and reducing efficiency."
+      }
+    ],
+    "keywords": [
+      "#GeopoliticalRisk",
+      "#TechCorrection",
+      "#InterestRateImpact"
+    ],
+    "marketSentiment": "Global equity markets are re-pricing growth assets amid geopolitical flare-ups and sustained higher interest rates."
+  }
+}

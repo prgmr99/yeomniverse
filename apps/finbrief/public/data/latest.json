@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-21",
-  "timestamp": "2026-11-21T03:19:23.369Z",
-  "newsCount": 50,
+  "date": "2026-11-22",
+  "timestamp": "2026-11-22T02:26:35.267Z",
+  "newsCount": 45,
   "outputLanguage": "en",
   "fearGreedIndex": {
     "score": 10,
@@ -25,71 +25,71 @@
   "analysis": {
     "topNews": [
       {
-        "title": "Fed Official Suggests September Rate Hike Insufficient for Inflation",
-        "summary": "Federal Reserve Governor Cook stated the recent September rate hike is likely insufficient to effectively curb persistent price pressures. This indicates a more hawkish Fed stance than currently priced, suggesting further tightening or prolonged higher rates. Consequently, investors face a challenging environment for growth assets as the cost of capital remains elevated.",
+        "title": "Middle East Tensions Escalate Following Multiple Naval and Air Incidents",
+        "summary": "Reports confirm Iran's claims of striking U.S. radars in Bahrain, with Saudi Arabia intercepting missiles, while separate incidents involve two tanker attacks near Oman and a vessel hit by a mine east of Hormuz. These events mark a significant broadening of direct conflict actions within the critical Middle East region, threatening key energy infrastructure. The immediate consequence is a heightened geopolitical risk premium for energy markets and global trade routes, raising the specter of supply disruptions.",
         "sentiment": "bear",
-        "reason": "Continued hawkish Fed rhetoric implies higher rates for longer, negatively impacting equity valuations and fixed income duration."
+        "reason": "Increased regional conflict risk warrants defensive positioning in energy-sensitive sectors and a flight to safety in sovereign bonds."
       },
       {
-        "title": "Nvidia Suffers Longest Weekly Losing Streak Since 2008",
-        "summary": "Nvidia shares plunged 14%, marking their longest weekly decline since the 2008 financial crisis. This significant drawdown signals a potential peak or cooling for the high-flying AI chip sector. The performance of this bellwether will dictate near-term sentiment for broader technology and growth equities.",
+        "title": "Tech Sector Rout Intensifies as Nvidia Suffers Longest Losing Streak Since 2008",
+        "summary": "Nvidia stock plunged 14%, marking its longest weekly losing streak since the 2008 financial crisis, leading a broader global stocks rout where Treasury yields fell. This sharp correction in a bellwether stock signals a significant reassessment of high-growth technology valuations. Investors are likely rotating out of speculative growth assets into more defensive positions, anticipating sustained pressure on tech sector earnings.",
         "sentiment": "bear",
-        "reason": "Nvidia's extended decline indicates significant capital rotation out of AI and growth stocks, pressuring the broader technology sector."
+        "reason": "A shift from growth to value and defensive equities is underway, indicating caution for broad technology sector exposure."
       },
       {
-        "title": "Major Indices Enter Correction as AI Rout Broadens",
-        "summary": "The S&P 500 and Dow Jones Industrial Average officially entered correction territory, while the Nasdaq Composite erased its 2026 gains. This broad market move reflects expanding investor caution beyond just a few tech names. The shift confirms a defensive posture, favoring capital preservation over aggressive growth bets.",
+        "title": "China AI Stocks Lose $1.7 Trillion Amid Deepening Tech Sell-off",
+        "summary": "Chinese AI stocks experienced a massive $1.7 trillion evaporation in value as the technology sell-off intensified. This substantial capital destruction highlights both global tech market contagion and specific regulatory/economic headwinds facing China's technology sector. The event signals persistent risks in Chinese growth equities, prompting a re-evaluation of market access and growth assumptions for the region.",
         "sentiment": "bear",
-        "reason": "A confirmed market correction signals systemic risk aversion, prompting de-risking across diversified equity portfolios."
+        "reason": "Prudence dictates reduced exposure to speculative Chinese technology stocks, given ongoing valuation corrections and regulatory uncertainty."
       },
       {
-        "title": "Anthropic's Post-Debut Performance Signals AI Valuation Reality Check",
-        "summary": "Anthropic's shares experienced a significant stumble post-debut, indicating a growing skepticism towards elevated AI valuations. This performance suggests a re-evaluation of private and public market AI technology companies. Investors should prepare for more disciplined capital deployment in nascent AI ventures.",
+        "title": "US Housing Market Shifts as Record Low Sales Empower Buyers",
+        "summary": "U.S. home sales have fallen to a record low, giving buyers unprecedented leverage as they \"are out for blood\" in negotiations. This reflects the sustained impact of higher interest rates on affordability and buyer demand, fundamentally altering market dynamics. Expect continued price softness in residential real estate and a prolonged period of suppressed transaction volumes, impacting related financial sectors.",
         "sentiment": "bear",
-        "reason": "The difficulty faced by a prominent AI unicorn suggests reduced appetite and stricter valuation criteria for future AI investments, affecting venture capital and growth equity."
+        "reason": "Declining transaction volumes and potential price drops in housing indicate headwinds for real estate investment trusts (REITs) and mortgage-related financial institutions."
       },
       {
-        "title": "US Investors Shift from AI to Value Amid Tech Rout",
-        "summary": "As the AI technology sector experiences a significant rout, U.S. investors are actively reallocating capital into value stocks. This rotation reflects a defensive shift towards established companies with strong fundamentals and lower growth expectations. The trend suggests sustained demand for less volatile, income-generating assets.",
+        "title": "AI Valuations Face Reality Check After Anthropic IPO Stumble",
+        "summary": "Anthropic's record IPO coincided with Wall Street's worst tech week since 2020, followed by an immediate stumble post-debut that delivered a reality check for the broader AI trade. This trend suggests investors are increasingly differentiating between genuine AI potential and inflated valuations, especially in nascent public offerings. Expect continued pressure on high-multiple AI companies and a more discerning approach to new technology investments.",
         "sentiment": "bear",
-        "reason": "The capital rotation from growth to value implies a re-weighting of equity portfolios towards defensive, dividend-paying companies."
+        "reason": "Reassess valuations of high-growth AI and technology stocks, anticipating further consolidation and a focus on profitability over pure potential."
       },
       {
-        "title": "Nvidia CEO Jensen Huang to Testify Before Senate Panel",
-        "summary": "Nvidia CEO Jensen Huang is scheduled to testify publicly before the Senate banking panel, indicating increased governmental scrutiny on the AI chip industry. This development raises questions about potential regulatory impacts, particularly concerning competition, national security, and supply chain integrity. Policy shifts could influence market access and operational strategies for key technology companies.",
+        "title": "EU Proposes Digital Tax to Fund Budget Amid Member State Divisions",
+        "summary": "The EU budget chief has proposed a significant €40 billion budget cut and a new digital tax plan, aimed at funding the bloc's budget amidst existing member state divisions. This initiative signals Europe's intent to extract more revenue from the highly profitable digital sector, potentially impacting major technology companies. Companies with significant European digital revenues face new compliance burdens and potential margin compression, prompting re-evaluation of regional operating models.",
         "sentiment": "bear",
-        "reason": "Increased regulatory oversight for a dominant chipmaker like Nvidia introduces policy risk, potentially impacting future growth and market structure in the AI sector."
+        "reason": "Large cap technology companies with significant European exposure face new tax liabilities, impacting earnings forecasts and valuation multiples."
       },
       {
-        "title": "US Sanctions Iranian Trustees Handling Oil Revenues",
-        "summary": "The U.S. Treasury sanctioned Iranian 'trustees' involved in collecting oil revenues, intensifying pressure on Iran's energy sector. This action aims to disrupt Iranian oil exports and funding streams, potentially impacting global crude supply. Investors should monitor for any significant shifts in oil prices or geopolitical tensions in the Middle East.",
+        "title": "Goldman Sachs Upgrades China H-Shares on Improved Earnings Outlook",
+        "summary": "Goldman Sachs upgraded China H-shares, citing a faster earnings growth outlook for Chinese companies. This bullish call offers a contrarian perspective amidst broader market negativity regarding Chinese equities and economic slowdown concerns. The upgrade suggests potential selective opportunities for investors willing to look beyond prevailing sentiment, particularly in sectors demonstrating resilient earnings.",
+        "sentiment": "bull",
+        "reason": "Reconsider selective long positions in China H-shares, focusing on companies with demonstrated earnings growth potential despite macro headwinds."
+      },
+      {
+        "title": "Value Stocks Outperform as AI-Driven Bull Market Rolls Over",
+        "summary": "Stocks previously considered \"most hated\" are now outperforming as the AI-driven bull market appears to be rolling over. This indicates a broader sector rotation, moving capital away from speculative growth and towards value-oriented or more defensive industries. Investors should rebalance portfolios to favor companies with strong cash flows, stable dividends, and reasonable valuations, anticipating a prolonged period of higher rates.",
         "sentiment": "neutral",
-        "reason": "Sanctions on Iranian oil revenue channels could tighten global oil supply, leading to higher crude prices and increased inflationary pressures."
+        "reason": "Reallocate capital towards value, industrials, and defensive sectors, reducing exposure to high-beta technology and growth segments."
       },
       {
-        "title": "Data Center Construction Costs Expected to Rise 13%",
-        "summary": "Reports indicate that data center construction costs are projected to increase by 13% in 2026. This significant cost escalation impacts the capital expenditure of cloud computing providers and AI infrastructure developers. Higher buildout expenses could compress margins for hyperscalers and potentially slow expansion plans.",
+        "title": "Nvidia CEO to Testify Before Senate Banking Panel on AI Oversight",
+        "summary": "Nvidia CEO Jensen Huang is scheduled to testify publicly before the Senate banking panel, addressing questions about AI oversight. This signals increasing regulatory scrutiny on the artificial intelligence sector, particularly concerning market dominance and ethical implications. The testimony could foreshadow future legislative efforts impacting AI development, data usage, and the competitive landscape for chipmakers.",
         "sentiment": "bear",
-        "reason": "Rising data center construction costs present an inflationary headwind for cloud providers and AI infrastructure companies, potentially impacting their profitability and expansion."
+        "reason": "Increased regulatory and antitrust risk for the semiconductor and artificial intelligence sectors warrants caution for long-term growth projections."
       },
       {
-        "title": "Nvidia's Accounting Practices Under SEC Scrutiny",
-        "summary": "Sources reveal that Nvidia's accounting practices are under investigation by the U.S. SEC. This regulatory inquiry adds a new layer of uncertainty and potential risk to the company's financial reporting and investor confidence. The outcome could significantly impact Nvidia's share price and corporate governance perceptions.",
+        "title": "Russian Cargo Ship Ablaze in Baltic Sea After Drone Strike",
+        "summary": "A Russian cargo ship caught fire in the Baltic Sea after reportedly being struck by a drone, leading to the evacuation of its crew. This incident represents an escalation of conflict in a vital European waterway, increasing the risk to commercial shipping and regional stability. Maritime insurance premiums could rise, and supply chains dependent on Baltic Sea routes face increased disruption potential.",
         "sentiment": "bear",
-        "reason": "An SEC investigation into Nvidia's accounting introduces significant regulatory and reputational risk, potentially leading to further stock price depreciation for the company."
-      },
-      {
-        "title": "Prediction Markets Dim Stock Outlook for 2026 Amid AI Sell-off",
-        "summary": "Prediction markets show a significantly dimmer outlook for stock performance in 2026, directly linked to the ongoing AI sector sell-off. This shift indicates a broader recalibration of long-term growth expectations across equity markets. Investors should anticipate a more tempered growth environment and adjust multi-year projections accordingly.",
-        "sentiment": "bear",
-        "reason": "Declining long-term stock outlook from prediction markets signals reduced investor confidence in future equity returns, necessitating lower long-term portfolio growth assumptions."
+        "reason": "Higher geopolitical risk in the Baltic region impacts shipping and logistics sectors, potentially driving up costs and reducing efficiency."
       }
     ],
     "keywords": [
-      "#AISelloff",
-      "#MonetaryTightening",
-      "#CapitalRotation"
+      "#GeopoliticalRisk",
+      "#TechCorrection",
+      "#InterestRateImpact"
     ],
-    "marketSentiment": "Equity markets entered correction territory, driven by persistent hawkish Fed rhetoric and a sharp deleveraging in the AI technology sector."
+    "marketSentiment": "Global equity markets are re-pricing growth assets amid geopolitical flare-ups and sustained higher interest rates."
   }
 }
