@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-23",
+  "timestamp": "2026-11-23T02:56:28.838Z",
+  "newsCount": 48,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 10,
+    "rating": "extreme fear",
+    "timestamp": "2026-11-20T23:59:52+00:00"
+  },
+  "oneWayIndex": {
+    "score": 59,
+    "direction": "bear",
+    "label": "Moderate Trend",
+    "components": {
+      "adx": 30,
+      "maAlignment": 67,
+      "rsiTrend": 40,
+      "bbWidth": 100,
+      "vix": 90,
+      "volume": 40,
+      "fearGreed": 90
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "Goldman Sachs: \"Panic Index Extreme, US Stocks Buying Opportunity\"",
+        "summary": "Goldman Sachs indicates its 'panic index' is at extreme levels, suggesting market fear has peaked. Historically, such extreme readings have presented favorable entry points for equity investors. This analysis provides a contrarian signal for capital reallocation into US equities after recent declines.",
+        "sentiment": "bull",
+        "reason": "This directly signals a potential low point for US equities, prompting re-evaluation of long positions in broad market indices and growth sectors."
+      },
+      {
+        "title": "S&P 500 Futures Rebound 2% After Tech Rout",
+        "summary": "S&P 500 futures gained 2%, signaling a strong start to the trading week following a significant tech-led sell-off. This rebound suggests a recovery in investor risk appetite and a potential relief rally. Portfolio managers should observe if this momentum sustains beyond the short trading week.",
+        "sentiment": "bull",
+        "reason": "The strong rebound in S&P 500 futures indicates renewed risk appetite, directly impacting US equity market sentiment and short-term trading strategies."
+      },
+      {
+        "title": "US Futures Bounce; Asia Markets Brace for AI Wipeout",
+        "summary": "US equity futures are higher, suggesting a positive market open, while Asian markets anticipate further declines driven by a perceived 'AI wipeout.' This divergence highlights regional differences in market resilience and exposure to the recent tech sector correction. Capital flows may shift towards the relatively stronger US market.",
+        "sentiment": "neutral",
+        "reason": "This indicates a bifurcated global market outlook, impacting regional equity allocations and potentially favoring US technology stocks over Asian counterparts."
+      },
+      {
+        "title": "Iran Asserts Control Over Hormuz Amid Escalating Regional Strikes",
+        "summary": "Iran reportedly asserts control over the Strait of Hormuz, a critical global shipping choke point for oil. This development follows a series of escalating attacks and heightened tensions in the Gulf region. Such actions significantly increase geopolitical risk, threatening oil supply and driving energy price volatility.",
+        "sentiment": "bear",
+        "reason": "Escalation in Hormuz poses an immediate threat to global oil supply, warranting increased allocation to energy futures and defensive assets."
+      },
+      {
+        "title": "India's RBI Expected to Raise Rates in December, Final Hike in February",
+        "summary": "India's central bank, the RBI, is projected to increase its benchmark interest rate in December, with a final hike anticipated in February. This tightening cycle aims to combat persistent inflationary pressures. The policy action will likely lead to higher borrowing costs, impacting bond yields and corporate earnings.",
+        "sentiment": "bear",
+        "reason": "Anticipated rate hikes by the RBI directly impact Indian sovereign bonds and corporate credit, suggesting caution in fixed income allocation."
+      },
+      {
+        "title": "White House: Stock Market Shock Temporary, AI Revolution Irreversible",
+        "summary": "The White House characterizes recent stock market volatility as a temporary shock, emphasizing the irreversible nature of the AI revolution. This official stance aims to reassure investors amid market uncertainty. The administration's framing suggests continued support for technological advancement and a 'buy the dip' perspective on innovation.",
+        "sentiment": "bull",
+        "reason": "Government reassurance regarding market stability and the enduring strength of AI supports long-term positions in technology and growth equities."
+      },
+      {
+        "title": "'ETF Father' Calls for Increased Domestic Investment Limits for Korean Pension Funds",
+        "summary": "Bae Jae-kyu, a prominent figure in Korea's ETF market, argues that domestic pension funds should have increased their investment limits in local assets due to supply-demand imbalances. This commentary highlights structural challenges within the Korean equity market and institutional capital allocation. A change in policy could redirect substantial capital flows into domestic stocks.",
+        "sentiment": "neutral",
+        "reason": "This discussion impacts potential future capital flows within the Korean equity market, influencing allocation decisions for domestic institutional investors."
+      },
+      {
+        "title": "Dollar Edges Off 19-Month High; Yen Softens",
+        "summary": "The US Dollar retreated from a 19-month high following a recent market rout, while the Japanese Yen softened. This movement reflects a shift in global risk sentiment and potential unwinding of safe-haven flows. A weaker dollar can support emerging market currencies and commodity prices.",
+        "sentiment": "neutral",
+        "reason": "The weakening dollar after reaching a peak suggests a shift in global risk appetite, influencing currency hedging strategies and commodity investments."
+      },
+      {
+        "title": "KAI to Invest 1.5 Trillion Won in Next-Generation Civilian Aircraft",
+        "summary": "Korea Aerospace Industries (KAI) announced a 1.5 trillion won investment in Gyeongnam for the development of next-generation civilian aircraft. This substantial capital allocation signals a long-term commitment to aerospace innovation and expansion into new markets. The investment will boost KAI's future revenue streams and market position in the global aviation sector.",
+        "sentiment": "bull",
+        "reason": "A significant capital expenditure by KAI signals robust growth prospects in the aerospace and defense sector, creating specific investment opportunities."
+      },
+      {
+        "title": "Korean Power Utilities: Investment Outpaces Operating Income by 1.6 Trillion Won",
+        "summary": "A financial review of five major Korean power generation companies reveals that investment expenditures exceeded operating income by 1.6 trillion won. This indicates significant capital intensity and potential financial strain within the utility sector. Such a gap suggests a reliance on external financing, potentially impacting credit quality and dividend sustainability.",
+        "sentiment": "bear",
+        "reason": "The capital deficit in Korean power utilities highlights financial stress, impacting credit risk for bondholders and long-term equity valuations in the utility sector."
+      }
+    ],
+    "keywords": [
+      "#MarketSentiment",
+      "#GeopoliticalRisk",
+      "#CentralBankPolicy"
+    ],
+    "marketSentiment": "Market sentiment remains bifurcated, with a tactical rebound in US equities contrasting with ongoing AI sector uncertainty and escalating geopolitical risk."
+  }
+}
