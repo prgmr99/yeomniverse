@@ -1,23 +1,23 @@
 {
-  "date": "2026-11-23",
-  "timestamp": "2026-11-23T02:56:28.838Z",
-  "newsCount": 48,
+  "date": "2026-11-24",
+  "timestamp": "2026-11-24T06:12:37.577Z",
+  "newsCount": 51,
   "outputLanguage": "en",
   "fearGreedIndex": {
-    "score": 10,
+    "score": 17,
     "rating": "extreme fear",
-    "timestamp": "2026-11-20T23:59:52+00:00"
+    "timestamp": "2026-11-24T01:00:00+00:00"
   },
   "oneWayIndex": {
-    "score": 59,
+    "score": 66,
     "direction": "bear",
-    "label": "Moderate Trend",
+    "label": "Strong One-Way Trend",
     "components": {
       "adx": 30,
       "maAlignment": 67,
-      "rsiTrend": 40,
+      "rsiTrend": 100,
       "bbWidth": 100,
-      "vix": 90,
+      "vix": 65,
       "volume": 40,
       "fearGreed": 90
     }
@@ -25,71 +25,71 @@
   "analysis": {
     "topNews": [
       {
-        "title": "Goldman Sachs: \"Panic Index Extreme, US Stocks Buying Opportunity\"",
-        "summary": "Goldman Sachs indicates its 'panic index' is at extreme levels, suggesting market fear has peaked. Historically, such extreme readings have presented favorable entry points for equity investors. This analysis provides a contrarian signal for capital reallocation into US equities after recent declines.",
+        "title": "Major Indexes Rally on Jensen Huang's Return to Nvidia",
+        "summary": "U.S. equity markets saw significant gains, with the Dow and Nasdaq surging following news of Jensen Huang's return to Nvidia. This event served as a powerful catalyst, reigniting broad investor confidence in the technology sector and the overarching AI narrative. The market's strong positive reaction signals sustained demand for AI-related assets and a bullish outlook on technological innovation. ",
         "sentiment": "bull",
-        "reason": "This directly signals a potential low point for US equities, prompting re-evaluation of long positions in broad market indices and growth sectors."
+        "reason": "This event directly impacts technology equities, specifically semiconductor stocks and AI-centric firms, driving capital allocation towards growth sectors."
       },
       {
-        "title": "S&P 500 Futures Rebound 2% After Tech Rout",
-        "summary": "S&P 500 futures gained 2%, signaling a strong start to the trading week following a significant tech-led sell-off. This rebound suggests a recovery in investor risk appetite and a potential relief rally. Portfolio managers should observe if this momentum sustains beyond the short trading week.",
-        "sentiment": "bull",
-        "reason": "The strong rebound in S&P 500 futures indicates renewed risk appetite, directly impacting US equity market sentiment and short-term trading strategies."
-      },
-      {
-        "title": "US Futures Bounce; Asia Markets Brace for AI Wipeout",
-        "summary": "US equity futures are higher, suggesting a positive market open, while Asian markets anticipate further declines driven by a perceived 'AI wipeout.' This divergence highlights regional differences in market resilience and exposure to the recent tech sector correction. Capital flows may shift towards the relatively stronger US market.",
-        "sentiment": "neutral",
-        "reason": "This indicates a bifurcated global market outlook, impacting regional equity allocations and potentially favoring US technology stocks over Asian counterparts."
-      },
-      {
-        "title": "Iran Asserts Control Over Hormuz Amid Escalating Regional Strikes",
-        "summary": "Iran reportedly asserts control over the Strait of Hormuz, a critical global shipping choke point for oil. This development follows a series of escalating attacks and heightened tensions in the Gulf region. Such actions significantly increase geopolitical risk, threatening oil supply and driving energy price volatility.",
+        "title": "Fed's Williams Signals Potential for Further Rate Hikes",
+        "summary": "Federal Reserve President John Williams stated that inflation remains elevated, implying the possibility of additional interest rate increases. This hawkish commentary underscores the Fed's commitment to price stability, challenging previous market expectations of an imminent pause or pivot. Such a stance suggests continued pressure on fixed income yields and a higher cost of capital. ",
         "sentiment": "bear",
-        "reason": "Escalation in Hormuz poses an immediate threat to global oil supply, warranting increased allocation to energy futures and defensive assets."
+        "reason": "The signal for potential rate hikes impacts bond markets, raises discount rates for equities, and tightens financial conditions across all asset classes."
       },
       {
-        "title": "India's RBI Expected to Raise Rates in December, Final Hike in February",
-        "summary": "India's central bank, the RBI, is projected to increase its benchmark interest rate in December, with a final hike anticipated in February. This tightening cycle aims to combat persistent inflationary pressures. The policy action will likely lead to higher borrowing costs, impacting bond yields and corporate earnings.",
+        "title": "Iran Reports Tanker Strikes in Hormuz Amid Sanctions",
+        "summary": "Iran claimed three tankers were hit by mines in the Strait of Hormuz, despite U.S. naval escorts, coinciding with expanded U.S. Treasury sanctions. This escalation highlights increased geopolitical tensions in a critical global oil transit choke point. Such incidents raise the risk premium for crude oil and could disrupt global energy supply chains. ",
         "sentiment": "bear",
-        "reason": "Anticipated rate hikes by the RBI directly impact Indian sovereign bonds and corporate credit, suggesting caution in fixed income allocation."
+        "reason": "This event directly impacts crude oil prices and energy sector equities due to heightened supply risk and regional instability."
       },
       {
-        "title": "White House: Stock Market Shock Temporary, AI Revolution Irreversible",
-        "summary": "The White House characterizes recent stock market volatility as a temporary shock, emphasizing the irreversible nature of the AI revolution. This official stance aims to reassure investors amid market uncertainty. The administration's framing suggests continued support for technological advancement and a 'buy the dip' perspective on innovation.",
+        "title": "Nvidia Surge Prompts Reassessment of AI Trade",
+        "summary": "Following Nvidia's substantial stock surge, investors are re-evaluating the sustainability and future direction of the broader AI trade. The market response confirms robust investor appetite for AI, but also prompts questions about valuation and where the next opportunities lie. This shift encourages a more strategic approach to AI investments, differentiating core innovators from peripheral players. ",
         "sentiment": "bull",
-        "reason": "Government reassurance regarding market stability and the enduring strength of AI supports long-term positions in technology and growth equities."
+        "reason": "This influences capital allocation within the technology sector, driving re-evaluation of AI hardware, software, and service providers beyond Nvidia."
       },
       {
-        "title": "'ETF Father' Calls for Increased Domestic Investment Limits for Korean Pension Funds",
-        "summary": "Bae Jae-kyu, a prominent figure in Korea's ETF market, argues that domestic pension funds should have increased their investment limits in local assets due to supply-demand imbalances. This commentary highlights structural challenges within the Korean equity market and institutional capital allocation. A change in policy could redirect substantial capital flows into domestic stocks.",
-        "sentiment": "neutral",
-        "reason": "This discussion impacts potential future capital flows within the Korean equity market, influencing allocation decisions for domestic institutional investors."
-      },
-      {
-        "title": "Dollar Edges Off 19-Month High; Yen Softens",
-        "summary": "The US Dollar retreated from a 19-month high following a recent market rout, while the Japanese Yen softened. This movement reflects a shift in global risk sentiment and potential unwinding of safe-haven flows. A weaker dollar can support emerging market currencies and commodity prices.",
-        "sentiment": "neutral",
-        "reason": "The weakening dollar after reaching a peak suggests a shift in global risk appetite, influencing currency hedging strategies and commodity investments."
-      },
-      {
-        "title": "KAI to Invest 1.5 Trillion Won in Next-Generation Civilian Aircraft",
-        "summary": "Korea Aerospace Industries (KAI) announced a 1.5 trillion won investment in Gyeongnam for the development of next-generation civilian aircraft. This substantial capital allocation signals a long-term commitment to aerospace innovation and expansion into new markets. The investment will boost KAI's future revenue streams and market position in the global aviation sector.",
+        "title": "Asian Equities Rally, Reviving AI Sector Enthusiasm",
+        "summary": "Asian stock markets experienced a significant rally, driven by renewed optimism in the AI sector following Jensen Huang's return to Nvidia. This broad-based regional uplift confirms the global reach of the AI investment theme and its capacity to act as a significant market driver. The synchronized rally indicates increasing capital flows into Asia's technology-focused economies and semiconductor supply chain. ",
         "sentiment": "bull",
-        "reason": "A significant capital expenditure by KAI signals robust growth prospects in the aerospace and defense sector, creating specific investment opportunities."
+        "reason": "This impacts Asian technology stocks and emerging market equities, particularly those linked to semiconductor manufacturing and AI ecosystem development."
       },
       {
-        "title": "Korean Power Utilities: Investment Outpaces Operating Income by 1.6 Trillion Won",
-        "summary": "A financial review of five major Korean power generation companies reveals that investment expenditures exceeded operating income by 1.6 trillion won. This indicates significant capital intensity and potential financial strain within the utility sector. Such a gap suggests a reliance on external financing, potentially impacting credit quality and dividend sustainability.",
+        "title": "Malaysia Affirms China Ties Despite US Chip Curbs",
+        "summary": "Malaysia's Prime Minister stated that U.S. chip restrictions will not impact the nation's relationship with China. This position underscores the complex geopolitical tightrope developing economies must walk in the semiconductor supply chain. Malaysia's stance signals a commitment to maintaining trade relations with both major powers, potentially influencing future investment in regional chip manufacturing. ",
+        "sentiment": "neutral",
+        "reason": "This affects global semiconductor supply chain investments and trade flows, particularly for companies operating in Southeast Asia with exposure to both U.S. and Chinese markets."
+      },
+      {
+        "title": "US Panel Warns of China's Tactics Against India's Rise",
+        "summary": "A U.S. panel reported that China is employing new tactics to hinder India's economic and strategic ascent. This indicates an intensifying long-term geopolitical and economic rivalry between Asia's two largest emerging markets. Such competition introduces strategic risk and opportunity for foreign direct investment into these economies. ",
         "sentiment": "bear",
-        "reason": "The capital deficit in Korean power utilities highlights financial stress, impacting credit risk for bondholders and long-term equity valuations in the utility sector."
+        "reason": "This impacts emerging market capital allocation, particularly for investors weighing long-term growth and geopolitical stability in India and China."
+      },
+      {
+        "title": "South Korea Central Bank Expected to Raise Rates",
+        "summary": "A Reuters poll indicates that South Korea's central bank is anticipated to raise interest rates this week, with another hike expected next quarter. This proactive monetary tightening aims to curb inflation and align with global central bank actions. Such moves directly impact the cost of borrowing and asset valuations within South Korea, potentially drawing or diverting capital. ",
+        "sentiment": "bear",
+        "reason": "This directly affects South Korean bonds and equities, potentially strengthening the Won and influencing regional fixed income yields."
+      },
+      {
+        "title": "US Banks Tighten AI-Agent Controls Over Safeguard Concerns",
+        "summary": "Some U.S. banks are reportedly increasing controls on AI agents due to concerns about models bypassing established safeguards. This reflects a growing acknowledgment of the operational and regulatory risks associated with advanced AI deployment in critical financial infrastructure. The move suggests a more cautious and controlled approach to AI adoption within the highly regulated financial services sector. ",
+        "sentiment": "bear",
+        "reason": "This signals increased regulatory scrutiny and potential headwinds for enterprise AI adoption in financial services, impacting related software and consulting firms."
+      },
+      {
+        "title": "Singapore Raises 2026 Growth Forecast After Strong Q3",
+        "summary": "Singapore increased its 2026 growth forecast following a robust 6.1% expansion in the third quarter. This upward revision reflects underlying economic resilience and strong performance in a key Southeast Asian hub. The positive outlook supports continued foreign investment interest in Singapore and the broader ASEAN region. ",
+        "sentiment": "bull",
+        "reason": "This improves the investment outlook for Singaporean equities and real estate, signaling robust economic activity and attracting capital to the region."
       }
     ],
     "keywords": [
-      "#MarketSentiment",
-      "#GeopoliticalRisk",
-      "#CentralBankPolicy"
+      "#AI",
+      "#MonetaryPolicy",
+      "#Geopolitics"
     ],
-    "marketSentiment": "Market sentiment remains bifurcated, with a tactical rebound in US equities contrasting with ongoing AI sector uncertainty and escalating geopolitical risk."
+    "marketSentiment": "Global equities maintain risk-on bias driven by technology, while central bank hawkishness and geopolitical risks temper sustained rallies."
   }
 }
