@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-24",
-  "timestamp": "2026-11-24T06:12:37.577Z",
+  "date": "2026-11-25",
+  "timestamp": "2026-11-25T04:58:03.722Z",
   "newsCount": 51,
   "outputLanguage": "en",
   "fearGreedIndex": {
     "score": 17,
     "rating": "extreme fear",
-    "timestamp": "2026-11-24T01:00:00+00:00"
+    "timestamp": "2026-11-24T23:59:52+00:00"
   },
   "oneWayIndex": {
     "score": 66,
@@ -25,71 +25,71 @@
   "analysis": {
     "topNews": [
       {
-        "title": "Major Indexes Rally on Jensen Huang's Return to Nvidia",
-        "summary": "U.S. equity markets saw significant gains, with the Dow and Nasdaq surging following news of Jensen Huang's return to Nvidia. This event served as a powerful catalyst, reigniting broad investor confidence in the technology sector and the overarching AI narrative. The market's strong positive reaction signals sustained demand for AI-related assets and a bullish outlook on technological innovation. ",
-        "sentiment": "bull",
-        "reason": "This event directly impacts technology equities, specifically semiconductor stocks and AI-centric firms, driving capital allocation towards growth sectors."
-      },
-      {
-        "title": "Fed's Williams Signals Potential for Further Rate Hikes",
-        "summary": "Federal Reserve President John Williams stated that inflation remains elevated, implying the possibility of additional interest rate increases. This hawkish commentary underscores the Fed's commitment to price stability, challenging previous market expectations of an imminent pause or pivot. Such a stance suggests continued pressure on fixed income yields and a higher cost of capital. ",
-        "sentiment": "bear",
-        "reason": "The signal for potential rate hikes impacts bond markets, raises discount rates for equities, and tightens financial conditions across all asset classes."
-      },
-      {
-        "title": "Iran Reports Tanker Strikes in Hormuz Amid Sanctions",
-        "summary": "Iran claimed three tankers were hit by mines in the Strait of Hormuz, despite U.S. naval escorts, coinciding with expanded U.S. Treasury sanctions. This escalation highlights increased geopolitical tensions in a critical global oil transit choke point. Such incidents raise the risk premium for crude oil and could disrupt global energy supply chains. ",
-        "sentiment": "bear",
-        "reason": "This event directly impacts crude oil prices and energy sector equities due to heightened supply risk and regional instability."
-      },
-      {
-        "title": "Nvidia Surge Prompts Reassessment of AI Trade",
-        "summary": "Following Nvidia's substantial stock surge, investors are re-evaluating the sustainability and future direction of the broader AI trade. The market response confirms robust investor appetite for AI, but also prompts questions about valuation and where the next opportunities lie. This shift encourages a more strategic approach to AI investments, differentiating core innovators from peripheral players. ",
-        "sentiment": "bull",
-        "reason": "This influences capital allocation within the technology sector, driving re-evaluation of AI hardware, software, and service providers beyond Nvidia."
-      },
-      {
-        "title": "Asian Equities Rally, Reviving AI Sector Enthusiasm",
-        "summary": "Asian stock markets experienced a significant rally, driven by renewed optimism in the AI sector following Jensen Huang's return to Nvidia. This broad-based regional uplift confirms the global reach of the AI investment theme and its capacity to act as a significant market driver. The synchronized rally indicates increasing capital flows into Asia's technology-focused economies and semiconductor supply chain. ",
-        "sentiment": "bull",
-        "reason": "This impacts Asian technology stocks and emerging market equities, particularly those linked to semiconductor manufacturing and AI ecosystem development."
-      },
-      {
-        "title": "Malaysia Affirms China Ties Despite US Chip Curbs",
-        "summary": "Malaysia's Prime Minister stated that U.S. chip restrictions will not impact the nation's relationship with China. This position underscores the complex geopolitical tightrope developing economies must walk in the semiconductor supply chain. Malaysia's stance signals a commitment to maintaining trade relations with both major powers, potentially influencing future investment in regional chip manufacturing. ",
+        "title": "US Inflation Data Awaited; Markets Brace for Fed Implications",
+        "summary": "Global markets are holding breath ahead of the next significant US inflation report. This data point directly informs Federal Reserve monetary policy, dictating future interest rate trajectory. Any deviation from expectations will immediately reprice risk assets and currency markets.",
         "sentiment": "neutral",
-        "reason": "This affects global semiconductor supply chain investments and trade flows, particularly for companies operating in Southeast Asia with exposure to both U.S. and Chinese markets."
+        "reason": "The pending US inflation release will be the primary catalyst for short-term directional moves in equities, fixed income, and the dollar."
       },
       {
-        "title": "US Panel Warns of China's Tactics Against India's Rise",
-        "summary": "A U.S. panel reported that China is employing new tactics to hinder India's economic and strategic ascent. This indicates an intensifying long-term geopolitical and economic rivalry between Asia's two largest emerging markets. Such competition introduces strategic risk and opportunity for foreign direct investment into these economies. ",
+        "title": "AI-Driven Tech Rally Stumbles; Tariff Threats Loom",
+        "summary": "The recent momentum in AI-driven technology stocks has encountered a significant pullback. This correction is exacerbated by renewed geopolitical anxieties surrounding potential tariff escalations. Investors are reassessing high valuations in the growth sector amidst increasing trade uncertainty.",
         "sentiment": "bear",
-        "reason": "This impacts emerging market capital allocation, particularly for investors weighing long-term growth and geopolitical stability in India and China."
+        "reason": "This signals a potential rotation out of overextended growth equities, particularly in the technology sector, into more defensive or value-oriented positions."
       },
       {
-        "title": "South Korea Central Bank Expected to Raise Rates",
-        "summary": "A Reuters poll indicates that South Korea's central bank is anticipated to raise interest rates this week, with another hike expected next quarter. This proactive monetary tightening aims to curb inflation and align with global central bank actions. Such moves directly impact the cost of borrowing and asset valuations within South Korea, potentially drawing or diverting capital. ",
+        "title": "Australian Core Inflation Hits Two-Year High, RBA Affirms Restrictive Stance",
+        "summary": "Australia's core inflation measure surged to a two-year high in October, surpassing market expectations. This accelerated price growth prompted the Reserve Bank of Australia to reiterate its commitment to restrictive financial conditions. The persistent inflation pressure implies further tightening potential, challenging growth outlook.",
         "sentiment": "bear",
-        "reason": "This directly affects South Korean bonds and equities, potentially strengthening the Won and influencing regional fixed income yields."
+        "reason": "Implies continued RBA hawkishness, supporting AUD strength against major crosses and potentially weighing on Australian fixed income and domestic equities."
       },
       {
-        "title": "US Banks Tighten AI-Agent Controls Over Safeguard Concerns",
-        "summary": "Some U.S. banks are reportedly increasing controls on AI agents due to concerns about models bypassing established safeguards. This reflects a growing acknowledgment of the operational and regulatory risks associated with advanced AI deployment in critical financial infrastructure. The move suggests a more cautious and controlled approach to AI adoption within the highly regulated financial services sector. ",
+        "title": "Japan Services Inflation Reaches 36-Year Peak",
+        "summary": "Japan's services inflation gauge registered its highest level in 36 years, indicating broadening price pressures beyond energy and food. This sustained inflationary trend is challenging the Bank of Japan's long-held ultra-loose monetary policy stance. A definitive shift could trigger significant reallocations in global bond and currency markets.",
         "sentiment": "bear",
-        "reason": "This signals increased regulatory scrutiny and potential headwinds for enterprise AI adoption in financial services, impacting related software and consulting firms."
+        "reason": "A sustained rise in Japanese inflation accelerates the timeline for BoJ policy normalization, implying higher JGB yields and potential JPY appreciation, impacting global carry trades."
       },
       {
-        "title": "Singapore Raises 2026 Growth Forecast After Strong Q3",
-        "summary": "Singapore increased its 2026 growth forecast following a robust 6.1% expansion in the third quarter. This upward revision reflects underlying economic resilience and strong performance in a key Southeast Asian hub. The positive outlook supports continued foreign investment interest in Singapore and the broader ASEAN region. ",
+        "title": "US Jury Convicts Huawei in Fraud and Trade Secrets Trial",
+        "summary": "A US jury found Huawei guilty in a criminal trial involving fraud and trade secret theft. This verdict deepens the existing technological and trade tensions between the United States and China. The ruling reinforces the bifurcation of global supply chains and heightens geopolitical risk for technology firms.",
+        "sentiment": "bear",
+        "reason": "This conviction exacerbates US-China decoupling, increasing regulatory risk and market access challenges for global technology and semiconductor companies."
+      },
+      {
+        "title": "Dell Technologies Earnings Beat on AI Demand, Authorizes $25 Billion Buyback",
+        "summary": "Dell Technologies reported stronger-than-expected earnings, driven by robust demand for its AI-optimized servers. Concurrently, the company announced a substantial $25 billion share buyback program. This performance underscores continued enterprise investment in AI infrastructure, reinforcing the sector's fundamental tailwinds.",
         "sentiment": "bull",
-        "reason": "This improves the investment outlook for Singaporean equities and real estate, signaling robust economic activity and attracting capital to the region."
+        "reason": "Dell's results provide tangible evidence of persistent corporate spending on AI, validating the investment thesis for AI infrastructure providers and technology hardware companies."
+      },
+      {
+        "title": "Sanofi Acquires Insmed in Major Pharma Deal",
+        "summary": "Sanofi has agreed to acquire Insmed, marking one of the largest pharmaceutical deals in three years. This acquisition highlights a resurgence in M&A activity within the biotechnology and pharmaceutical sectors. The deal signals renewed strategic appetite for innovative assets and suggests attractive valuations are being found.",
+        "sentiment": "bull",
+        "reason": "This significant M&A event indicates increasing consolidation and valuation re-ratings within the biotech and pharmaceutical sectors, signaling opportunities for investors in both acquirers and potential targets."
+      },
+      {
+        "title": "China Faces Policy Headwinds as Equity Markets Decline",
+        "summary": "China's equity markets continue to struggle, complicating the government's efforts to stabilize economic sentiment and encourage domestic investment. Policy measures aimed at bolstering the stock market are proving insufficient against underlying structural issues. This ongoing market weakness reflects broader investor skepticism regarding China's economic recovery trajectory.",
+        "sentiment": "bear",
+        "reason": "Persistent weakness in Chinese equities signals deep-seated economic challenges, prompting caution for investors with exposure to Chinese assets and global commodities linked to China's growth."
+      },
+      {
+        "title": "Houthi Attack Targets Saudi PIF Tower",
+        "summary": "Houthi forces launched an attack targeting a tower belonging to Saudi Arabia’s Public Investment Fund (PIF), causing casualties. This incident marks a significant escalation of regional hostilities in the Middle East. Increased geopolitical instability raises concerns about oil supply and broader investor confidence in the region.",
+        "sentiment": "bear",
+        "reason": "Escalating tensions in the Middle East increase the geopolitical risk premium on oil prices and could deter foreign direct investment into the Gulf region."
+      },
+      {
+        "title": "Nvidia CEO Returns, Highlighting US-China AI Competition",
+        "summary": "Jensen Huang's return as CEO of Nvidia underscores the critical strategic importance of artificial intelligence. This development occurs amidst an intensifying technological rivalry between the United States and China for AI dominance. The competition extends beyond hardware, influencing R&D spending and national industrial policy.",
+        "sentiment": "neutral",
+        "reason": "This accentuates the long-term strategic importance and geopolitical risks associated with the AI sector, driving selective capital allocation towards companies positioned favorably in the US-China tech competition."
       }
     ],
     "keywords": [
-      "#AI",
-      "#MonetaryPolicy",
-      "#Geopolitics"
+      "#USMonetaryPolicy",
+      "#AIInvestments",
+      "#GeopoliticalRisk"
     ],
-    "marketSentiment": "Global equities maintain risk-on bias driven by technology, while central bank hawkishness and geopolitical risks temper sustained rallies."
+    "marketSentiment": "Global markets remain highly sensitive to incoming inflation data, navigating a volatile transition in AI equity leadership and escalating geopolitical tensions."
   }
 }

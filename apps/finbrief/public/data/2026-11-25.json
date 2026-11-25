@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-25",
+  "timestamp": "2026-11-25T04:58:03.722Z",
+  "newsCount": 51,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 17,
+    "rating": "extreme fear",
+    "timestamp": "2026-11-24T23:59:52+00:00"
+  },
+  "oneWayIndex": {
+    "score": 66,
+    "direction": "bear",
+    "label": "Strong One-Way Trend",
+    "components": {
+      "adx": 30,
+      "maAlignment": 67,
+      "rsiTrend": 100,
+      "bbWidth": 100,
+      "vix": 65,
+      "volume": 40,
+      "fearGreed": 90
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "US Inflation Data Awaited; Markets Brace for Fed Implications",
+        "summary": "Global markets are holding breath ahead of the next significant US inflation report. This data point directly informs Federal Reserve monetary policy, dictating future interest rate trajectory. Any deviation from expectations will immediately reprice risk assets and currency markets.",
+        "sentiment": "neutral",
+        "reason": "The pending US inflation release will be the primary catalyst for short-term directional moves in equities, fixed income, and the dollar."
+      },
+      {
+        "title": "AI-Driven Tech Rally Stumbles; Tariff Threats Loom",
+        "summary": "The recent momentum in AI-driven technology stocks has encountered a significant pullback. This correction is exacerbated by renewed geopolitical anxieties surrounding potential tariff escalations. Investors are reassessing high valuations in the growth sector amidst increasing trade uncertainty.",
+        "sentiment": "bear",
+        "reason": "This signals a potential rotation out of overextended growth equities, particularly in the technology sector, into more defensive or value-oriented positions."
+      },
+      {
+        "title": "Australian Core Inflation Hits Two-Year High, RBA Affirms Restrictive Stance",
+        "summary": "Australia's core inflation measure surged to a two-year high in October, surpassing market expectations. This accelerated price growth prompted the Reserve Bank of Australia to reiterate its commitment to restrictive financial conditions. The persistent inflation pressure implies further tightening potential, challenging growth outlook.",
+        "sentiment": "bear",
+        "reason": "Implies continued RBA hawkishness, supporting AUD strength against major crosses and potentially weighing on Australian fixed income and domestic equities."
+      },
+      {
+        "title": "Japan Services Inflation Reaches 36-Year Peak",
+        "summary": "Japan's services inflation gauge registered its highest level in 36 years, indicating broadening price pressures beyond energy and food. This sustained inflationary trend is challenging the Bank of Japan's long-held ultra-loose monetary policy stance. A definitive shift could trigger significant reallocations in global bond and currency markets.",
+        "sentiment": "bear",
+        "reason": "A sustained rise in Japanese inflation accelerates the timeline for BoJ policy normalization, implying higher JGB yields and potential JPY appreciation, impacting global carry trades."
+      },
+      {
+        "title": "US Jury Convicts Huawei in Fraud and Trade Secrets Trial",
+        "summary": "A US jury found Huawei guilty in a criminal trial involving fraud and trade secret theft. This verdict deepens the existing technological and trade tensions between the United States and China. The ruling reinforces the bifurcation of global supply chains and heightens geopolitical risk for technology firms.",
+        "sentiment": "bear",
+        "reason": "This conviction exacerbates US-China decoupling, increasing regulatory risk and market access challenges for global technology and semiconductor companies."
+      },
+      {
+        "title": "Dell Technologies Earnings Beat on AI Demand, Authorizes $25 Billion Buyback",
+        "summary": "Dell Technologies reported stronger-than-expected earnings, driven by robust demand for its AI-optimized servers. Concurrently, the company announced a substantial $25 billion share buyback program. This performance underscores continued enterprise investment in AI infrastructure, reinforcing the sector's fundamental tailwinds.",
+        "sentiment": "bull",
+        "reason": "Dell's results provide tangible evidence of persistent corporate spending on AI, validating the investment thesis for AI infrastructure providers and technology hardware companies."
+      },
+      {
+        "title": "Sanofi Acquires Insmed in Major Pharma Deal",
+        "summary": "Sanofi has agreed to acquire Insmed, marking one of the largest pharmaceutical deals in three years. This acquisition highlights a resurgence in M&A activity within the biotechnology and pharmaceutical sectors. The deal signals renewed strategic appetite for innovative assets and suggests attractive valuations are being found.",
+        "sentiment": "bull",
+        "reason": "This significant M&A event indicates increasing consolidation and valuation re-ratings within the biotech and pharmaceutical sectors, signaling opportunities for investors in both acquirers and potential targets."
+      },
+      {
+        "title": "China Faces Policy Headwinds as Equity Markets Decline",
+        "summary": "China's equity markets continue to struggle, complicating the government's efforts to stabilize economic sentiment and encourage domestic investment. Policy measures aimed at bolstering the stock market are proving insufficient against underlying structural issues. This ongoing market weakness reflects broader investor skepticism regarding China's economic recovery trajectory.",
+        "sentiment": "bear",
+        "reason": "Persistent weakness in Chinese equities signals deep-seated economic challenges, prompting caution for investors with exposure to Chinese assets and global commodities linked to China's growth."
+      },
+      {
+        "title": "Houthi Attack Targets Saudi PIF Tower",
+        "summary": "Houthi forces launched an attack targeting a tower belonging to Saudi Arabia’s Public Investment Fund (PIF), causing casualties. This incident marks a significant escalation of regional hostilities in the Middle East. Increased geopolitical instability raises concerns about oil supply and broader investor confidence in the region.",
+        "sentiment": "bear",
+        "reason": "Escalating tensions in the Middle East increase the geopolitical risk premium on oil prices and could deter foreign direct investment into the Gulf region."
+      },
+      {
+        "title": "Nvidia CEO Returns, Highlighting US-China AI Competition",
+        "summary": "Jensen Huang's return as CEO of Nvidia underscores the critical strategic importance of artificial intelligence. This development occurs amidst an intensifying technological rivalry between the United States and China for AI dominance. The competition extends beyond hardware, influencing R&D spending and national industrial policy.",
+        "sentiment": "neutral",
+        "reason": "This accentuates the long-term strategic importance and geopolitical risks associated with the AI sector, driving selective capital allocation towards companies positioned favorably in the US-China tech competition."
+      }
+    ],
+    "keywords": [
+      "#USMonetaryPolicy",
+      "#AIInvestments",
+      "#GeopoliticalRisk"
+    ],
+    "marketSentiment": "Global markets remain highly sensitive to incoming inflation data, navigating a volatile transition in AI equity leadership and escalating geopolitical tensions."
+  }
+}
