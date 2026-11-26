@@ -1,19 +1,19 @@
 {
-  "date": "2026-11-25",
-  "timestamp": "2026-11-25T04:58:03.722Z",
-  "newsCount": 51,
+  "date": "2026-11-26",
+  "timestamp": "2026-11-26T04:14:19.427Z",
+  "newsCount": 52,
   "outputLanguage": "en",
   "fearGreedIndex": {
-    "score": 17,
+    "score": 15,
     "rating": "extreme fear",
-    "timestamp": "2026-11-24T23:59:52+00:00"
+    "timestamp": "2026-11-25T23:59:57+00:00"
   },
   "oneWayIndex": {
-    "score": 66,
+    "score": 73,
     "direction": "bear",
     "label": "Strong One-Way Trend",
     "components": {
-      "adx": 30,
+      "adx": 60,
       "maAlignment": 67,
       "rsiTrend": 100,
       "bbWidth": 100,
@@ -25,71 +25,71 @@
   "analysis": {
     "topNews": [
       {
-        "title": "US Inflation Data Awaited; Markets Brace for Fed Implications",
-        "summary": "Global markets are holding breath ahead of the next significant US inflation report. This data point directly informs Federal Reserve monetary policy, dictating future interest rate trajectory. Any deviation from expectations will immediately reprice risk assets and currency markets.",
+        "title": "BOJ Policymaker Signals Faster Pace of Rate Hikes Amid Inflation Risk",
+        "summary": "A Bank of Japan policymaker flagged the possibility of a faster-than-expected pace of interest rate hikes. This signals a potential accelerated shift away from Japan's ultra-loose monetary policy, driven by rising inflation concerns. Such a move would impact global bond yields, currency markets, and reprice Japanese equities and carry trades.",
         "sentiment": "neutral",
-        "reason": "The pending US inflation release will be the primary catalyst for short-term directional moves in equities, fixed income, and the dollar."
+        "reason": "Investors must re-evaluate global interest rate projections and adjust positions in fixed income, forex, and Japanese financial sector equities."
       },
       {
-        "title": "AI-Driven Tech Rally Stumbles; Tariff Threats Loom",
-        "summary": "The recent momentum in AI-driven technology stocks has encountered a significant pullback. This correction is exacerbated by renewed geopolitical anxieties surrounding potential tariff escalations. Investors are reassessing high valuations in the growth sector amidst increasing trade uncertainty.",
+        "title": "S&P Warns Nvidia Credit Rating Could Be Cut Over Governance Risk",
+        "summary": "S&P Global warned of a potential downgrade to Nvidia's credit rating, citing rising management and governance risks. This introduces a new layer of risk beyond market fundamentals for a highly valued market leader, questioning internal controls and executive oversight. A credit downgrade could increase Nvidia's borrowing costs, impact investor confidence, and potentially spread governance concerns across the broader tech sector.",
         "sentiment": "bear",
-        "reason": "This signals a potential rotation out of overextended growth equities, particularly in the technology sector, into more defensive or value-oriented positions."
+        "reason": "The warning necessitates re-evaluation of Nvidia's fundamental risk profile and potential implications for technology sector valuations."
       },
       {
-        "title": "Australian Core Inflation Hits Two-Year High, RBA Affirms Restrictive Stance",
-        "summary": "Australia's core inflation measure surged to a two-year high in October, surpassing market expectations. This accelerated price growth prompted the Reserve Bank of Australia to reiterate its commitment to restrictive financial conditions. The persistent inflation pressure implies further tightening potential, challenging growth outlook.",
+        "title": "US Proposes New Tariffs on 14 Trading Partners, Including China and EU",
+        "summary": "The United States proposed new tariffs on goods from 14 trading partners, including China and the European Union. This signals a potential escalation in global trade tensions, expanding beyond existing disputes to a broader set of economic relationships. New tariffs could disrupt global supply chains, increase input costs for multinational corporations, and weigh on export-oriented economies.",
         "sentiment": "bear",
-        "reason": "Implies continued RBA hawkishness, supporting AUD strength against major crosses and potentially weighing on Australian fixed income and domestic equities."
+        "reason": "Portfolio managers must reassess supply chain resilience, evaluate exposures to impacted sectors, and monitor for retaliatory measures."
       },
       {
-        "title": "Japan Services Inflation Reaches 36-Year Peak",
-        "summary": "Japan's services inflation gauge registered its highest level in 36 years, indicating broadening price pressures beyond energy and food. This sustained inflationary trend is challenging the Bank of Japan's long-held ultra-loose monetary policy stance. A definitive shift could trigger significant reallocations in global bond and currency markets.",
-        "sentiment": "bear",
-        "reason": "A sustained rise in Japanese inflation accelerates the timeline for BoJ policy normalization, implying higher JGB yields and potential JPY appreciation, impacting global carry trades."
-      },
-      {
-        "title": "US Jury Convicts Huawei in Fraud and Trade Secrets Trial",
-        "summary": "A US jury found Huawei guilty in a criminal trial involving fraud and trade secret theft. This verdict deepens the existing technological and trade tensions between the United States and China. The ruling reinforces the bifurcation of global supply chains and heightens geopolitical risk for technology firms.",
-        "sentiment": "bear",
-        "reason": "This conviction exacerbates US-China decoupling, increasing regulatory risk and market access challenges for global technology and semiconductor companies."
-      },
-      {
-        "title": "Dell Technologies Earnings Beat on AI Demand, Authorizes $25 Billion Buyback",
-        "summary": "Dell Technologies reported stronger-than-expected earnings, driven by robust demand for its AI-optimized servers. Concurrently, the company announced a substantial $25 billion share buyback program. This performance underscores continued enterprise investment in AI infrastructure, reinforcing the sector's fundamental tailwinds.",
+        "title": "SpaceX Wins FCC Approval for Orbital Data Center Satellites",
+        "summary": "SpaceX secured FCC approval to deploy one million orbital data center satellites. This represents a massive expansion of space-based data infrastructure, enabling distributed computing and enhanced global connectivity. The deployment will accelerate the adoption of cloud services, AI applications, and low-latency communication, transforming digital infrastructure landscapes.",
         "sentiment": "bull",
-        "reason": "Dell's results provide tangible evidence of persistent corporate spending on AI, validating the investment thesis for AI infrastructure providers and technology hardware companies."
+        "reason": "This approval creates long-term tailwinds for companies in the space economy, digital infrastructure, and AI hardware sectors."
       },
       {
-        "title": "Sanofi Acquires Insmed in Major Pharma Deal",
-        "summary": "Sanofi has agreed to acquire Insmed, marking one of the largest pharmaceutical deals in three years. This acquisition highlights a resurgence in M&A activity within the biotechnology and pharmaceutical sectors. The deal signals renewed strategic appetite for innovative assets and suggests attractive valuations are being found.",
+        "title": "South Korea Raises Rates, Upgrades Growth Forecast to Two-Year High",
+        "summary": "South Korea's central bank raised benchmark interest rates to a two-year high and upgraded its growth forecast for 2027. This indicates robust economic performance and proactive monetary policy to manage inflation, positioning South Korea as a stable emerging market. Higher rates will support the Korean Won, attract foreign capital, and potentially impact local credit markets and export competitiveness.",
         "sentiment": "bull",
-        "reason": "This significant M&A event indicates increasing consolidation and valuation re-ratings within the biotech and pharmaceutical sectors, signaling opportunities for investors in both acquirers and potential targets."
+        "reason": "Investors should consider increased allocation to South Korean equities and fixed income, particularly in sectors benefiting from domestic growth."
       },
       {
-        "title": "China Faces Policy Headwinds as Equity Markets Decline",
-        "summary": "China's equity markets continue to struggle, complicating the government's efforts to stabilize economic sentiment and encourage domestic investment. Policy measures aimed at bolstering the stock market are proving insufficient against underlying structural issues. This ongoing market weakness reflects broader investor skepticism regarding China's economic recovery trajectory.",
+        "title": "India's Economy Roars with Foreign Investor Return and Record Auto Sales",
+        "summary": "India's economy is experiencing strong growth, marked by returning foreign investors and record auto sales. This points to sustained domestic demand and renewed international confidence in India's economic trajectory. Increased foreign inflows and consumption will further fuel corporate earnings and drive equity market performance.",
+        "sentiment": "bull",
+        "reason": "This data reinforces a bullish outlook for Indian equities and warrants consideration for increased exposure to Indian consumer discretionary and financial sectors."
+      },
+      {
+        "title": "Australia Data Centre Rush Drives Biggest Business Investment Rise Since Mining Boom",
+        "summary": "A surge in data center construction has led to Australia's largest increase in business investment since the mining boom. This highlights accelerating demand for digital infrastructure driven by cloud adoption and AI development in the Asia-Pacific region. The investment wave will benefit construction, real estate, and technology infrastructure providers, bolstering specific sectors of the Australian economy.",
+        "sentiment": "bull",
+        "reason": "The trend provides a strong investment signal for Australian infrastructure funds, real estate investment trusts, and technology service providers."
+      },
+      {
+        "title": "Market Potentially Mispricing Risk in AI Boom, Volatility, and High-Yield Bonds",
+        "summary": "Analysis suggests the market may be underestimating risks associated with the AI boom, increased volatility, and high-yield bonds. This strategist's view challenges prevailing market sentiment, indicating potential overvaluation and hidden fragilities in key asset classes. A reassessment of these risks could lead to sector rotations, increased demand for defensive assets, and a repricing of credit spreads.",
         "sentiment": "bear",
-        "reason": "Persistent weakness in Chinese equities signals deep-seated economic challenges, prompting caution for investors with exposure to Chinese assets and global commodities linked to China's growth."
+        "reason": "Portfolio managers must scrutinize valuations in AI-exposed sectors and high-yield credit, adjusting risk exposure accordingly."
       },
       {
-        "title": "Houthi Attack Targets Saudi PIF Tower",
-        "summary": "Houthi forces launched an attack targeting a tower belonging to Saudi Arabia’s Public Investment Fund (PIF), causing casualties. This incident marks a significant escalation of regional hostilities in the Middle East. Increased geopolitical instability raises concerns about oil supply and broader investor confidence in the region.",
+        "title": "Judge Blocks FCC Early Renewal Process for Disney-Owned ABC Stations",
+        "summary": "A federal judge temporarily blocked the FCC's early license renewal process for Disney-owned ABC television stations. This judicial intervention introduces regulatory uncertainty for media companies, potentially complicating future M&A and operational strategies. The ruling could slow down broadcast asset consolidation and increase compliance costs for large media conglomerates.",
         "sentiment": "bear",
-        "reason": "Escalating tensions in the Middle East increase the geopolitical risk premium on oil prices and could deter foreign direct investment into the Gulf region."
+        "reason": "The decision signals increased regulatory scrutiny in the media sector, impacting valuations of companies with significant broadcast holdings."
       },
       {
-        "title": "Nvidia CEO Returns, Highlighting US-China AI Competition",
-        "summary": "Jensen Huang's return as CEO of Nvidia underscores the critical strategic importance of artificial intelligence. This development occurs amidst an intensifying technological rivalry between the United States and China for AI dominance. The competition extends beyond hardware, influencing R&D spending and national industrial policy.",
+        "title": "Taiwan Confident of Maintaining Agreed Tariffs with US",
+        "summary": "Taiwan expressed confidence in maintaining its previously agreed tariff structures with the United States. This reassures markets regarding the stability of trade relations between two critical technology and economic partners. Continued tariff stability reduces uncertainty for global technology supply chains reliant on Taiwanese manufacturing.",
         "sentiment": "neutral",
-        "reason": "This accentuates the long-term strategic importance and geopolitical risks associated with the AI sector, driving selective capital allocation towards companies positioned favorably in the US-China tech competition."
+        "reason": "This provides a measure of stability for global technology sector supply chain planning, mitigating potential trade friction risks."
       }
     ],
     "keywords": [
-      "#USMonetaryPolicy",
-      "#AIInvestments",
-      "#GeopoliticalRisk"
+      "#MonetaryPolicy",
+      "#AIInfrastructure",
+      "#EmergingMarkets"
     ],
-    "marketSentiment": "Global markets remain highly sensitive to incoming inflation data, navigating a volatile transition in AI equity leadership and escalating geopolitical tensions."
+    "marketSentiment": "Global central banks navigate inflation risks while technological innovation drives targeted capital flows."
   }
 }
