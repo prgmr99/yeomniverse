@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-27",
+  "timestamp": "2026-11-27T04:22:50.952Z",
+  "newsCount": 49,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 15,
+    "rating": "extreme fear",
+    "timestamp": "2026-11-26T01:59:59+00:00"
+  },
+  "oneWayIndex": {
+    "score": 73,
+    "direction": "bear",
+    "label": "Strong One-Way Trend",
+    "components": {
+      "adx": 60,
+      "maAlignment": 67,
+      "rsiTrend": 100,
+      "bbWidth": 100,
+      "vix": 65,
+      "volume": 40,
+      "fearGreed": 90
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "China Industrial Profits Surge 20.1% in October, Signaling Economic Recovery",
+        "summary": "China's industrial profits grew by 20.1% in October, marking a five-month high. This rebound suggests potential stabilization and recovery in the world's second-largest economy, driven by domestic demand and easing supply constraints. A sustained recovery in China could provide tailwinds for global growth and commodity markets.",
+        "sentiment": "bull",
+        "reason": "This data implies improved corporate earnings in China, offering an investable bullish signal for emerging market equities and industrial commodities."
+      },
+      {
+        "title": "US Imposes Rules Requiring Nvidia Buyers to Exclude Chinese Renters for GPUs",
+        "summary": "Nvidia chip buyers are reportedly being required to exclude Chinese renters from utilizing high-end GPUs, intensifying US efforts to restrict China's access to advanced AI technology. This move directly impacts the semiconductor supply chain and expands the scope of technology export controls. It signals continued escalation in US-China tech rivalry, creating market segmentation and pricing dynamics for critical components.",
+        "sentiment": "bear",
+        "reason": "This action creates supply chain uncertainty for technology companies, impacting revenue streams for chipmakers with significant China exposure and raising geopolitical risk premiums across the tech sector."
+      },
+      {
+        "title": "Goldman Sachs Reports Hedge Funds Reducing Equity Exposure",
+        "summary": "Goldman Sachs indicates that hedge funds are actively reducing their equity exposure. This institutional deleveraging signals a cautious stance from sophisticated investors amid current market conditions. The trend points to potentially reduced buying support for equities and a rotation into more defensive assets or cash.",
+        "sentiment": "bear",
+        "reason": "This shift in institutional positioning suggests near-term downside pressure or limited upside for broad equity markets as large capital pools de-risk."
+      },
+      {
+        "title": "Trump Demands Probe into Q3 GDP Data Revision",
+        "summary": "Former President Trump called for a probe into the significantly revised third-quarter GDP data, labeling it a 'record setting error.' The accusation challenges the integrity of official economic statistics, introducing political noise into financial markets. Such questioning, especially from a leading political figure, can erode investor confidence in government data and foster market uncertainty.",
+        "sentiment": "neutral",
+        "reason": "This development creates political risk around economic data, potentially increasing volatility in US equity and fixed income markets as data credibility comes under scrutiny."
+      },
+      {
+        "title": "Sovereign Wealth Funds Increase Private Equity-Style Investments",
+        "summary": "Sovereign wealth funds are increasingly adopting private equity-like investment strategies, moving beyond traditional public market allocations. This trend reflects a pursuit of higher returns and diversification, but also inherits the illiquidity and valuation challenges of private markets. The shift indicates a structural reallocation of vast capital pools, influencing private asset valuations and potentially reducing liquidity in certain public segments.",
+        "sentiment": "neutral",
+        "reason": "This structural capital shift implies increased competition and potentially higher valuations in private markets, while also impacting long-term demand dynamics for public equities."
+      },
+      {
+        "title": "Spain's Pablo Hernández de Cos Poised to Lead European Central Bank",
+        "summary": "Pablo Hernández de Cos, Governor of the Bank of Spain, is set to assume a leadership role at the European Central Bank. This appointment signals potential continuity or a slight shift in the ECB's monetary policy direction. His influence will be crucial for Eurozone interest rate policy, liquidity conditions, and the euro's trajectory.",
+        "sentiment": "neutral",
+        "reason": "This leadership transition implies a potential recalibration of Eurozone monetary policy, impacting European bond yields and the EUR/USD exchange rate."
+      },
+      {
+        "title": "Dollar Hovers Near 22-Month Peak Amid AI Concerns",
+        "summary": "The US dollar continues to trade near a 22-month high, reflecting ongoing investor preference for safe-haven assets and tighter US financial conditions. Persistent dollar strength impacts multinational corporate earnings, commodity prices, and capital flows to emerging markets. A strong dollar generally tightens global financial conditions, potentially curbing risk appetite.",
+        "sentiment": "neutral",
+        "reason": "Sustained dollar strength pressures non-US corporate earnings and commodity prices, suggesting caution for exporters and commodity-sensitive investments."
+      },
+      {
+        "title": "Historical Study Predicts 'Major Market Collapse'",
+        "summary": "A 170-year historical study suggests an impending 'major market collapse,' drawing parallels to past market cycles. While historical correlations are not predictive, such warnings can significantly influence investor psychology and risk aversion. Widespread reporting of this study could fuel defensive positioning and exacerbate market volatility, even without immediate fundamental triggers.",
+        "sentiment": "bear",
+        "reason": "This widely publicized forecast will likely amplify bearish sentiment, driving demand for defensive assets like bonds and gold while potentially increasing equity market downside risk."
+      },
+      {
+        "title": "US Tariff-Hike Threats Increase Pressure for New Trade Deals",
+        "summary": "The US government's persistent threats of tariff hikes are intensifying pressure on trading partners to negotiate new trade agreements. This tactic reflects a broader strategy to reshape global trade dynamics and protect domestic industries. These actions create uncertainty for global supply chains and could lead to retaliatory measures, impacting multinational corporate earnings.",
+        "sentiment": "bear",
+        "reason": "Renewed tariff threats introduce trade policy uncertainty, potentially disrupting global supply chains and negatively affecting multinational corporations dependent on cross-border trade."
+      },
+      {
+        "title": "Stock Futures Tick Higher as Volatile Holiday Week Concludes",
+        "summary": "Stock futures edged higher as Wall Street prepared to close out a volatile holiday-shortened trading week. This modest upward movement reflects cautious optimism or short-covering after recent market fluctuations. The slight bounce indicates a potential for near-term consolidation but does not negate underlying market uncertainties.",
+        "sentiment": "neutral",
+        "reason": "This observed short-term market resilience offers a tactical entry point for select growth equities following recent volatility."
+      }
+    ],
+    "keywords": [
+      "#Geopolitics",
+      "#CapitalFlows",
+      "#MacroeconomicData"
+    ],
+    "marketSentiment": "Global markets navigate persistent geopolitical friction and shifts in institutional capital, with economic data providing tactical signals."
+  }
+}
