@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-29",
+  "timestamp": "2026-11-29T03:07:45.722Z",
+  "newsCount": 52,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 25,
+    "rating": "extreme fear",
+    "timestamp": "2026-11-27T23:59:59+00:00"
+  },
+  "oneWayIndex": {
+    "score": 71,
+    "direction": "bear",
+    "label": "Strong One-Way Trend",
+    "components": {
+      "adx": 60,
+      "maAlignment": 67,
+      "rsiTrend": 100,
+      "bbWidth": 100,
+      "vix": 45,
+      "volume": 40,
+      "fearGreed": 90
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "Iran-Houthi Escalation Threatens Saudi Energy Infrastructure",
+        "summary": "Houthi attacks intensify, directly threatening Saudi Arabian energy facilities. This escalation increases supply risk in global oil markets, pushing crude prices higher. Geopolitical tensions in the Middle East now pose a material threat to global energy stability.",
+        "sentiment": "bear",
+        "reason": "Increased geopolitical risk premium and potential for supply disruption in oil markets."
+      },
+      {
+        "title": "S&P Downgrades France Credit Outlook to Negative",
+        "summary": "S&P Global Ratings revised France's sovereign credit outlook to negative from stable, citing mounting budget pressures. This signals weakening fiscal health in Europe's second-largest economy. The revision increases borrowing costs for France and raises concerns about broader Eurozone stability.",
+        "sentiment": "bear",
+        "reason": "Higher French bond yields and potential for widening sovereign spreads across the Eurozone."
+      },
+      {
+        "title": "US Households Hold 40% of Financial Assets in Equities",
+        "summary": "US household financial assets now comprise 40% US equities, a historical high. This concentration indicates significant retail investor exposure to market volatility. Sustained equity weakness, particularly in AI-related names, risks a negative wealth effect impacting consumer spending.",
+        "sentiment": "bear",
+        "reason": "Heightened systemic risk for US equity markets due to concentrated retail exposure and potential for significant downside."
+      },
+      {
+        "title": "United Fidelity Bank Seized in Largest US Bank Failure This Year",
+        "summary": "United Fidelity Bank has been seized, marking the largest US bank failure of 2024. While not immediately systemic, this event signals persistent stress within regional banking. It warrants close monitoring for potential contagion and regulatory responses.",
+        "sentiment": "neutral",
+        "reason": "Increased scrutiny on regional bank balance sheets and potential for selective asset rotation out of smaller financial institutions."
+      },
+      {
+        "title": "AI Data Center Boom Strains US Construction Labor",
+        "summary": "The rapid expansion of AI data centers is causing significant strain on construction labor in the U.S. This bottleneck will lead to higher development costs and potential delays for new AI infrastructure projects. Companies reliant on rapid AI infrastructure build-out face rising capital expenditures and slower deployment timelines.",
+        "sentiment": "bear",
+        "reason": "Increased operating costs and CapEx for AI-centric technology firms and data center REITs."
+      },
+      {
+        "title": "South Korea's Central Bank Cites Semiconductor Boom for Economic Support",
+        "summary": "The Bank of Korea reports the semiconductor boom generated ₩576 trillion in excess value, bolstering consumption and investment. This affirms the critical role of semiconductors as a global growth driver. The sustained strength in this sector supports related technology and industrial equities.",
+        "sentiment": "bull",
+        "reason": "Positive outlook for semiconductor manufacturing and technology hardware sectors, underpinning global industrial growth."
+      },
+      {
+        "title": "Berkshire Hathaway Utility Faces Billions in Wildfire Claims",
+        "summary": "Oregon's high court is reviewing wildfire claims against a Berkshire Hathaway utility, potentially exposing it to billions in liabilities. This case highlights growing climate-related risks for regulated utilities. Significant judgments could pressure utility earnings and rate structures across the sector.",
+        "sentiment": "bear",
+        "reason": "Increased regulatory and litigation risk for utility companies, potentially impacting dividend policies and credit ratings."
+      },
+      {
+        "title": "Ukraine Strikes Russian Refinery, Pipeline Facilities",
+        "summary": "Ukraine conducted fresh strikes on Russian refinery and Transneft pipeline units. This action maintains pressure on Russia's energy infrastructure, reducing refined product output. Such attacks contribute to sustained volatility in global crude and refined product markets.",
+        "sentiment": "neutral",
+        "reason": "Ongoing geopolitical premium on crude oil prices and continued uncertainty for global energy supply chains."
+      },
+      {
+        "title": "Iran Reportedly Using Starlink in Attacks on US Forces",
+        "summary": "The Washington Post reports Iran has used Elon Musk's Starlink satellite internet service in attacks against U.S. forces. This development raises significant questions about technology export controls and sanctions enforcement. It exposes commercial satellite communication providers to heightened geopolitical scrutiny and regulatory risk.",
+        "sentiment": "bear",
+        "reason": "Increased regulatory and geopolitical risk for commercial satellite and dual-use technology companies, potentially impacting international operations."
+      },
+      {
+        "title": "Saudi Arabia Reprioritizes Vision 2030 Spending",
+        "summary": "Saudi Arabia is reportedly recalibrating its Vision 2030 spending due to economic and security pressures. This shift implies a reallocation of substantial government capital. Certain mega-projects may face delays or reduced scope, impacting related contractors and foreign direct investment.",
+        "sentiment": "neutral",
+        "reason": "Potential re-evaluation of exposure to Saudi-centric infrastructure and tourism projects, shifting capital towards defense or social spending."
+      }
+    ],
+    "keywords": [
+      "#Geopolitics",
+      "#SovereignDebt",
+      "#TechInfrastructure"
+    ],
+    "marketSentiment": "Global markets navigate persistent geopolitical risks, moderate growth drivers, and localized credit concerns."
+  }
+}
