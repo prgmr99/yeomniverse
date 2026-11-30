@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-29",
-  "timestamp": "2026-11-29T03:07:45.722Z",
-  "newsCount": 52,
+  "date": "2026-11-30",
+  "timestamp": "2026-11-30T03:36:58.367Z",
+  "newsCount": 54,
   "outputLanguage": "en",
   "fearGreedIndex": {
     "score": 25,
@@ -25,71 +25,71 @@
   "analysis": {
     "topNews": [
       {
-        "title": "Iran-Houthi Escalation Threatens Saudi Energy Infrastructure",
-        "summary": "Houthi attacks intensify, directly threatening Saudi Arabian energy facilities. This escalation increases supply risk in global oil markets, pushing crude prices higher. Geopolitical tensions in the Middle East now pose a material threat to global energy stability.",
+        "title": "BOJ Signals Imminent Rate Hike Amid Rising Inflation Expectations",
+        "summary": "Bank of Japan officials now signal a strong likelihood of a December rate hike, moving away from negative interest rates. This shift is driven by expectations that core inflation could exceed 3% by 2027, justifying a tighter monetary stance. The move unwinds years of ultra-loose policy, impacting global carry trades and Japanese asset valuations.",
         "sentiment": "bear",
-        "reason": "Increased geopolitical risk premium and potential for supply disruption in oil markets."
+        "reason": "A hawkish BoJ stance will likely strengthen the JPY and put upward pressure on JGB yields, leading to a reallocation of global capital previously seeking yield abroad."
       },
       {
-        "title": "S&P Downgrades France Credit Outlook to Negative",
-        "summary": "S&P Global Ratings revised France's sovereign credit outlook to negative from stable, citing mounting budget pressures. This signals weakening fiscal health in Europe's second-largest economy. The revision increases borrowing costs for France and raises concerns about broader Eurozone stability.",
+        "title": "China's Factory Activity Contracts for Second Consecutive Month",
+        "summary": "China's factory activity contracted for a second straight month in November, marking the fourth contraction in five months. This sustained weakness indicates a faltering economic recovery, despite recent government support measures. The deceleration in the world's second-largest economy signals reduced global demand for commodities and finished goods, impacting multinational corporate earnings.",
         "sentiment": "bear",
-        "reason": "Higher French bond yields and potential for widening sovereign spreads across the Eurozone."
+        "reason": "Persistent weakness in China's manufacturing sector will weigh on commodity prices, global cyclicals, and equity markets tied to Chinese demand."
       },
       {
-        "title": "US Households Hold 40% of Financial Assets in Equities",
-        "summary": "US household financial assets now comprise 40% US equities, a historical high. This concentration indicates significant retail investor exposure to market volatility. Sustained equity weakness, particularly in AI-related names, risks a negative wealth effect impacting consumer spending.",
+        "title": "Third Tanker Reportedly Struck by Mine in Strait of Hormuz",
+        "summary": "A third tanker reportedly struck a naval mine in the Strait of Hormuz, with Iran’s Revolutionary Guard Corps claiming responsibility. This incident heightens geopolitical tensions in a critical global shipping choke point. Such an escalation risks disrupting oil supplies, increasing shipping insurance premiums, and pushing crude prices higher.",
         "sentiment": "bear",
-        "reason": "Heightened systemic risk for US equity markets due to concentrated retail exposure and potential for significant downside."
+        "reason": "Escalating maritime incidents in the Strait of Hormuz increase the geopolitical risk premium in crude oil futures and global shipping stocks."
       },
       {
-        "title": "United Fidelity Bank Seized in Largest US Bank Failure This Year",
-        "summary": "United Fidelity Bank has been seized, marking the largest US bank failure of 2024. While not immediately systemic, this event signals persistent stress within regional banking. It warrants close monitoring for potential contagion and regulatory responses.",
+        "title": "US to Widen China AI Chip Access Crackdown",
+        "summary": "Washington plans to further crack down on China's access to advanced AI chips, potentially widening the technology gap between the two nations. This move aims to curb China's technological advancements, particularly in military applications. The ongoing tech rivalry will create headwinds for global semiconductor manufacturers with significant Chinese exposure and accelerate supply chain de-risking efforts.",
+        "sentiment": "bear",
+        "reason": "Expanded US export controls on AI chips will negatively impact semiconductor companies reliant on the China market and drive further bifurcation in global tech supply chains."
+      },
+      {
+        "title": "OPEC+ Fails to Agree on 2027 Production Decisions Amid Internal Rifts",
+        "summary": "OPEC+ members failed to reach a consensus on key long-term production decisions for 2027, highlighting emerging rifts within the alliance. This disagreement signals potential challenges to coordinated supply management in the coming years. The lack of a clear future strategy introduces uncertainty into global oil supply projections and could lead to increased price volatility.",
         "sentiment": "neutral",
-        "reason": "Increased scrutiny on regional bank balance sheets and potential for selective asset rotation out of smaller financial institutions."
+        "reason": "OPEC+ disunity on future production targets will contribute to greater uncertainty in the long-term oil price outlook, affecting energy sector investment."
       },
       {
-        "title": "AI Data Center Boom Strains US Construction Labor",
-        "summary": "The rapid expansion of AI data centers is causing significant strain on construction labor in the U.S. This bottleneck will lead to higher development costs and potential delays for new AI infrastructure projects. Companies reliant on rapid AI infrastructure build-out face rising capital expenditures and slower deployment timelines.",
-        "sentiment": "bear",
-        "reason": "Increased operating costs and CapEx for AI-centric technology firms and data center REITs."
-      },
-      {
-        "title": "South Korea's Central Bank Cites Semiconductor Boom for Economic Support",
-        "summary": "The Bank of Korea reports the semiconductor boom generated ₩576 trillion in excess value, bolstering consumption and investment. This affirms the critical role of semiconductors as a global growth driver. The sustained strength in this sector supports related technology and industrial equities.",
+        "title": "Nvidia CEO Jensen Huang's Upcoming Remarks Pivotal for AI Trade",
+        "summary": "Jensen Huang, CEO of Nvidia, is scheduled to make key announcements next week, expected to shape the trajectory of the artificial intelligence sector. His statements often provide crucial insights into technological advancements and market demand for AI infrastructure. These remarks will likely act as a near-term catalyst, influencing sentiment and capital allocation within AI-related equities and venture investments.",
         "sentiment": "bull",
-        "reason": "Positive outlook for semiconductor manufacturing and technology hardware sectors, underpinning global industrial growth."
+        "reason": "Jensen Huang's guidance will provide direct directional cues for investment in the semiconductor and broader artificial intelligence technology sectors."
       },
       {
-        "title": "Berkshire Hathaway Utility Faces Billions in Wildfire Claims",
-        "summary": "Oregon's high court is reviewing wildfire claims against a Berkshire Hathaway utility, potentially exposing it to billions in liabilities. This case highlights growing climate-related risks for regulated utilities. Significant judgments could pressure utility earnings and rate structures across the sector.",
+        "title": "Dollar Hovers Near 20-Month High on AI Rally and Hawkish Fed Bets",
+        "summary": "The US Dollar is trading near a 20-month high, fueled by continued investor enthusiasm for AI-driven equities and expectations of a sustained hawkish stance from the Federal Reserve. This strength reflects significant capital inflows into US assets and a perceived yield advantage over other major currencies. A strong dollar impacts global trade, corporate earnings for multinational firms, and puts pressure on emerging market currencies and debt.",
+        "sentiment": "bull",
+        "reason": "Persistent dollar strength driven by AI inflows and Fed policy expectations will create headwinds for emerging market assets and US multinational earnings."
+      },
+      {
+        "title": "North Korea's Kim Jong Un to Visit China at Xi's Invitation",
+        "summary": "North Korean leader Kim Jong Un is slated to visit China at the invitation of President Xi Jinping, signaling strengthening ties between the two nations. This high-level meeting could reinforce a strategic alliance, particularly in response to perceived Western pressure. The visit will raise geopolitical concerns regarding regional stability, potentially impacting defense sector investments and broader diplomatic relations.",
         "sentiment": "bear",
-        "reason": "Increased regulatory and litigation risk for utility companies, potentially impacting dividend policies and credit ratings."
+        "reason": "The strengthening China-North Korea axis heightens geopolitical risk in Northeast Asia, potentially boosting demand for defense sector assets."
       },
       {
-        "title": "Ukraine Strikes Russian Refinery, Pipeline Facilities",
-        "summary": "Ukraine conducted fresh strikes on Russian refinery and Transneft pipeline units. This action maintains pressure on Russia's energy infrastructure, reducing refined product output. Such attacks contribute to sustained volatility in global crude and refined product markets.",
-        "sentiment": "neutral",
-        "reason": "Ongoing geopolitical premium on crude oil prices and continued uncertainty for global energy supply chains."
-      },
-      {
-        "title": "Iran Reportedly Using Starlink in Attacks on US Forces",
-        "summary": "The Washington Post reports Iran has used Elon Musk's Starlink satellite internet service in attacks against U.S. forces. This development raises significant questions about technology export controls and sanctions enforcement. It exposes commercial satellite communication providers to heightened geopolitical scrutiny and regulatory risk.",
+        "title": "Rising Cost Pressures Crimp UK Business Optimism",
+        "summary": "Surveys indicate that rising cost pressures are significantly reducing business optimism across the United Kingdom. This environment suggests persistent inflationary challenges alongside weakening demand, straining corporate profitability. The dampened outlook could prompt a more cautious approach from the Bank of England and signal a deceleration in UK economic growth, impacting local equities and the Sterling.",
         "sentiment": "bear",
-        "reason": "Increased regulatory and geopolitical risk for commercial satellite and dual-use technology companies, potentially impacting international operations."
+        "reason": "Worsening UK business sentiment due to cost pressures suggests weaker corporate earnings and a potential slowdown in economic activity, weighing on UK equities and the Sterling."
       },
       {
-        "title": "Saudi Arabia Reprioritizes Vision 2030 Spending",
-        "summary": "Saudi Arabia is reportedly recalibrating its Vision 2030 spending due to economic and security pressures. This shift implies a reallocation of substantial government capital. Certain mega-projects may face delays or reduced scope, impacting related contractors and foreign direct investment.",
+        "title": "Israel Approves Initial Pilot of International Stabilization Force in Gaza",
+        "summary": "Israel has approved an initial pilot program for an international stabilization force to operate in Gaza, marking a potential shift in the conflict's management. This move could signal a path towards greater international involvement and a phased de-escalation of hostilities. The deployment may reduce immediate regional risk premiums, while also introducing new complexities regarding governance and humanitarian aid distribution.",
         "sentiment": "neutral",
-        "reason": "Potential re-evaluation of exposure to Saudi-centric infrastructure and tourism projects, shifting capital towards defense or social spending."
+        "reason": "The introduction of an international force in Gaza marks a new phase of the conflict, potentially reducing immediate regional risk premiums but adding long-term political uncertainties."
       }
     ],
     "keywords": [
-      "#Geopolitics",
-      "#SovereignDebt",
-      "#TechInfrastructure"
+      "#BOJShift",
+      "#ChinaEconomy",
+      "#GeopoliticalTension"
     ],
-    "marketSentiment": "Global markets navigate persistent geopolitical risks, moderate growth drivers, and localized credit concerns."
+    "marketSentiment": "Global capital navigates divergent central bank policy, escalating geopolitical friction, and uneven economic growth."
   }
 }

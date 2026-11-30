@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-30",
+  "timestamp": "2026-11-30T03:36:58.367Z",
+  "newsCount": 54,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 25,
+    "rating": "extreme fear",
+    "timestamp": "2026-11-27T23:59:59+00:00"
+  },
+  "oneWayIndex": {
+    "score": 71,
+    "direction": "bear",
+    "label": "Strong One-Way Trend",
+    "components": {
+      "adx": 60,
+      "maAlignment": 67,
+      "rsiTrend": 100,
+      "bbWidth": 100,
+      "vix": 45,
+      "volume": 40,
+      "fearGreed": 90
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "BOJ Signals Imminent Rate Hike Amid Rising Inflation Expectations",
+        "summary": "Bank of Japan officials now signal a strong likelihood of a December rate hike, moving away from negative interest rates. This shift is driven by expectations that core inflation could exceed 3% by 2027, justifying a tighter monetary stance. The move unwinds years of ultra-loose policy, impacting global carry trades and Japanese asset valuations.",
+        "sentiment": "bear",
+        "reason": "A hawkish BoJ stance will likely strengthen the JPY and put upward pressure on JGB yields, leading to a reallocation of global capital previously seeking yield abroad."
+      },
+      {
+        "title": "China's Factory Activity Contracts for Second Consecutive Month",
+        "summary": "China's factory activity contracted for a second straight month in November, marking the fourth contraction in five months. This sustained weakness indicates a faltering economic recovery, despite recent government support measures. The deceleration in the world's second-largest economy signals reduced global demand for commodities and finished goods, impacting multinational corporate earnings.",
+        "sentiment": "bear",
+        "reason": "Persistent weakness in China's manufacturing sector will weigh on commodity prices, global cyclicals, and equity markets tied to Chinese demand."
+      },
+      {
+        "title": "Third Tanker Reportedly Struck by Mine in Strait of Hormuz",
+        "summary": "A third tanker reportedly struck a naval mine in the Strait of Hormuz, with Iran’s Revolutionary Guard Corps claiming responsibility. This incident heightens geopolitical tensions in a critical global shipping choke point. Such an escalation risks disrupting oil supplies, increasing shipping insurance premiums, and pushing crude prices higher.",
+        "sentiment": "bear",
+        "reason": "Escalating maritime incidents in the Strait of Hormuz increase the geopolitical risk premium in crude oil futures and global shipping stocks."
+      },
+      {
+        "title": "US to Widen China AI Chip Access Crackdown",
+        "summary": "Washington plans to further crack down on China's access to advanced AI chips, potentially widening the technology gap between the two nations. This move aims to curb China's technological advancements, particularly in military applications. The ongoing tech rivalry will create headwinds for global semiconductor manufacturers with significant Chinese exposure and accelerate supply chain de-risking efforts.",
+        "sentiment": "bear",
+        "reason": "Expanded US export controls on AI chips will negatively impact semiconductor companies reliant on the China market and drive further bifurcation in global tech supply chains."
+      },
+      {
+        "title": "OPEC+ Fails to Agree on 2027 Production Decisions Amid Internal Rifts",
+        "summary": "OPEC+ members failed to reach a consensus on key long-term production decisions for 2027, highlighting emerging rifts within the alliance. This disagreement signals potential challenges to coordinated supply management in the coming years. The lack of a clear future strategy introduces uncertainty into global oil supply projections and could lead to increased price volatility.",
+        "sentiment": "neutral",
+        "reason": "OPEC+ disunity on future production targets will contribute to greater uncertainty in the long-term oil price outlook, affecting energy sector investment."
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang's Upcoming Remarks Pivotal for AI Trade",
+        "summary": "Jensen Huang, CEO of Nvidia, is scheduled to make key announcements next week, expected to shape the trajectory of the artificial intelligence sector. His statements often provide crucial insights into technological advancements and market demand for AI infrastructure. These remarks will likely act as a near-term catalyst, influencing sentiment and capital allocation within AI-related equities and venture investments.",
+        "sentiment": "bull",
+        "reason": "Jensen Huang's guidance will provide direct directional cues for investment in the semiconductor and broader artificial intelligence technology sectors."
+      },
+      {
+        "title": "Dollar Hovers Near 20-Month High on AI Rally and Hawkish Fed Bets",
+        "summary": "The US Dollar is trading near a 20-month high, fueled by continued investor enthusiasm for AI-driven equities and expectations of a sustained hawkish stance from the Federal Reserve. This strength reflects significant capital inflows into US assets and a perceived yield advantage over other major currencies. A strong dollar impacts global trade, corporate earnings for multinational firms, and puts pressure on emerging market currencies and debt.",
+        "sentiment": "bull",
+        "reason": "Persistent dollar strength driven by AI inflows and Fed policy expectations will create headwinds for emerging market assets and US multinational earnings."
+      },
+      {
+        "title": "North Korea's Kim Jong Un to Visit China at Xi's Invitation",
+        "summary": "North Korean leader Kim Jong Un is slated to visit China at the invitation of President Xi Jinping, signaling strengthening ties between the two nations. This high-level meeting could reinforce a strategic alliance, particularly in response to perceived Western pressure. The visit will raise geopolitical concerns regarding regional stability, potentially impacting defense sector investments and broader diplomatic relations.",
+        "sentiment": "bear",
+        "reason": "The strengthening China-North Korea axis heightens geopolitical risk in Northeast Asia, potentially boosting demand for defense sector assets."
+      },
+      {
+        "title": "Rising Cost Pressures Crimp UK Business Optimism",
+        "summary": "Surveys indicate that rising cost pressures are significantly reducing business optimism across the United Kingdom. This environment suggests persistent inflationary challenges alongside weakening demand, straining corporate profitability. The dampened outlook could prompt a more cautious approach from the Bank of England and signal a deceleration in UK economic growth, impacting local equities and the Sterling.",
+        "sentiment": "bear",
+        "reason": "Worsening UK business sentiment due to cost pressures suggests weaker corporate earnings and a potential slowdown in economic activity, weighing on UK equities and the Sterling."
+      },
+      {
+        "title": "Israel Approves Initial Pilot of International Stabilization Force in Gaza",
+        "summary": "Israel has approved an initial pilot program for an international stabilization force to operate in Gaza, marking a potential shift in the conflict's management. This move could signal a path towards greater international involvement and a phased de-escalation of hostilities. The deployment may reduce immediate regional risk premiums, while also introducing new complexities regarding governance and humanitarian aid distribution.",
+        "sentiment": "neutral",
+        "reason": "The introduction of an international force in Gaza marks a new phase of the conflict, potentially reducing immediate regional risk premiums but adding long-term political uncertainties."
+      }
+    ],
+    "keywords": [
+      "#BOJShift",
+      "#ChinaEconomy",
+      "#GeopoliticalTension"
+    ],
+    "marketSentiment": "Global capital navigates divergent central bank policy, escalating geopolitical friction, and uneven economic growth."
+  }
+}
