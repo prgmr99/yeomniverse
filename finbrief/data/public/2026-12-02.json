@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-02",
+  "timestamp": "2026-12-02T17:39:52.972Z",
+  "newsCount": 54,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 32,
+    "rating": "fear",
+    "timestamp": "2026-12-02T17:37:33+00:00"
+  },
+  "oneWayIndex": {
+    "score": 54,
+    "direction": "bear",
+    "label": "Moderate Trend",
+    "components": {
+      "adx": 60,
+      "maAlignment": 67,
+      "rsiTrend": 10,
+      "bbWidth": 100,
+      "vix": 20,
+      "volume": 40,
+      "fearGreed": 70
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "ECB Officials Signal Further Rate Hikes Amid Persistent Inflation Pressures",
+        "summary": "European Central Bank officials, including Chief Economist Lane, backed upcoming rate hikes as the inflation peak remains ahead. The commentary underscores the central bank's resolve to combat stubborn price pressures despite growth headwinds. This stance will compress European equity valuations and strengthen the euro against major trading partners.",
+        "sentiment": "bear",
+        "reason": "Short European bank and cyclical equities while maintaining a defensive posture on euro-denominated fixed income."
+      },
+      {
+        "title": "Private Payrolls Add 76,000 Jobs in November, Signaling a Cooling Labor Market",
+        "summary": "U.S. private businesses added a mild 76,000 jobs in November, matching expectations in a low-hire, low-fire labor market. This data confirms ongoing economic deceleration without triggering immediate recessionary panic. Bond yields should stabilize as the Federal Reserve weighs its next policy move against softening employment metrics.",
+        "sentiment": "neutral",
+        "reason": "Overweight duration in U.S. Treasuries as the labor market cools toward neutral equilibrium."
+      },
+      {
+        "title": "Nvidia Faces Congressional Scrutiny Over Export Controls and Alleged Chip Smuggling",
+        "summary": "Lawmakers subjected Nvidia executives and legal counsel to intense questioning regarding export compliance and illicit chip shipments to China. The political intervention creates regulatory overhang and threatens the company's vital Asian revenue streams. Consequently, high-multiple technology shares face multiple contraction and increased volatility.",
+        "sentiment": "bear",
+        "reason": "Underweight mega-cap semiconductor equities and hedge technology sector downside via options."
+      },
+      {
+        "title": "BlackRock Launches Hybrid ETFs to Bridge Public and Private Market Access",
+        "summary": "BlackRock has unveiled a suite of hybrid exchange-traded funds designed to integrate private market assets into traditional portfolios. This product innovation lowers liquidity barriers for retail and institutional allocators seeking alternative yields. The shift will accelerate capital flows away from traditional fixed income toward private credit and equity structures.",
+        "sentiment": "bull",
+        "reason": "Overweight alternative asset managers and private credit vehicles positioned to capture retail inflow democratization."
+      },
+      {
+        "title": "Yen Breaches 161 per Dollar Level, Heightening Intervention Risks",
+        "summary": "The Japanese yen weakened past the critical 161 threshold against the U.S. dollar amid diverging monetary policies. Japanese authorities are now under intense pressure to execute direct currency intervention in foreign exchange markets. Global macro funds must prepare for sudden liquidity shocks and heightened volatility in cross-border carry trades.",
+        "sentiment": "bear",
+        "reason": "Short USD/JPY via options structures to hedge against sudden Ministry of Finance intervention."
+      },
+      {
+        "title": "Private Equity Targets Low-Return Japanese Supermarket Sector for Restructuring",
+        "summary": "Japanese supermarket chains with persistently low return on equity have become prime targets for private equity buyouts. Corporate governance reforms and cheap domestic financing are unlocking deep-value operational turnarounds in Japan. This trend validates an active allocation strategy toward Japanese domestic value equities.",
+        "sentiment": "bull",
+        "reason": "Overweight Japanese domestic value equities and small-cap value baskets exposed to activist restructuring."
+      },
+      {
+        "title": "France Pushes for Joint EU Treasury to Issue Sovereign Debt",
+        "summary": "French officials have renewed calls for a centralized European Union treasury capable of issuing joint debt instruments. Such a mechanism would deepen European capital markets and provide a unified safe asset benchmark comparable to U.S. Treasuries. This structural shift would narrow peripheral bond spreads and enhance the structural appeal of European sovereign debt.",
+        "sentiment": "bull",
+        "reason": "Overweight peripheral European sovereign debt, specifically Italian and Spanish benchmark bonds."
+      },
+      {
+        "title": "Macy's Shares Plunge 15 Percent Following Weak Holiday Guidance",
+        "summary": "Macy's stock dropped sharply after management issued holiday guidance that severely underwhelmed Wall Street expectations. Consumers are exhibiting extreme selectivity, restricting discretionary spending to high-value or essential retail categories. This retail miss signals margin compression across traditional department store operators heading into year-end.",
+        "sentiment": "bear",
+        "reason": "Short traditional department store retailers and discretionary consumer stock baskets."
+      },
+      {
+        "title": "Ford Recalls 800,000 SUVs Following Carbon Monoxide Leaks and Fatalities",
+        "summary": "Ford Motor Company initiated a recall of 800,000 U.S. SUVs due to hazardous carbon monoxide leaks linked to two deaths. The safety failure introduces substantial warranty repair costs and reputational damage to the automaker's truck division. Investors should anticipate near-term margin degradation and cash flow pressure for the company.",
+        "sentiment": "bear",
+        "reason": "Underweight Ford equity and long automotive sector credit default swaps as litigation risk rises."
+      },
+      {
+        "title": "Legacy of Warren Buffett Closes an Era for Value Investing Disciplines",
+        "summary": "The passing of Berkshire Hathaway leader Warren Buffett marks the definitive end of an era defined by disciplined long-term value investing. Markets are losing a stabilizing anchor as speculative retail participation and algorithmic trading dominate daily price action. Portfolio managers must adapt to an environment where the traditional Buffett premium is permanently removed from holding structures.",
+        "sentiment": "neutral",
+        "reason": "Rotate portfolios toward high-free-cash-flow compounders while avoiding speculative momentum traps."
+      }
+    ],
+    "keywords": [
+      "#MonetaryPolicy",
+      "#PrivateMarkets",
+      "#GeopoliticalRisk"
+    ],
+    "marketSentiment": "Equities trade mixed as cooling labor data clashes with persistent central bank hawkishness and regulatory headwinds in technology."
+  }
+}

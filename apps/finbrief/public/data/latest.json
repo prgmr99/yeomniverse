@@ -1,95 +1,95 @@
 {
-  "date": "2026-11-30",
-  "timestamp": "2026-11-30T03:36:58.367Z",
+  "date": "2026-12-02",
+  "timestamp": "2026-12-02T17:39:52.972Z",
   "newsCount": 54,
   "outputLanguage": "en",
   "fearGreedIndex": {
-    "score": 25,
-    "rating": "extreme fear",
-    "timestamp": "2026-11-27T23:59:59+00:00"
+    "score": 32,
+    "rating": "fear",
+    "timestamp": "2026-12-02T17:37:33+00:00"
   },
   "oneWayIndex": {
-    "score": 71,
+    "score": 54,
     "direction": "bear",
-    "label": "Strong One-Way Trend",
+    "label": "Moderate Trend",
     "components": {
       "adx": 60,
       "maAlignment": 67,
-      "rsiTrend": 100,
+      "rsiTrend": 10,
       "bbWidth": 100,
-      "vix": 45,
+      "vix": 20,
       "volume": 40,
-      "fearGreed": 90
+      "fearGreed": 70
     }
   },
   "analysis": {
     "topNews": [
       {
-        "title": "BOJ Signals Imminent Rate Hike Amid Rising Inflation Expectations",
-        "summary": "Bank of Japan officials now signal a strong likelihood of a December rate hike, moving away from negative interest rates. This shift is driven by expectations that core inflation could exceed 3% by 2027, justifying a tighter monetary stance. The move unwinds years of ultra-loose policy, impacting global carry trades and Japanese asset valuations.",
+        "title": "ECB Officials Signal Further Rate Hikes Amid Persistent Inflation Pressures",
+        "summary": "European Central Bank officials, including Chief Economist Lane, backed upcoming rate hikes as the inflation peak remains ahead. The commentary underscores the central bank's resolve to combat stubborn price pressures despite growth headwinds. This stance will compress European equity valuations and strengthen the euro against major trading partners.",
         "sentiment": "bear",
-        "reason": "A hawkish BoJ stance will likely strengthen the JPY and put upward pressure on JGB yields, leading to a reallocation of global capital previously seeking yield abroad."
+        "reason": "Short European bank and cyclical equities while maintaining a defensive posture on euro-denominated fixed income."
       },
       {
-        "title": "China's Factory Activity Contracts for Second Consecutive Month",
-        "summary": "China's factory activity contracted for a second straight month in November, marking the fourth contraction in five months. This sustained weakness indicates a faltering economic recovery, despite recent government support measures. The deceleration in the world's second-largest economy signals reduced global demand for commodities and finished goods, impacting multinational corporate earnings.",
-        "sentiment": "bear",
-        "reason": "Persistent weakness in China's manufacturing sector will weigh on commodity prices, global cyclicals, and equity markets tied to Chinese demand."
-      },
-      {
-        "title": "Third Tanker Reportedly Struck by Mine in Strait of Hormuz",
-        "summary": "A third tanker reportedly struck a naval mine in the Strait of Hormuz, with Iran’s Revolutionary Guard Corps claiming responsibility. This incident heightens geopolitical tensions in a critical global shipping choke point. Such an escalation risks disrupting oil supplies, increasing shipping insurance premiums, and pushing crude prices higher.",
-        "sentiment": "bear",
-        "reason": "Escalating maritime incidents in the Strait of Hormuz increase the geopolitical risk premium in crude oil futures and global shipping stocks."
-      },
-      {
-        "title": "US to Widen China AI Chip Access Crackdown",
-        "summary": "Washington plans to further crack down on China's access to advanced AI chips, potentially widening the technology gap between the two nations. This move aims to curb China's technological advancements, particularly in military applications. The ongoing tech rivalry will create headwinds for global semiconductor manufacturers with significant Chinese exposure and accelerate supply chain de-risking efforts.",
-        "sentiment": "bear",
-        "reason": "Expanded US export controls on AI chips will negatively impact semiconductor companies reliant on the China market and drive further bifurcation in global tech supply chains."
-      },
-      {
-        "title": "OPEC+ Fails to Agree on 2027 Production Decisions Amid Internal Rifts",
-        "summary": "OPEC+ members failed to reach a consensus on key long-term production decisions for 2027, highlighting emerging rifts within the alliance. This disagreement signals potential challenges to coordinated supply management in the coming years. The lack of a clear future strategy introduces uncertainty into global oil supply projections and could lead to increased price volatility.",
+        "title": "Private Payrolls Add 76,000 Jobs in November, Signaling a Cooling Labor Market",
+        "summary": "U.S. private businesses added a mild 76,000 jobs in November, matching expectations in a low-hire, low-fire labor market. This data confirms ongoing economic deceleration without triggering immediate recessionary panic. Bond yields should stabilize as the Federal Reserve weighs its next policy move against softening employment metrics.",
         "sentiment": "neutral",
-        "reason": "OPEC+ disunity on future production targets will contribute to greater uncertainty in the long-term oil price outlook, affecting energy sector investment."
+        "reason": "Overweight duration in U.S. Treasuries as the labor market cools toward neutral equilibrium."
       },
       {
-        "title": "Nvidia CEO Jensen Huang's Upcoming Remarks Pivotal for AI Trade",
-        "summary": "Jensen Huang, CEO of Nvidia, is scheduled to make key announcements next week, expected to shape the trajectory of the artificial intelligence sector. His statements often provide crucial insights into technological advancements and market demand for AI infrastructure. These remarks will likely act as a near-term catalyst, influencing sentiment and capital allocation within AI-related equities and venture investments.",
-        "sentiment": "bull",
-        "reason": "Jensen Huang's guidance will provide direct directional cues for investment in the semiconductor and broader artificial intelligence technology sectors."
-      },
-      {
-        "title": "Dollar Hovers Near 20-Month High on AI Rally and Hawkish Fed Bets",
-        "summary": "The US Dollar is trading near a 20-month high, fueled by continued investor enthusiasm for AI-driven equities and expectations of a sustained hawkish stance from the Federal Reserve. This strength reflects significant capital inflows into US assets and a perceived yield advantage over other major currencies. A strong dollar impacts global trade, corporate earnings for multinational firms, and puts pressure on emerging market currencies and debt.",
-        "sentiment": "bull",
-        "reason": "Persistent dollar strength driven by AI inflows and Fed policy expectations will create headwinds for emerging market assets and US multinational earnings."
-      },
-      {
-        "title": "North Korea's Kim Jong Un to Visit China at Xi's Invitation",
-        "summary": "North Korean leader Kim Jong Un is slated to visit China at the invitation of President Xi Jinping, signaling strengthening ties between the two nations. This high-level meeting could reinforce a strategic alliance, particularly in response to perceived Western pressure. The visit will raise geopolitical concerns regarding regional stability, potentially impacting defense sector investments and broader diplomatic relations.",
+        "title": "Nvidia Faces Congressional Scrutiny Over Export Controls and Alleged Chip Smuggling",
+        "summary": "Lawmakers subjected Nvidia executives and legal counsel to intense questioning regarding export compliance and illicit chip shipments to China. The political intervention creates regulatory overhang and threatens the company's vital Asian revenue streams. Consequently, high-multiple technology shares face multiple contraction and increased volatility.",
         "sentiment": "bear",
-        "reason": "The strengthening China-North Korea axis heightens geopolitical risk in Northeast Asia, potentially boosting demand for defense sector assets."
+        "reason": "Underweight mega-cap semiconductor equities and hedge technology sector downside via options."
       },
       {
-        "title": "Rising Cost Pressures Crimp UK Business Optimism",
-        "summary": "Surveys indicate that rising cost pressures are significantly reducing business optimism across the United Kingdom. This environment suggests persistent inflationary challenges alongside weakening demand, straining corporate profitability. The dampened outlook could prompt a more cautious approach from the Bank of England and signal a deceleration in UK economic growth, impacting local equities and the Sterling.",
+        "title": "BlackRock Launches Hybrid ETFs to Bridge Public and Private Market Access",
+        "summary": "BlackRock has unveiled a suite of hybrid exchange-traded funds designed to integrate private market assets into traditional portfolios. This product innovation lowers liquidity barriers for retail and institutional allocators seeking alternative yields. The shift will accelerate capital flows away from traditional fixed income toward private credit and equity structures.",
+        "sentiment": "bull",
+        "reason": "Overweight alternative asset managers and private credit vehicles positioned to capture retail inflow democratization."
+      },
+      {
+        "title": "Yen Breaches 161 per Dollar Level, Heightening Intervention Risks",
+        "summary": "The Japanese yen weakened past the critical 161 threshold against the U.S. dollar amid diverging monetary policies. Japanese authorities are now under intense pressure to execute direct currency intervention in foreign exchange markets. Global macro funds must prepare for sudden liquidity shocks and heightened volatility in cross-border carry trades.",
         "sentiment": "bear",
-        "reason": "Worsening UK business sentiment due to cost pressures suggests weaker corporate earnings and a potential slowdown in economic activity, weighing on UK equities and the Sterling."
+        "reason": "Short USD/JPY via options structures to hedge against sudden Ministry of Finance intervention."
       },
       {
-        "title": "Israel Approves Initial Pilot of International Stabilization Force in Gaza",
-        "summary": "Israel has approved an initial pilot program for an international stabilization force to operate in Gaza, marking a potential shift in the conflict's management. This move could signal a path towards greater international involvement and a phased de-escalation of hostilities. The deployment may reduce immediate regional risk premiums, while also introducing new complexities regarding governance and humanitarian aid distribution.",
+        "title": "Private Equity Targets Low-Return Japanese Supermarket Sector for Restructuring",
+        "summary": "Japanese supermarket chains with persistently low return on equity have become prime targets for private equity buyouts. Corporate governance reforms and cheap domestic financing are unlocking deep-value operational turnarounds in Japan. This trend validates an active allocation strategy toward Japanese domestic value equities.",
+        "sentiment": "bull",
+        "reason": "Overweight Japanese domestic value equities and small-cap value baskets exposed to activist restructuring."
+      },
+      {
+        "title": "France Pushes for Joint EU Treasury to Issue Sovereign Debt",
+        "summary": "French officials have renewed calls for a centralized European Union treasury capable of issuing joint debt instruments. Such a mechanism would deepen European capital markets and provide a unified safe asset benchmark comparable to U.S. Treasuries. This structural shift would narrow peripheral bond spreads and enhance the structural appeal of European sovereign debt.",
+        "sentiment": "bull",
+        "reason": "Overweight peripheral European sovereign debt, specifically Italian and Spanish benchmark bonds."
+      },
+      {
+        "title": "Macy's Shares Plunge 15 Percent Following Weak Holiday Guidance",
+        "summary": "Macy's stock dropped sharply after management issued holiday guidance that severely underwhelmed Wall Street expectations. Consumers are exhibiting extreme selectivity, restricting discretionary spending to high-value or essential retail categories. This retail miss signals margin compression across traditional department store operators heading into year-end.",
+        "sentiment": "bear",
+        "reason": "Short traditional department store retailers and discretionary consumer stock baskets."
+      },
+      {
+        "title": "Ford Recalls 800,000 SUVs Following Carbon Monoxide Leaks and Fatalities",
+        "summary": "Ford Motor Company initiated a recall of 800,000 U.S. SUVs due to hazardous carbon monoxide leaks linked to two deaths. The safety failure introduces substantial warranty repair costs and reputational damage to the automaker's truck division. Investors should anticipate near-term margin degradation and cash flow pressure for the company.",
+        "sentiment": "bear",
+        "reason": "Underweight Ford equity and long automotive sector credit default swaps as litigation risk rises."
+      },
+      {
+        "title": "Legacy of Warren Buffett Closes an Era for Value Investing Disciplines",
+        "summary": "The passing of Berkshire Hathaway leader Warren Buffett marks the definitive end of an era defined by disciplined long-term value investing. Markets are losing a stabilizing anchor as speculative retail participation and algorithmic trading dominate daily price action. Portfolio managers must adapt to an environment where the traditional Buffett premium is permanently removed from holding structures.",
         "sentiment": "neutral",
-        "reason": "The introduction of an international force in Gaza marks a new phase of the conflict, potentially reducing immediate regional risk premiums but adding long-term political uncertainties."
+        "reason": "Rotate portfolios toward high-free-cash-flow compounders while avoiding speculative momentum traps."
       }
     ],
     "keywords": [
-      "#BOJShift",
-      "#ChinaEconomy",
-      "#GeopoliticalTension"
+      "#MonetaryPolicy",
+      "#PrivateMarkets",
+      "#GeopoliticalRisk"
     ],
-    "marketSentiment": "Global capital navigates divergent central bank policy, escalating geopolitical friction, and uneven economic growth."
+    "marketSentiment": "Equities trade mixed as cooling labor data clashes with persistent central bank hawkishness and regulatory headwinds in technology."
   }
 }
