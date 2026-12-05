@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-05",
+  "timestamp": "2026-12-05T03:43:02.787Z",
+  "newsCount": 49,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 40,
+    "rating": "fear",
+    "timestamp": "2026-12-04T23:59:54+00:00"
+  },
+  "oneWayIndex": {
+    "score": 66,
+    "direction": "bear",
+    "label": "Strong One-Way Trend",
+    "components": {
+      "adx": 60,
+      "maAlignment": 67,
+      "rsiTrend": 100,
+      "bbWidth": 70,
+      "vix": 45,
+      "volume": 40,
+      "fearGreed": 70
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "US employment drops by 6,000 in November, triggering Treasury yield slide",
+        "summary": "U.S. payrolls unexpectedly contracted by 6,000 jobs in November, confounding consensus expectations of moderate growth. This sudden deceleration in the labor market immediately compressed the 10-year Treasury yield as fixed-income markets priced in aggressive monetary easing. The data forces the Federal Reserve to reconsider its terminal rate path ahead of the upcoming policy meeting.",
+        "sentiment": "bull",
+        "reason": "Long-duration U.S. Treasuries and rate-sensitive growth equities rally as rate-cut probabilities surge."
+      },
+      {
+        "title": "Nvidia faces filing delays and material weaknesses in financial reporting controls",
+        "summary": "Nvidia delayed its 10-Q filing due to identified material weaknesses in its internal financial reporting protocols. Concurrently, CEO Jensen Huang testified before the House Intelligence committee amid bipartisan scrutiny over supply chain compliance and corporate security. The convergence of regulatory pressure and reporting friction introduces operational uncertainty for the market's primary index driver.",
+        "sentiment": "bear",
+        "reason": "Semiconductor equities and mega-cap tech indices face near-term multiple compression and heightened volatility."
+      },
+      {
+        "title": "TSMC commits $100 billion to expand Arizona semiconductor manufacturing",
+        "summary": "Taiwan Semiconductor Manufacturing Company has added $100 billion to its capital expenditure roadmap for the Arizona fabrication complex. This strategic scale-up aligns with domestic industrial policy directives to onshore critical semiconductor supply chains. The massive capital outlay secures long-term foundry capacity on U.S. soil while elevating near-term capital intensity for the firm.",
+        "sentiment": "bull",
+        "reason": "U.S. semiconductor equipment manufacturers and domestic industrial real estate benefit from sustained fab construction."
+      },
+      {
+        "title": "Bitcoin crashes below $50,000 on mounting encryption vulnerability fears",
+        "summary": "Bitcoin breached the $50,000 threshold for the first time in two years amid accelerating concerns over cryptographic security risks. Market participants are increasingly pricing in the existential threat posed by quantum computing advancements to legacy blockchain encryption. This technical breakdown has triggered automated liquidations across digital asset derivatives markets.",
+        "sentiment": "bear",
+        "reason": "Cryptocurrency tokens and digital asset proxy equities suffer severe capital outflows."
+      },
+      {
+        "title": "Hedge funds expand bullish Brent crude positions at fastest pace since August",
+        "summary": "Institutional managers aggressively accelerated net-long bets on Brent crude futures, marking the quickest accumulation rate in four months. This positioning shift reflects tightening physical supply balances and a reassessment of global demand resilience. Commodity trading desks are actively pricing out previous macroeconomic growth pessimisms.",
+        "sentiment": "bull",
+        "reason": "Energy sector equities and oil futures upside momentum strengthens on institutional accumulation."
+      },
+      {
+        "title": "Japan prepares household support package worth up to $18.8 billion annually",
+        "summary": "The Japanese government is finalizing a fiscal stimulus package valued at nearly $19 billion per year aimed at cushioning household consumption. This fiscal injection arrives as the Bank of Japan navigates its delicate monetary normalization path. The measure will sustain domestic demand while keeping fiscal deficit metrics in sharp focus for bond vigilantes.",
+        "sentiment": "neutral",
+        "reason": "Japanese domestic consumer equities and Japanese Government Bonds adjust to concurrent fiscal expansion and monetary tightening."
+      },
+      {
+        "title": "CFTC finalizes comprehensive regulatory framework for prediction-market event contracts",
+        "summary": "The Commodity Futures Trading Commission has established final regulatory boundaries for reviewing and overseeing event-based prediction contracts. This rule set provides institutional clarity for an asset class that has experienced exponential volume growth over the past year. Regulated market operators can now scale institutional participation without regulatory overhang.",
+        "sentiment": "bull",
+        "reason": "Alternative exchange operators and fintech infrastructure providers gain a clear runway for product expansion."
+      },
+      {
+        "title": "S&P 500 reconstitutes index ranks to include energy and healthcare equities",
+        "summary": "The S&P 500 index committee announced its periodic rebalancing, adding prominent names from the energy and healthcare sectors. Passive fund managers must adjust portfolio allocations ahead of the effective date to match benchmark weightings. This structural reconstitution will induce notable volume spikes in the targeted constituents.",
+        "sentiment": "bull",
+        "reason": "Specific large-cap energy and healthcare equities experience mandatory inflows from passive index funds."
+      },
+      {
+        "title": "ECB official highlights potential for AI adoption to drive euro zone productivity",
+        "summary": "European Central Bank policymaker Vujcic noted that artificial intelligence integration could deliver a substantial structural lift to euro zone productivity. The commentary underscores central bank focus on supply-side drivers to offset aging demographics across the continent. Widespread corporate adoption remains contingent on overcoming rigid regulatory and infrastructural bottlenecks.",
+        "sentiment": "bull",
+        "reason": "European enterprise software providers and technology infrastructure adapters receive a structural valuation tailwind."
+      },
+      {
+        "title": "US fighter jet crashes near Strait of Hormuz amid heightened geopolitical friction",
+        "summary": "A U.S. fighter jet crashed near the strategic Strait of Hormuz, with the pilot successfully rescued according to military reports. The incident elevates operational risk assessments for commercial maritime traffic navigating the critical Middle Eastern chokepoint. Energy transport insurers and shipping conglomerates are immediately re-pricing geopolitical risk premiums.",
+        "sentiment": "bear",
+        "reason": "Defense contractors and marine transport risk insurers experience heightened volatility and defensive buying."
+      }
+    ],
+    "keywords": [
+      "#InterestRates",
+      "#Semiconductors",
+      "#LaborMarket"
+    ],
+    "marketSentiment": "Equities slide as a shock contraction in November employment forces aggressive rate-cut pricing, while tech sectors absorb heavy selling pressure from regulatory and structural headwinds."
+  }
+}

@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-02",
-  "timestamp": "2026-12-02T17:39:52.972Z",
-  "newsCount": 54,
+  "date": "2026-12-05",
+  "timestamp": "2026-12-05T03:43:02.787Z",
+  "newsCount": 49,
   "outputLanguage": "en",
   "fearGreedIndex": {
-    "score": 32,
+    "score": 40,
     "rating": "fear",
-    "timestamp": "2026-12-02T17:37:33+00:00"
+    "timestamp": "2026-12-04T23:59:54+00:00"
   },
   "oneWayIndex": {
-    "score": 54,
+    "score": 66,
     "direction": "bear",
-    "label": "Moderate Trend",
+    "label": "Strong One-Way Trend",
     "components": {
       "adx": 60,
       "maAlignment": 67,
-      "rsiTrend": 10,
-      "bbWidth": 100,
-      "vix": 20,
+      "rsiTrend": 100,
+      "bbWidth": 70,
+      "vix": 45,
       "volume": 40,
       "fearGreed": 70
     }
@@ -25,71 +25,71 @@
   "analysis": {
     "topNews": [
       {
-        "title": "ECB Officials Signal Further Rate Hikes Amid Persistent Inflation Pressures",
-        "summary": "European Central Bank officials, including Chief Economist Lane, backed upcoming rate hikes as the inflation peak remains ahead. The commentary underscores the central bank's resolve to combat stubborn price pressures despite growth headwinds. This stance will compress European equity valuations and strengthen the euro against major trading partners.",
-        "sentiment": "bear",
-        "reason": "Short European bank and cyclical equities while maintaining a defensive posture on euro-denominated fixed income."
+        "title": "US employment drops by 6,000 in November, triggering Treasury yield slide",
+        "summary": "U.S. payrolls unexpectedly contracted by 6,000 jobs in November, confounding consensus expectations of moderate growth. This sudden deceleration in the labor market immediately compressed the 10-year Treasury yield as fixed-income markets priced in aggressive monetary easing. The data forces the Federal Reserve to reconsider its terminal rate path ahead of the upcoming policy meeting.",
+        "sentiment": "bull",
+        "reason": "Long-duration U.S. Treasuries and rate-sensitive growth equities rally as rate-cut probabilities surge."
       },
       {
-        "title": "Private Payrolls Add 76,000 Jobs in November, Signaling a Cooling Labor Market",
-        "summary": "U.S. private businesses added a mild 76,000 jobs in November, matching expectations in a low-hire, low-fire labor market. This data confirms ongoing economic deceleration without triggering immediate recessionary panic. Bond yields should stabilize as the Federal Reserve weighs its next policy move against softening employment metrics.",
+        "title": "Nvidia faces filing delays and material weaknesses in financial reporting controls",
+        "summary": "Nvidia delayed its 10-Q filing due to identified material weaknesses in its internal financial reporting protocols. Concurrently, CEO Jensen Huang testified before the House Intelligence committee amid bipartisan scrutiny over supply chain compliance and corporate security. The convergence of regulatory pressure and reporting friction introduces operational uncertainty for the market's primary index driver.",
+        "sentiment": "bear",
+        "reason": "Semiconductor equities and mega-cap tech indices face near-term multiple compression and heightened volatility."
+      },
+      {
+        "title": "TSMC commits $100 billion to expand Arizona semiconductor manufacturing",
+        "summary": "Taiwan Semiconductor Manufacturing Company has added $100 billion to its capital expenditure roadmap for the Arizona fabrication complex. This strategic scale-up aligns with domestic industrial policy directives to onshore critical semiconductor supply chains. The massive capital outlay secures long-term foundry capacity on U.S. soil while elevating near-term capital intensity for the firm.",
+        "sentiment": "bull",
+        "reason": "U.S. semiconductor equipment manufacturers and domestic industrial real estate benefit from sustained fab construction."
+      },
+      {
+        "title": "Bitcoin crashes below $50,000 on mounting encryption vulnerability fears",
+        "summary": "Bitcoin breached the $50,000 threshold for the first time in two years amid accelerating concerns over cryptographic security risks. Market participants are increasingly pricing in the existential threat posed by quantum computing advancements to legacy blockchain encryption. This technical breakdown has triggered automated liquidations across digital asset derivatives markets.",
+        "sentiment": "bear",
+        "reason": "Cryptocurrency tokens and digital asset proxy equities suffer severe capital outflows."
+      },
+      {
+        "title": "Hedge funds expand bullish Brent crude positions at fastest pace since August",
+        "summary": "Institutional managers aggressively accelerated net-long bets on Brent crude futures, marking the quickest accumulation rate in four months. This positioning shift reflects tightening physical supply balances and a reassessment of global demand resilience. Commodity trading desks are actively pricing out previous macroeconomic growth pessimisms.",
+        "sentiment": "bull",
+        "reason": "Energy sector equities and oil futures upside momentum strengthens on institutional accumulation."
+      },
+      {
+        "title": "Japan prepares household support package worth up to $18.8 billion annually",
+        "summary": "The Japanese government is finalizing a fiscal stimulus package valued at nearly $19 billion per year aimed at cushioning household consumption. This fiscal injection arrives as the Bank of Japan navigates its delicate monetary normalization path. The measure will sustain domestic demand while keeping fiscal deficit metrics in sharp focus for bond vigilantes.",
         "sentiment": "neutral",
-        "reason": "Overweight duration in U.S. Treasuries as the labor market cools toward neutral equilibrium."
+        "reason": "Japanese domestic consumer equities and Japanese Government Bonds adjust to concurrent fiscal expansion and monetary tightening."
       },
       {
-        "title": "Nvidia Faces Congressional Scrutiny Over Export Controls and Alleged Chip Smuggling",
-        "summary": "Lawmakers subjected Nvidia executives and legal counsel to intense questioning regarding export compliance and illicit chip shipments to China. The political intervention creates regulatory overhang and threatens the company's vital Asian revenue streams. Consequently, high-multiple technology shares face multiple contraction and increased volatility.",
-        "sentiment": "bear",
-        "reason": "Underweight mega-cap semiconductor equities and hedge technology sector downside via options."
-      },
-      {
-        "title": "BlackRock Launches Hybrid ETFs to Bridge Public and Private Market Access",
-        "summary": "BlackRock has unveiled a suite of hybrid exchange-traded funds designed to integrate private market assets into traditional portfolios. This product innovation lowers liquidity barriers for retail and institutional allocators seeking alternative yields. The shift will accelerate capital flows away from traditional fixed income toward private credit and equity structures.",
+        "title": "CFTC finalizes comprehensive regulatory framework for prediction-market event contracts",
+        "summary": "The Commodity Futures Trading Commission has established final regulatory boundaries for reviewing and overseeing event-based prediction contracts. This rule set provides institutional clarity for an asset class that has experienced exponential volume growth over the past year. Regulated market operators can now scale institutional participation without regulatory overhang.",
         "sentiment": "bull",
-        "reason": "Overweight alternative asset managers and private credit vehicles positioned to capture retail inflow democratization."
+        "reason": "Alternative exchange operators and fintech infrastructure providers gain a clear runway for product expansion."
       },
       {
-        "title": "Yen Breaches 161 per Dollar Level, Heightening Intervention Risks",
-        "summary": "The Japanese yen weakened past the critical 161 threshold against the U.S. dollar amid diverging monetary policies. Japanese authorities are now under intense pressure to execute direct currency intervention in foreign exchange markets. Global macro funds must prepare for sudden liquidity shocks and heightened volatility in cross-border carry trades.",
-        "sentiment": "bear",
-        "reason": "Short USD/JPY via options structures to hedge against sudden Ministry of Finance intervention."
-      },
-      {
-        "title": "Private Equity Targets Low-Return Japanese Supermarket Sector for Restructuring",
-        "summary": "Japanese supermarket chains with persistently low return on equity have become prime targets for private equity buyouts. Corporate governance reforms and cheap domestic financing are unlocking deep-value operational turnarounds in Japan. This trend validates an active allocation strategy toward Japanese domestic value equities.",
+        "title": "S&P 500 reconstitutes index ranks to include energy and healthcare equities",
+        "summary": "The S&P 500 index committee announced its periodic rebalancing, adding prominent names from the energy and healthcare sectors. Passive fund managers must adjust portfolio allocations ahead of the effective date to match benchmark weightings. This structural reconstitution will induce notable volume spikes in the targeted constituents.",
         "sentiment": "bull",
-        "reason": "Overweight Japanese domestic value equities and small-cap value baskets exposed to activist restructuring."
+        "reason": "Specific large-cap energy and healthcare equities experience mandatory inflows from passive index funds."
       },
       {
-        "title": "France Pushes for Joint EU Treasury to Issue Sovereign Debt",
-        "summary": "French officials have renewed calls for a centralized European Union treasury capable of issuing joint debt instruments. Such a mechanism would deepen European capital markets and provide a unified safe asset benchmark comparable to U.S. Treasuries. This structural shift would narrow peripheral bond spreads and enhance the structural appeal of European sovereign debt.",
+        "title": "ECB official highlights potential for AI adoption to drive euro zone productivity",
+        "summary": "European Central Bank policymaker Vujcic noted that artificial intelligence integration could deliver a substantial structural lift to euro zone productivity. The commentary underscores central bank focus on supply-side drivers to offset aging demographics across the continent. Widespread corporate adoption remains contingent on overcoming rigid regulatory and infrastructural bottlenecks.",
         "sentiment": "bull",
-        "reason": "Overweight peripheral European sovereign debt, specifically Italian and Spanish benchmark bonds."
+        "reason": "European enterprise software providers and technology infrastructure adapters receive a structural valuation tailwind."
       },
       {
-        "title": "Macy's Shares Plunge 15 Percent Following Weak Holiday Guidance",
-        "summary": "Macy's stock dropped sharply after management issued holiday guidance that severely underwhelmed Wall Street expectations. Consumers are exhibiting extreme selectivity, restricting discretionary spending to high-value or essential retail categories. This retail miss signals margin compression across traditional department store operators heading into year-end.",
+        "title": "US fighter jet crashes near Strait of Hormuz amid heightened geopolitical friction",
+        "summary": "A U.S. fighter jet crashed near the strategic Strait of Hormuz, with the pilot successfully rescued according to military reports. The incident elevates operational risk assessments for commercial maritime traffic navigating the critical Middle Eastern chokepoint. Energy transport insurers and shipping conglomerates are immediately re-pricing geopolitical risk premiums.",
         "sentiment": "bear",
-        "reason": "Short traditional department store retailers and discretionary consumer stock baskets."
-      },
-      {
-        "title": "Ford Recalls 800,000 SUVs Following Carbon Monoxide Leaks and Fatalities",
-        "summary": "Ford Motor Company initiated a recall of 800,000 U.S. SUVs due to hazardous carbon monoxide leaks linked to two deaths. The safety failure introduces substantial warranty repair costs and reputational damage to the automaker's truck division. Investors should anticipate near-term margin degradation and cash flow pressure for the company.",
-        "sentiment": "bear",
-        "reason": "Underweight Ford equity and long automotive sector credit default swaps as litigation risk rises."
-      },
-      {
-        "title": "Legacy of Warren Buffett Closes an Era for Value Investing Disciplines",
-        "summary": "The passing of Berkshire Hathaway leader Warren Buffett marks the definitive end of an era defined by disciplined long-term value investing. Markets are losing a stabilizing anchor as speculative retail participation and algorithmic trading dominate daily price action. Portfolio managers must adapt to an environment where the traditional Buffett premium is permanently removed from holding structures.",
-        "sentiment": "neutral",
-        "reason": "Rotate portfolios toward high-free-cash-flow compounders while avoiding speculative momentum traps."
+        "reason": "Defense contractors and marine transport risk insurers experience heightened volatility and defensive buying."
       }
     ],
     "keywords": [
-      "#MonetaryPolicy",
-      "#PrivateMarkets",
-      "#GeopoliticalRisk"
+      "#InterestRates",
+      "#Semiconductors",
+      "#LaborMarket"
     ],
-    "marketSentiment": "Equities trade mixed as cooling labor data clashes with persistent central bank hawkishness and regulatory headwinds in technology."
+    "marketSentiment": "Equities slide as a shock contraction in November employment forces aggressive rate-cut pricing, while tech sectors absorb heavy selling pressure from regulatory and structural headwinds."
   }
 }
