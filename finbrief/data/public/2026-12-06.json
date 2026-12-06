@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-06",
+  "timestamp": "2026-12-06T03:21:47.952Z",
+  "newsCount": 48,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 40,
+    "rating": "fear",
+    "timestamp": "2026-12-04T23:59:54+00:00"
+  },
+  "oneWayIndex": {
+    "score": 66,
+    "direction": "bear",
+    "label": "Strong One-Way Trend",
+    "components": {
+      "adx": 60,
+      "maAlignment": 67,
+      "rsiTrend": 100,
+      "bbWidth": 70,
+      "vix": 45,
+      "volume": 40,
+      "fearGreed": 70
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "Nvidia Delays 10-Q Report and Investigates Former Sales Chief Amid Tech Sell-Off",
+        "summary": "Nvidia delayed its 10-Q filing while investigating a former sales executive over customer relationships, triggering a broader technology sector sell-off. This governance uncertainty arrives alongside mounting regulatory scrutiny following CEO Jensen Huang's recent congressional testimony. Markets are reassessing the risk premiums embedded in high-valuation artificial intelligence infrastructure leaders.",
+        "sentiment": "bear",
+        "reason": "Directly pressures semiconductor equities and high-multiple growth portfolios through elevated regulatory and governance risk."
+      },
+      {
+        "title": "Bitcoin Plunges Below $41,000 Amid Escalating AI-Driven Encryption Concerns",
+        "summary": "Bitcoin fell below $41,000, losing half its value in a single month as markets priced in existential cryptographic risks posed by artificial intelligence advancements. Major industry players responded by launching defensive funds to fortify blockchain infrastructure against quantum and AI threats. This rapid deleveraging highlights structural vulnerability in digital assets facing technological obsolescence narratives.",
+        "sentiment": "bear",
+        "reason": "Triggers immediate capital flight from cryptocurrency tokens and digital asset investment vehicles."
+      },
+      {
+        "title": "Pentagon Requests $45 Billion for Munitions Replenishment Under Massive Defense Budget Push",
+        "summary": "The Pentagon has sought $45 billion specifically for munitions replenishment as part of a broader push toward a $1.5 trillion defense budget. This funding acceleration reflects ongoing global supply chain vulnerabilities and long-term strategic rearmament priorities. Defense contractors and aerospace manufacturers face an unprecedented multi-year revenue pipeline.",
+        "sentiment": "bull",
+        "reason": "Drives material earnings upgrades for aerospace and defense equities within the industrial sector."
+      },
+      {
+        "title": "Korean Retail Investors Divert Record 33 Trillion Won into Foreign Equities and Bonds",
+        "summary": "Domestic retail investors directed a record 33 trillion won into overseas stocks and bonds during the second half of the year, driven by persistent domestic market fatigue. The milestone coincides with local high-net-worth individual populations crossing historic thresholds on the back of prior equity gains. This capital flight redefines domestic brokerage revenue models and intensifies foreign exchange outflows.",
+        "sentiment": "neutral",
+        "reason": "Supports sustained demand for US dollar-denominated assets while depressing liquidity in domestic Korean securities."
+      },
+      {
+        "title": "US President Signs Legislation to Accelerate Domestic Energy Infrastructure Projects",
+        "summary": "New federal legislation has been enacted to drastically streamline approval timelines for energy infrastructure development across the United States. The measure aims to remove regulatory bottlenecks that have historically delayed power generation and transmission facility construction. Energy producers and industrial equipment suppliers will capture immediate operational tailwinds from reduced project lead times.",
+        "sentiment": "bull",
+        "reason": "Accelerates capital expenditure deployment within the domestic energy, utility, and heavy machinery sectors."
+      },
+      {
+        "title": "UK Intelligence Chief Warns of Rapid AI Growth Surpassing Human Control Mechanisms",
+        "summary": "The head of British intelligence publicly warned that artificial intelligence capabilities are advancing at a velocity that risks exceeding human containment. This official admonition elevates existential technology governance from academic debate to active sovereign regulatory policy. Enterprise software and AI developers face imminent compliance mandates that will alter development timelines.",
+        "sentiment": "bear",
+        "reason": "Increases regulatory friction for software and AI infrastructure developers, raising compliance costs across tech."
+      },
+      {
+        "title": "Saudi Arabia Cuts January Official Selling Prices for Crude Oil Bound for Asia",
+        "summary": "State producer Saudi Aramco lowered official selling prices for crude shipments to Asia in January to reflect sluggish regional demand and recovering global supply. This pricing adjustment signals persistent weakness in Asian industrial consumption and validates broader commodity market surplus projections. Energy traders must re-evaluate tanker utilization rates and near-term petroleum crack spreads.",
+        "sentiment": "bear",
+        "reason": "Weighs heavily on energy sector cash flows, crude oil futures contracts, and emerging market exporters."
+      },
+      {
+        "title": "Commercial Real Estate Logistics Sector Rebounds on Constrained Supply and Falling Vacancies",
+        "summary": "Industrial logistics real estate markets are experiencing a fundamental recovery characterized by falling vacancy rates and significantly restricted new construction starts. Developers have reined in speculative builds, allowing absorption to catch up with overbuilt pandemic-era warehouse capacity. REIT portfolios focused on high-grade distribution centers are positioned for rental rate stabilization.",
+        "sentiment": "bull",
+        "reason": "Restores pricing power and valuation multiples for industrial real estate investment trusts (REITs)."
+      },
+      {
+        "title": "Italy Announces 2.5 Billion Euro Energy Relief Package Ahead of 2027 General Election",
+        "summary": "The Italian government has finalized a 2.5 billion euro fiscal support package designed to cushion household energy expenses ahead of the 2027 national elections. This fiscal intervention risks straining sovereign debt metrics while temporarily subsidizing consumer purchasing power. European bond markets will price in marginal increases in sovereign debt issuance to fund the relief.",
+        "sentiment": "neutral",
+        "reason": "Marginally increases sovereign credit risk for Italian government bonds while supporting European consumer discretionary sectors."
+      },
+      {
+        "title": "China and France Commit to Deepening Bilateral Economic Ties via High-Level Dialogue",
+        "summary": "Chinese and French leadership reaffirmed their commitment to expanding bilateral trade and industrial cooperation during a structured diplomatic video conference. The engagement provides a strategic counterweight to rising trade protectionism between Western economies and Beijing. Multinational industrial and luxury goods firms with deep exposure to the Eurozone-China corridor stand to benefit.",
+        "sentiment": "bull",
+        "reason": "Provides a constructive operational backdrop for European multinationals and luxury goods conglomerates exposed to Chinese demand."
+      }
+    ],
+    "keywords": [
+      "#ArtificialIntelligence",
+      "#DefenseSpending",
+      "#Cryptocurrency"
+    ],
+    "marketSentiment": "Global risk assets face severe compression as technology sector governance failures and cryptographic disruption fears trigger broad equity de-risking."
+  }
+}
