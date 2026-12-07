@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-07",
+  "timestamp": "2026-12-07T03:40:23.986Z",
+  "newsCount": 49,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 40,
+    "rating": "fear",
+    "timestamp": "2026-12-04T23:59:54+00:00"
+  },
+  "oneWayIndex": {
+    "score": 66,
+    "direction": "bear",
+    "label": "Strong One-Way Trend",
+    "components": {
+      "adx": 60,
+      "maAlignment": 67,
+      "rsiTrend": 100,
+      "bbWidth": 70,
+      "vix": 45,
+      "volume": 40,
+      "fearGreed": 70
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "US Seizes Tanker Near Strait of Hormuz as Diplomatic Talks Stall",
+        "summary": "United States forces intercepted and disabled an oil tanker attempting to run the Iranian blockade amidst a complete breakdown in Hormuz negotiations. This escalation directly threatens critical petroleum transit chokepoints in the Middle East, raising immediate risks of supply disruptions. Crude oil futures and tanker shipping equities face an immediate upward repricing as geopolitical risk premiums expand.",
+        "sentiment": "bear",
+        "reason": "Directly impacts crude oil futures and shipping stocks by increasing geopolitical risk premiums."
+      },
+      {
+        "title": "ECB Officials Signal Unexpected December Rate Hike Pressure",
+        "summary": "European Central Bank policymaker Moulin stated that an upcoming rate hike is probably necessary to combat persistent price pressures. This hawkish pivot counters prevailing market consensus that expected a prolonged pause or imminent easing cycle in the Eurozone. European sovereign debt yields will climb, widening yield differentials and providing renewed upward momentum to the U.S. dollar against the euro.",
+        "sentiment": "bear",
+        "reason": "Pushes European sovereign yields higher and strengthens the U.S. dollar against the euro."
+      },
+      {
+        "title": "NSA Considers Sweeping Restrictions on AI-Powered Cryptography Research",
+        "summary": "The National Security Agency is actively weighing regulatory restrictions on artificial intelligence applications directed at cryptography work. This potential policy intervention threatens the core development pipeline of AI labs racing to secure digital infrastructure against emerging computational threats. Semiconductor and artificial intelligence equities will experience heightened regulatory overhang and volatility.",
+        "sentiment": "bear",
+        "reason": "Introduces severe regulatory headwinds for artificial intelligence and cybersecurity infrastructure sectors."
+      },
+      {
+        "title": "US Stock Exchanges Initiate 23-Hour Trading Sessions",
+        "summary": "Major U.S. stock exchanges have officially launched 23-hour daily trading operations, bringing continuous equity market structure closer to reality. This structural shift alters liquidity distribution, overnight risk management, and retail execution dynamics across domestic equities. Market-making institutions and exchange operators must rapidly adapt their algorithmic execution models to manage wider after-hours spreads.",
+        "sentiment": "neutral",
+        "reason": "Alters market liquidity dynamics and execution risks for exchange operators and brokerages."
+      },
+      {
+        "title": "Bernstein Warns of Shifting Memory-Chip Advantage for Micron",
+        "summary": "Analyst firm Bernstein downgraded Micron Technology, warning that its current memory-chip competitive advantage is at risk of flipping. The looming supply-demand imbalance in advanced memory components threatens high-margin pricing power heading into the next fiscal quarters. Technology sector portfolios must reevaluate semiconductor allocations, rotating away from lagging memory manufacturers toward diversified foundry leaders.",
+        "sentiment": "bear",
+        "reason": "Poses a direct earnings risk to Micron and broader semiconductor memory manufacturers."
+      },
+      {
+        "title": "UK Labor Market Deterioration Accelerates According to Recruiters",
+        "summary": "British recruitment data confirms that the domestic jobs market has weakened further amidst cooling macroeconomic activity. This softening labor dynamic constrains domestic consumer spending and increases pressure on the Bank of England to pivot toward monetary easing. Sterling-denominated assets and domestically focused FTSE equities face sustained downward earnings revisions.",
+        "sentiment": "bear",
+        "reason": "Weighs on UK domestic equities and sterling assets amid deteriorating macroeconomic fundamentals."
+      },
+      {
+        "title": "Jensen Huang Congressional Testimony Deepens Regulatory Scrutiny on Nvidia",
+        "summary": "Nvidia CEO Jensen Huang faced intense questioning during congressional hearings concerning market practices and historical corporate transactions. While explicit criminal charges remain absent, the ongoing investigation creates persistent regulatory friction for the chipmaker. Broad-market technology indices will reflect this lingering policy risk through compressed valuation multiples.",
+        "sentiment": "neutral",
+        "reason": "Imposes valuation pressure and regulatory risk on Nvidia and high-beta technology equities."
+      },
+      {
+        "title": "Bitcoin Recovers Past $46,000 Following Relief Over AI Cryptography Fears",
+        "summary": "Bitcoin staged a recovery past the $46,000 threshold as major artificial intelligence laboratories moved to calm widespread market panic regarding encryption vulnerabilities. The rebound underscores digital asset sensitivity to systemic technological threats rather than pure macro liquidity flows. Crypto-linked equities and spot exchange-traded products will see elevated near-term volatility as sentiment stabilizes.",
+        "sentiment": "bull",
+        "reason": "Provides short-term relief and upward momentum for cryptocurrency assets and blockchain equities."
+      },
+      {
+        "title": "China Faces $3 Trillion Succession and Common Prosperity Wealth Test",
+        "summary": "Beijing is confronting a $3 trillion wealth succession challenge as multi-generational family fortunes intersect with strict 'common prosperity' mandates. This wealth transfer friction risks accelerating capital flight and dampening domestic consumption within the world's second-largest economy. Chinese equity benchmarks will continue to suffer from structurally depressed investor confidence and policy unpredictability.",
+        "sentiment": "bear",
+        "reason": "Depresses valuation multiples across Chinese equities and dampens consumer discretionary demand."
+      },
+      {
+        "title": "Cyberattack Derails Bain-Backed Software Firm WHI Initial Public Offering",
+        "summary": "A sophisticated cyberattack forced the postponement of the initial public offering for Bain-backed software provider WHI. This incident highlights the vulnerability of corporate pipelines to operational technology disruptions during critical liquidity events. Private equity sponsors and underwriting institutions face increased compliance and operational due diligence costs.",
+        "sentiment": "bear",
+        "reason": "Delays liquidity events in the private equity sector and elevates cybersecurity risk premiums."
+      }
+    ],
+    "keywords": [
+      "#GeopoliticalRisk",
+      "#Semiconductors",
+      "#MonetaryPolicy"
+    ],
+    "marketSentiment": "Equities trade defensively as Middle East supply shocks and hawkish central bank signals overwhelm growth sentiment."
+  }
+}

@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06",
-  "timestamp": "2026-12-06T03:21:47.952Z",
-  "newsCount": 48,
+  "date": "2026-12-07",
+  "timestamp": "2026-12-07T03:40:23.986Z",
+  "newsCount": 49,
   "outputLanguage": "en",
   "fearGreedIndex": {
     "score": 40,
@@ -25,71 +25,71 @@
   "analysis": {
     "topNews": [
       {
-        "title": "Nvidia Delays 10-Q Report and Investigates Former Sales Chief Amid Tech Sell-Off",
-        "summary": "Nvidia delayed its 10-Q filing while investigating a former sales executive over customer relationships, triggering a broader technology sector sell-off. This governance uncertainty arrives alongside mounting regulatory scrutiny following CEO Jensen Huang's recent congressional testimony. Markets are reassessing the risk premiums embedded in high-valuation artificial intelligence infrastructure leaders.",
+        "title": "US Seizes Tanker Near Strait of Hormuz as Diplomatic Talks Stall",
+        "summary": "United States forces intercepted and disabled an oil tanker attempting to run the Iranian blockade amidst a complete breakdown in Hormuz negotiations. This escalation directly threatens critical petroleum transit chokepoints in the Middle East, raising immediate risks of supply disruptions. Crude oil futures and tanker shipping equities face an immediate upward repricing as geopolitical risk premiums expand.",
         "sentiment": "bear",
-        "reason": "Directly pressures semiconductor equities and high-multiple growth portfolios through elevated regulatory and governance risk."
+        "reason": "Directly impacts crude oil futures and shipping stocks by increasing geopolitical risk premiums."
       },
       {
-        "title": "Bitcoin Plunges Below $41,000 Amid Escalating AI-Driven Encryption Concerns",
-        "summary": "Bitcoin fell below $41,000, losing half its value in a single month as markets priced in existential cryptographic risks posed by artificial intelligence advancements. Major industry players responded by launching defensive funds to fortify blockchain infrastructure against quantum and AI threats. This rapid deleveraging highlights structural vulnerability in digital assets facing technological obsolescence narratives.",
+        "title": "ECB Officials Signal Unexpected December Rate Hike Pressure",
+        "summary": "European Central Bank policymaker Moulin stated that an upcoming rate hike is probably necessary to combat persistent price pressures. This hawkish pivot counters prevailing market consensus that expected a prolonged pause or imminent easing cycle in the Eurozone. European sovereign debt yields will climb, widening yield differentials and providing renewed upward momentum to the U.S. dollar against the euro.",
         "sentiment": "bear",
-        "reason": "Triggers immediate capital flight from cryptocurrency tokens and digital asset investment vehicles."
+        "reason": "Pushes European sovereign yields higher and strengthens the U.S. dollar against the euro."
       },
       {
-        "title": "Pentagon Requests $45 Billion for Munitions Replenishment Under Massive Defense Budget Push",
-        "summary": "The Pentagon has sought $45 billion specifically for munitions replenishment as part of a broader push toward a $1.5 trillion defense budget. This funding acceleration reflects ongoing global supply chain vulnerabilities and long-term strategic rearmament priorities. Defense contractors and aerospace manufacturers face an unprecedented multi-year revenue pipeline.",
-        "sentiment": "bull",
-        "reason": "Drives material earnings upgrades for aerospace and defense equities within the industrial sector."
+        "title": "NSA Considers Sweeping Restrictions on AI-Powered Cryptography Research",
+        "summary": "The National Security Agency is actively weighing regulatory restrictions on artificial intelligence applications directed at cryptography work. This potential policy intervention threatens the core development pipeline of AI labs racing to secure digital infrastructure against emerging computational threats. Semiconductor and artificial intelligence equities will experience heightened regulatory overhang and volatility.",
+        "sentiment": "bear",
+        "reason": "Introduces severe regulatory headwinds for artificial intelligence and cybersecurity infrastructure sectors."
       },
       {
-        "title": "Korean Retail Investors Divert Record 33 Trillion Won into Foreign Equities and Bonds",
-        "summary": "Domestic retail investors directed a record 33 trillion won into overseas stocks and bonds during the second half of the year, driven by persistent domestic market fatigue. The milestone coincides with local high-net-worth individual populations crossing historic thresholds on the back of prior equity gains. This capital flight redefines domestic brokerage revenue models and intensifies foreign exchange outflows.",
+        "title": "US Stock Exchanges Initiate 23-Hour Trading Sessions",
+        "summary": "Major U.S. stock exchanges have officially launched 23-hour daily trading operations, bringing continuous equity market structure closer to reality. This structural shift alters liquidity distribution, overnight risk management, and retail execution dynamics across domestic equities. Market-making institutions and exchange operators must rapidly adapt their algorithmic execution models to manage wider after-hours spreads.",
         "sentiment": "neutral",
-        "reason": "Supports sustained demand for US dollar-denominated assets while depressing liquidity in domestic Korean securities."
+        "reason": "Alters market liquidity dynamics and execution risks for exchange operators and brokerages."
       },
       {
-        "title": "US President Signs Legislation to Accelerate Domestic Energy Infrastructure Projects",
-        "summary": "New federal legislation has been enacted to drastically streamline approval timelines for energy infrastructure development across the United States. The measure aims to remove regulatory bottlenecks that have historically delayed power generation and transmission facility construction. Energy producers and industrial equipment suppliers will capture immediate operational tailwinds from reduced project lead times.",
-        "sentiment": "bull",
-        "reason": "Accelerates capital expenditure deployment within the domestic energy, utility, and heavy machinery sectors."
-      },
-      {
-        "title": "UK Intelligence Chief Warns of Rapid AI Growth Surpassing Human Control Mechanisms",
-        "summary": "The head of British intelligence publicly warned that artificial intelligence capabilities are advancing at a velocity that risks exceeding human containment. This official admonition elevates existential technology governance from academic debate to active sovereign regulatory policy. Enterprise software and AI developers face imminent compliance mandates that will alter development timelines.",
+        "title": "Bernstein Warns of Shifting Memory-Chip Advantage for Micron",
+        "summary": "Analyst firm Bernstein downgraded Micron Technology, warning that its current memory-chip competitive advantage is at risk of flipping. The looming supply-demand imbalance in advanced memory components threatens high-margin pricing power heading into the next fiscal quarters. Technology sector portfolios must reevaluate semiconductor allocations, rotating away from lagging memory manufacturers toward diversified foundry leaders.",
         "sentiment": "bear",
-        "reason": "Increases regulatory friction for software and AI infrastructure developers, raising compliance costs across tech."
+        "reason": "Poses a direct earnings risk to Micron and broader semiconductor memory manufacturers."
       },
       {
-        "title": "Saudi Arabia Cuts January Official Selling Prices for Crude Oil Bound for Asia",
-        "summary": "State producer Saudi Aramco lowered official selling prices for crude shipments to Asia in January to reflect sluggish regional demand and recovering global supply. This pricing adjustment signals persistent weakness in Asian industrial consumption and validates broader commodity market surplus projections. Energy traders must re-evaluate tanker utilization rates and near-term petroleum crack spreads.",
+        "title": "UK Labor Market Deterioration Accelerates According to Recruiters",
+        "summary": "British recruitment data confirms that the domestic jobs market has weakened further amidst cooling macroeconomic activity. This softening labor dynamic constrains domestic consumer spending and increases pressure on the Bank of England to pivot toward monetary easing. Sterling-denominated assets and domestically focused FTSE equities face sustained downward earnings revisions.",
         "sentiment": "bear",
-        "reason": "Weighs heavily on energy sector cash flows, crude oil futures contracts, and emerging market exporters."
+        "reason": "Weighs on UK domestic equities and sterling assets amid deteriorating macroeconomic fundamentals."
       },
       {
-        "title": "Commercial Real Estate Logistics Sector Rebounds on Constrained Supply and Falling Vacancies",
-        "summary": "Industrial logistics real estate markets are experiencing a fundamental recovery characterized by falling vacancy rates and significantly restricted new construction starts. Developers have reined in speculative builds, allowing absorption to catch up with overbuilt pandemic-era warehouse capacity. REIT portfolios focused on high-grade distribution centers are positioned for rental rate stabilization.",
-        "sentiment": "bull",
-        "reason": "Restores pricing power and valuation multiples for industrial real estate investment trusts (REITs)."
-      },
-      {
-        "title": "Italy Announces 2.5 Billion Euro Energy Relief Package Ahead of 2027 General Election",
-        "summary": "The Italian government has finalized a 2.5 billion euro fiscal support package designed to cushion household energy expenses ahead of the 2027 national elections. This fiscal intervention risks straining sovereign debt metrics while temporarily subsidizing consumer purchasing power. European bond markets will price in marginal increases in sovereign debt issuance to fund the relief.",
+        "title": "Jensen Huang Congressional Testimony Deepens Regulatory Scrutiny on Nvidia",
+        "summary": "Nvidia CEO Jensen Huang faced intense questioning during congressional hearings concerning market practices and historical corporate transactions. While explicit criminal charges remain absent, the ongoing investigation creates persistent regulatory friction for the chipmaker. Broad-market technology indices will reflect this lingering policy risk through compressed valuation multiples.",
         "sentiment": "neutral",
-        "reason": "Marginally increases sovereign credit risk for Italian government bonds while supporting European consumer discretionary sectors."
+        "reason": "Imposes valuation pressure and regulatory risk on Nvidia and high-beta technology equities."
       },
       {
-        "title": "China and France Commit to Deepening Bilateral Economic Ties via High-Level Dialogue",
-        "summary": "Chinese and French leadership reaffirmed their commitment to expanding bilateral trade and industrial cooperation during a structured diplomatic video conference. The engagement provides a strategic counterweight to rising trade protectionism between Western economies and Beijing. Multinational industrial and luxury goods firms with deep exposure to the Eurozone-China corridor stand to benefit.",
+        "title": "Bitcoin Recovers Past $46,000 Following Relief Over AI Cryptography Fears",
+        "summary": "Bitcoin staged a recovery past the $46,000 threshold as major artificial intelligence laboratories moved to calm widespread market panic regarding encryption vulnerabilities. The rebound underscores digital asset sensitivity to systemic technological threats rather than pure macro liquidity flows. Crypto-linked equities and spot exchange-traded products will see elevated near-term volatility as sentiment stabilizes.",
         "sentiment": "bull",
-        "reason": "Provides a constructive operational backdrop for European multinationals and luxury goods conglomerates exposed to Chinese demand."
+        "reason": "Provides short-term relief and upward momentum for cryptocurrency assets and blockchain equities."
+      },
+      {
+        "title": "China Faces $3 Trillion Succession and Common Prosperity Wealth Test",
+        "summary": "Beijing is confronting a $3 trillion wealth succession challenge as multi-generational family fortunes intersect with strict 'common prosperity' mandates. This wealth transfer friction risks accelerating capital flight and dampening domestic consumption within the world's second-largest economy. Chinese equity benchmarks will continue to suffer from structurally depressed investor confidence and policy unpredictability.",
+        "sentiment": "bear",
+        "reason": "Depresses valuation multiples across Chinese equities and dampens consumer discretionary demand."
+      },
+      {
+        "title": "Cyberattack Derails Bain-Backed Software Firm WHI Initial Public Offering",
+        "summary": "A sophisticated cyberattack forced the postponement of the initial public offering for Bain-backed software provider WHI. This incident highlights the vulnerability of corporate pipelines to operational technology disruptions during critical liquidity events. Private equity sponsors and underwriting institutions face increased compliance and operational due diligence costs.",
+        "sentiment": "bear",
+        "reason": "Delays liquidity events in the private equity sector and elevates cybersecurity risk premiums."
       }
     ],
     "keywords": [
-      "#ArtificialIntelligence",
-      "#DefenseSpending",
-      "#Cryptocurrency"
+      "#GeopoliticalRisk",
+      "#Semiconductors",
+      "#MonetaryPolicy"
     ],
-    "marketSentiment": "Global risk assets face severe compression as technology sector governance failures and cryptographic disruption fears trigger broad equity de-risking."
+    "marketSentiment": "Equities trade defensively as Middle East supply shocks and hawkish central bank signals overwhelm growth sentiment."
   }
 }
