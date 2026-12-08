@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-07",
-  "timestamp": "2026-12-07T03:40:23.986Z",
-  "newsCount": 49,
+  "date": "2026-12-08",
+  "timestamp": "2026-12-08T07:47:37.321Z",
+  "newsCount": 51,
   "outputLanguage": "en",
   "fearGreedIndex": {
-    "score": 40,
+    "score": 32,
     "rating": "fear",
-    "timestamp": "2026-12-04T23:59:54+00:00"
+    "timestamp": "2026-12-08T01:00:00+00:00"
   },
   "oneWayIndex": {
     "score": 66,
@@ -25,71 +25,71 @@
   "analysis": {
     "topNews": [
       {
-        "title": "US Seizes Tanker Near Strait of Hormuz as Diplomatic Talks Stall",
-        "summary": "United States forces intercepted and disabled an oil tanker attempting to run the Iranian blockade amidst a complete breakdown in Hormuz negotiations. This escalation directly threatens critical petroleum transit chokepoints in the Middle East, raising immediate risks of supply disruptions. Crude oil futures and tanker shipping equities face an immediate upward repricing as geopolitical risk premiums expand.",
+        "title": "Micron Earnings Report Set to Test AI Infrastructure Valuation Multiples",
+        "summary": "Micron Technology is scheduled to report earnings next week amid intense scrutiny over semiconductor supply and demand dynamics. As a primary bellwether for memory chips used in artificial intelligence infrastructure, its results will confirm or refute current capital expenditure assumptions. A miss or conservative guidance will immediately compress valuation multiples across the entire tech sector.",
         "sentiment": "bear",
-        "reason": "Directly impacts crude oil futures and shipping stocks by increasing geopolitical risk premiums."
+        "reason": "Semiconductor equities and high-multiple tech growth stocks face downward rerating risk if supply-demand tightness shows signs of easing."
       },
       {
-        "title": "ECB Officials Signal Unexpected December Rate Hike Pressure",
-        "summary": "European Central Bank policymaker Moulin stated that an upcoming rate hike is probably necessary to combat persistent price pressures. This hawkish pivot counters prevailing market consensus that expected a prolonged pause or imminent easing cycle in the Eurozone. European sovereign debt yields will climb, widening yield differentials and providing renewed upward momentum to the U.S. dollar against the euro.",
+        "title": "China Records $1.16 Trillion Trade Surplus Ahead of Xi-Trump Summit",
+        "summary": "China reported a record trade surplus of $1.16 trillion, driven by robust import growth hitting a five-year high. This massive imbalance intensifies macroeconomic friction points ahead of the upcoming high-stakes summit between Presidents Xi and Trump. The widening trade gap guarantees aggressive tariff posturing and currency manipulation accusations.",
         "sentiment": "bear",
-        "reason": "Pushes European sovereign yields higher and strengthens the U.S. dollar against the euro."
+        "reason": "Global trade proxies, emerging market equities, and industrial commodities face heightened regulatory and tariff volatility."
       },
       {
-        "title": "NSA Considers Sweeping Restrictions on AI-Powered Cryptography Research",
-        "summary": "The National Security Agency is actively weighing regulatory restrictions on artificial intelligence applications directed at cryptography work. This potential policy intervention threatens the core development pipeline of AI labs racing to secure digital infrastructure against emerging computational threats. Semiconductor and artificial intelligence equities will experience heightened regulatory overhang and volatility.",
-        "sentiment": "bear",
-        "reason": "Introduces severe regulatory headwinds for artificial intelligence and cybersecurity infrastructure sectors."
-      },
-      {
-        "title": "US Stock Exchanges Initiate 23-Hour Trading Sessions",
-        "summary": "Major U.S. stock exchanges have officially launched 23-hour daily trading operations, bringing continuous equity market structure closer to reality. This structural shift alters liquidity distribution, overnight risk management, and retail execution dynamics across domestic equities. Market-making institutions and exchange operators must rapidly adapt their algorithmic execution models to manage wider after-hours spreads.",
+        "title": "Federal Reserve Approaches December Meeting Amid Persistent Inflation and Tech Sell-Off",
+        "summary": "Treasury yields remain range-bound as the Federal Reserve prepares for its December monetary policy decision against a backdrop of back-to-back S&P 500 losses. Markets are pricing in a complex environment where upcoming rate decisions collide with slowing economic growth indicators. Fixed income positioning signals caution as rate path visibility clouds further.",
         "sentiment": "neutral",
-        "reason": "Alters market liquidity dynamics and execution risks for exchange operators and brokerages."
+        "reason": "U.S. Treasury yields and interest-rate-sensitive sectors will experience acute volatility upon the release of the Fed's rate path update."
       },
       {
-        "title": "Bernstein Warns of Shifting Memory-Chip Advantage for Micron",
-        "summary": "Analyst firm Bernstein downgraded Micron Technology, warning that its current memory-chip competitive advantage is at risk of flipping. The looming supply-demand imbalance in advanced memory components threatens high-margin pricing power heading into the next fiscal quarters. Technology sector portfolios must reevaluate semiconductor allocations, rotating away from lagging memory manufacturers toward diversified foundry leaders.",
-        "sentiment": "bear",
-        "reason": "Poses a direct earnings risk to Micron and broader semiconductor memory manufacturers."
-      },
-      {
-        "title": "UK Labor Market Deterioration Accelerates According to Recruiters",
-        "summary": "British recruitment data confirms that the domestic jobs market has weakened further amidst cooling macroeconomic activity. This softening labor dynamic constrains domestic consumer spending and increases pressure on the Bank of England to pivot toward monetary easing. Sterling-denominated assets and domestically focused FTSE equities face sustained downward earnings revisions.",
-        "sentiment": "bear",
-        "reason": "Weighs on UK domestic equities and sterling assets amid deteriorating macroeconomic fundamentals."
-      },
-      {
-        "title": "Jensen Huang Congressional Testimony Deepens Regulatory Scrutiny on Nvidia",
-        "summary": "Nvidia CEO Jensen Huang faced intense questioning during congressional hearings concerning market practices and historical corporate transactions. While explicit criminal charges remain absent, the ongoing investigation creates persistent regulatory friction for the chipmaker. Broad-market technology indices will reflect this lingering policy risk through compressed valuation multiples.",
+        "title": "South Korea Considers $7.6 Billion Additional Payment for Texas AI Power Plant",
+        "summary": "The South Korean government is reviewing a U.S. request for an additional $7.6 billion payment toward a joint Texas AI power infrastructure project, bringing total commitments to $10 billion. This outlay reflects the staggering capital intensity required to secure reliable energy for large-scale data centers. Domestic financial stakeholders face increased fiscal exposure as sovereign funds absorb infrastructure costs.",
         "sentiment": "neutral",
-        "reason": "Imposes valuation pressure and regulatory risk on Nvidia and high-beta technology equities."
+        "reason": "South Korean sovereign debt and participating industrial conglomerates face capital allocation adjustments to fund overseas energy assets."
       },
       {
-        "title": "Bitcoin Recovers Past $46,000 Following Relief Over AI Cryptography Fears",
-        "summary": "Bitcoin staged a recovery past the $46,000 threshold as major artificial intelligence laboratories moved to calm widespread market panic regarding encryption vulnerabilities. The rebound underscores digital asset sensitivity to systemic technological threats rather than pure macro liquidity flows. Crypto-linked equities and spot exchange-traded products will see elevated near-term volatility as sentiment stabilizes.",
+        "title": "Bitcoin Faces Severe Liquidation and Structural Stress Test",
+        "summary": "Bitcoin volatility has surged past the levels seen during the FTX collapse, driven by massive exchange outflows and emerging quantum encryption fears. Deutsche Bank has publicly questioned the asset's 'Tinkerbell effect,' testing long-term institutional conviction. Liquidation cascades are forcing leveraged market participants to unwind positions rapidly.",
+        "sentiment": "bear",
+        "reason": "Digital asset markets and crypto-linked equities face sustained downward pressure as institutional risk limits are triggered."
+      },
+      {
+        "title": "Jane Street Commits 4 Trillion Won to CoreWeave Equity Investment",
+        "summary": "Proprietary trading firm Jane Street has injected approximately 4 trillion won in equity capital into neocloud provider CoreWeave. This capital infusion provides crucial liquidity to the high-growth AI cloud infrastructure provider despite recent valuation pullbacks. Institutional private placement activity in specialized cloud computing remains robust despite broader tech sector jitters.",
         "sentiment": "bull",
-        "reason": "Provides short-term relief and upward momentum for cryptocurrency assets and blockchain equities."
+        "reason": "Neocloud infrastructure providers and private equity secondaries gain valuation support from tier-one proprietary capital commitments."
       },
       {
-        "title": "China Faces $3 Trillion Succession and Common Prosperity Wealth Test",
-        "summary": "Beijing is confronting a $3 trillion wealth succession challenge as multi-generational family fortunes intersect with strict 'common prosperity' mandates. This wealth transfer friction risks accelerating capital flight and dampening domestic consumption within the world's second-largest economy. Chinese equity benchmarks will continue to suffer from structurally depressed investor confidence and policy unpredictability.",
-        "sentiment": "bear",
-        "reason": "Depresses valuation multiples across Chinese equities and dampens consumer discretionary demand."
+        "title": "Japan Signals Willingness to Intervene If Yen Breaches 160 Threshold",
+        "summary": "Former Bank of Japan official Shirai indicated that Japanese authorities are prepared to intervene unilaterally if the yen weakens significantly past the 160 level. Persistent interest rate differentials between Japan and Western economies continue to exert downward pressure on the currency. Foreign exchange desks are actively adjusting hedge ratios to protect against sudden intervention spikes.",
+        "sentiment": "neutral",
+        "reason": "USD/JPY currency pairs and Japanese export equities face elevated intervention risk and heightened intraday volatility."
       },
       {
-        "title": "Cyberattack Derails Bain-Backed Software Firm WHI Initial Public Offering",
-        "summary": "A sophisticated cyberattack forced the postponement of the initial public offering for Bain-backed software provider WHI. This incident highlights the vulnerability of corporate pipelines to operational technology disruptions during critical liquidity events. Private equity sponsors and underwriting institutions face increased compliance and operational due diligence costs.",
+        "title": "Reserve Bank of Australia Holds Rates at 18-Year High While Growth Slows",
+        "summary": "The RBA maintained its restrictive policy stance in December, noting sticky inflation despite a visible deceleration in domestic economic growth. Markets are aggressively repricing easing timelines as policymakers prioritize price stability over near-term growth support. The Australian dollar slumped to a one-year low following the dovish rate hold realization.",
         "sentiment": "bear",
-        "reason": "Delays liquidity events in the private equity sector and elevates cybersecurity risk premiums."
+        "reason": "Australian domestic equities and the Australian dollar (AUD) face sustained downward momentum as growth lags monetary tightening."
+      },
+      {
+        "title": "Nvidia Board Faces Shareholder Lawsuit Over CEO Re-Hiring and Governance",
+        "summary": "Nvidia investors have filed a formal lawsuit against the board of directors citing governance damages related to the rehiring of CEO Jensen Huang. Internal transcripts have simultaneously revealed conflicting statements regarding sales restrictions on advanced chips. Legal friction introduces management distraction risk at the world's most critical semiconductor enterprise.",
+        "sentiment": "neutral",
+        "reason": "Nvidia equity price action faces temporary headline friction and sentiment drag despite underlying fundamental dominance."
+      },
+      {
+        "title": "Nasdaq and NYSE Launch Overnight Trading Sessions to Capture Global Volume",
+        "summary": "U.S. exchanges have officially launched 23/5 overnight stock trading hours to capture continuous retail and international institutional volume. This structural shift alters traditional liquidity windows for mega-cap equities and increases off-hours gap risks. Market makers are adapting risk management models to handle continuous price discovery.",
+        "sentiment": "bull",
+        "reason": "Exchange operators and electronic market-making firms stand to benefit from increased fee generation and extended trading volumes."
       }
     ],
     "keywords": [
-      "#GeopoliticalRisk",
-      "#Semiconductors",
-      "#MonetaryPolicy"
+      "#AIInfrastructure",
+      "#GeopoliticalTrade",
+      "#CentralBankPolicy"
     ],
-    "marketSentiment": "Equities trade defensively as Middle East supply shocks and hawkish central bank signals overwhelm growth sentiment."
+    "marketSentiment": "Equities trade defensive as semiconductor valuation anxiety and sticky global inflation eclipse central bank easing hopes."
   }
 }
