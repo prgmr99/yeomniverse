@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-08",
-  "timestamp": "2026-12-08T07:47:37.321Z",
+  "date": "2026-12-09",
+  "timestamp": "2026-12-09T06:54:23.055Z",
   "newsCount": 51,
   "outputLanguage": "en",
   "fearGreedIndex": {
-    "score": 32,
+    "score": 31,
     "rating": "fear",
-    "timestamp": "2026-12-08T01:00:00+00:00"
+    "timestamp": "2026-12-09T01:00:00+00:00"
   },
   "oneWayIndex": {
     "score": 66,
@@ -25,71 +25,71 @@
   "analysis": {
     "topNews": [
       {
-        "title": "Micron Earnings Report Set to Test AI Infrastructure Valuation Multiples",
-        "summary": "Micron Technology is scheduled to report earnings next week amid intense scrutiny over semiconductor supply and demand dynamics. As a primary bellwether for memory chips used in artificial intelligence infrastructure, its results will confirm or refute current capital expenditure assumptions. A miss or conservative guidance will immediately compress valuation multiples across the entire tech sector.",
+        "title": "Stock futures slip as traders await Federal Reserve interest rate decision",
+        "summary": "Equity index futures declined globally as institutional desks squared positions ahead of the FOMC rate announcement. Central bank credibility faces a stern test as market participants price in persistent policy tightness against slowing macroeconomic data. This impending decision will recalibrate risk premiums across fixed income and growth equities over the immediate horizon.",
         "sentiment": "bear",
-        "reason": "Semiconductor equities and high-multiple tech growth stocks face downward rerating risk if supply-demand tightness shows signs of easing."
+        "reason": "Short-term pressure on large-cap equity indexes and duration-sensitive fixed income assets."
       },
       {
-        "title": "China Records $1.16 Trillion Trade Surplus Ahead of Xi-Trump Summit",
-        "summary": "China reported a record trade surplus of $1.16 trillion, driven by robust import growth hitting a five-year high. This massive imbalance intensifies macroeconomic friction points ahead of the upcoming high-stakes summit between Presidents Xi and Trump. The widening trade gap guarantees aggressive tariff posturing and currency manipulation accusations.",
-        "sentiment": "bear",
-        "reason": "Global trade proxies, emerging market equities, and industrial commodities face heightened regulatory and tariff volatility."
-      },
-      {
-        "title": "Federal Reserve Approaches December Meeting Amid Persistent Inflation and Tech Sell-Off",
-        "summary": "Treasury yields remain range-bound as the Federal Reserve prepares for its December monetary policy decision against a backdrop of back-to-back S&P 500 losses. Markets are pricing in a complex environment where upcoming rate decisions collide with slowing economic growth indicators. Fixed income positioning signals caution as rate path visibility clouds further.",
-        "sentiment": "neutral",
-        "reason": "U.S. Treasury yields and interest-rate-sensitive sectors will experience acute volatility upon the release of the Fed's rate path update."
-      },
-      {
-        "title": "South Korea Considers $7.6 Billion Additional Payment for Texas AI Power Plant",
-        "summary": "The South Korean government is reviewing a U.S. request for an additional $7.6 billion payment toward a joint Texas AI power infrastructure project, bringing total commitments to $10 billion. This outlay reflects the staggering capital intensity required to secure reliable energy for large-scale data centers. Domestic financial stakeholders face increased fiscal exposure as sovereign funds absorb infrastructure costs.",
-        "sentiment": "neutral",
-        "reason": "South Korean sovereign debt and participating industrial conglomerates face capital allocation adjustments to fund overseas energy assets."
-      },
-      {
-        "title": "Bitcoin Faces Severe Liquidation and Structural Stress Test",
-        "summary": "Bitcoin volatility has surged past the levels seen during the FTX collapse, driven by massive exchange outflows and emerging quantum encryption fears. Deutsche Bank has publicly questioned the asset's 'Tinkerbell effect,' testing long-term institutional conviction. Liquidation cascades are forcing leveraged market participants to unwind positions rapidly.",
-        "sentiment": "bear",
-        "reason": "Digital asset markets and crypto-linked equities face sustained downward pressure as institutional risk limits are triggered."
-      },
-      {
-        "title": "Jane Street Commits 4 Trillion Won to CoreWeave Equity Investment",
-        "summary": "Proprietary trading firm Jane Street has injected approximately 4 trillion won in equity capital into neocloud provider CoreWeave. This capital infusion provides crucial liquidity to the high-growth AI cloud infrastructure provider despite recent valuation pullbacks. Institutional private placement activity in specialized cloud computing remains robust despite broader tech sector jitters.",
+        "title": "US dollar hits 21-month peak as global central banks diverge on policy",
+        "summary": "The greenback surged to a twenty-one-month high supported by robust yield differentials and hawkish central bank signals. Meanwhile, international monetary authorities like the RBNZ tightened policy further, highlighting a fractured global monetary landscape. This dollar strength directly compresses emerging market asset valuations and multinational earnings.",
         "sentiment": "bull",
-        "reason": "Neocloud infrastructure providers and private equity secondaries gain valuation support from tier-one proprietary capital commitments."
+        "reason": "Outperformance of US dollar cash equivalents and continued headwinds for multinational exporters."
       },
       {
-        "title": "Japan Signals Willingness to Intervene If Yen Breaches 160 Threshold",
-        "summary": "Former Bank of Japan official Shirai indicated that Japanese authorities are prepared to intervene unilaterally if the yen weakens significantly past the 160 level. Persistent interest rate differentials between Japan and Western economies continue to exert downward pressure on the currency. Foreign exchange desks are actively adjusting hedge ratios to protect against sudden intervention spikes.",
-        "sentiment": "neutral",
-        "reason": "USD/JPY currency pairs and Japanese export equities face elevated intervention risk and heightened intraday volatility."
-      },
-      {
-        "title": "Reserve Bank of Australia Holds Rates at 18-Year High While Growth Slows",
-        "summary": "The RBA maintained its restrictive policy stance in December, noting sticky inflation despite a visible deceleration in domestic economic growth. Markets are aggressively repricing easing timelines as policymakers prioritize price stability over near-term growth support. The Australian dollar slumped to a one-year low following the dovish rate hold realization.",
-        "sentiment": "bear",
-        "reason": "Australian domestic equities and the Australian dollar (AUD) face sustained downward momentum as growth lags monetary tightening."
-      },
-      {
-        "title": "Nvidia Board Faces Shareholder Lawsuit Over CEO Re-Hiring and Governance",
-        "summary": "Nvidia investors have filed a formal lawsuit against the board of directors citing governance damages related to the rehiring of CEO Jensen Huang. Internal transcripts have simultaneously revealed conflicting statements regarding sales restrictions on advanced chips. Legal friction introduces management distraction risk at the world's most critical semiconductor enterprise.",
-        "sentiment": "neutral",
-        "reason": "Nvidia equity price action faces temporary headline friction and sentiment drag despite underlying fundamental dominance."
-      },
-      {
-        "title": "Nasdaq and NYSE Launch Overnight Trading Sessions to Capture Global Volume",
-        "summary": "U.S. exchanges have officially launched 23/5 overnight stock trading hours to capture continuous retail and international institutional volume. This structural shift alters traditional liquidity windows for mega-cap equities and increases off-hours gap risks. Market makers are adapting risk management models to handle continuous price discovery.",
+        "title": "KKR and Blackstone lead landmark foreign-backed acquisition of Tepco utility assets",
+        "summary": "Private equity giants KKR and Blackstone have emerged as frontrunners to acquire major power assets from Tepco in a multi-billion-dollar transaction. This deal represents a structural shift toward foreign private capital taking control of critical Asian infrastructure. Such mega-transactions confirm the deployment urgency sitting within alternative asset manager dry powder pools.",
         "sentiment": "bull",
-        "reason": "Exchange operators and electronic market-making firms stand to benefit from increased fee generation and extended trading volumes."
+        "reason": "Direct validation of cash flow generative infrastructure assets for private equity and alternative investment funds."
+      },
+      {
+        "title": "Houthi strike on Riyadh tower injures 13 as US doubles down on Iranian oil sanctions",
+        "summary": "Geopolitical risk in the Middle East escalated sharply following a missile strike on a commercial tower in Riyadh alongside tightening US petroleum sanctions against Iran. Energy markets must re-price immediate supply disruption premiums across maritime shipping lanes and regional crude output. This kinetic escalation directly threatens global energy price stability heading into year-end.",
+        "sentiment": "bull",
+        "reason": "Upward price pressure on global crude oil futures and aerospace-defense equities."
+      },
+      {
+        "title": "US lawmakers release text of temporary spending bill to avert government shutdown",
+        "summary": "Senate leadership published legislative text for a stopgap spending measure designed to avert a federal government shutdown ahead of the December deadline. Bipartisan agreement removes a looming operational risk that would have otherwise triggered administrative freezes and consumer confidence shocks. Fixed income markets can now price sovereign debt issuance without near-term fiscal default noise.",
+        "sentiment": "neutral",
+        "reason": "Elimination of short-term volatility for US Treasury yields and federal contractor equities."
+      },
+      {
+        "title": "US brings chip-diversion charges against executives linked to illegal technology pipelines",
+        "summary": "Federal prosecutors charged corporate executives with illicitly smuggling and diverting advanced semiconductor technology to restricted foreign entities. This enforcement action underscores the aggressive posture of US industrial policy regarding critical technology supply chains. Semiconductor manufacturers face intensified compliance overhead and tighter geographic sales restrictions.",
+        "sentiment": "bear",
+        "reason": "Increased compliance costs and revenue friction for high-end semiconductor equipment manufacturers."
+      },
+      {
+        "title": "Citi sharply lowers target for key AI-trade index while maintaining upside room",
+        "summary": "Citigroup analysts cut their consensus price targets for the primary artificial intelligence benchmark index while asserting that considerable fundamental upside remains intact. Institutional investors are systematically pruning hyper-growth valuation multiples to align with realistic infrastructure monetization timelines. This valuation reset separates hardware capex beneficiaries from software application monetizers.",
+        "sentiment": "bear",
+        "reason": "Near-term multiple compression for mega-cap artificial intelligence hardware and infrastructure plays."
+      },
+      {
+        "title": "Samsung shares fall following multi-billion dollar Modexus buyout to expand AI cooling",
+        "summary": "Samsung Electronics equity prices retreated as the firm announced a massive $14.5 billion acquisition of Modexus to capture thermal management market share. Capital allocation toward specialized cooling infrastructure highlights the severe physical constraints facing next-generation data centers. Traditional memory chipmakers are aggressively buying inorganic growth to diversify away from commoditized cycles.",
+        "sentiment": "neutral",
+        "reason": "Margin dilution risk for Samsung shareholders offset by strategic positioning in data center thermal infrastructure."
+      },
+      {
+        "title": "China's producer deflation warning signals fading industrial inflation boost",
+        "summary": "Economists warned of an imminent return to factory-gate deflation across mainland China as initial stimulus momentum dissipates. Weak domestic aggregate demand forces Chinese industrial complexes to export deflationary pressures via global supply chains. This structural weakness dampens earnings prospects for global mining and industrial commodity producers.",
+        "sentiment": "bear",
+        "reason": "Persistent margin pressure for global industrial metals, basic materials, and mining conglomerates."
+      },
+      {
+        "title": "Trump aides pressure Federal Reserve board members demanding immediate interest rate cuts",
+        "summary": "Political emissaries directly contacted Federal Reserve officials to demand aggressive monetary easing in an unusual breach of traditional institutional independence. Central bank governors now face heightened political scrutiny that complicates their dual-mandate credibility during delicate inflation inflection points. Financial markets must price the rising tail risk of compromised monetary policy independence.",
+        "sentiment": "neutral",
+        "reason": "Elevated volatility across long-duration sovereign bonds and gold as an inflation hedge."
       }
     ],
     "keywords": [
-      "#AIInfrastructure",
-      "#GeopoliticalTrade",
-      "#CentralBankPolicy"
+      "#FederalReserve",
+      "#SemiconductorSecurity",
+      "#PrivateInfrastructure"
     ],
-    "marketSentiment": "Equities trade defensive as semiconductor valuation anxiety and sticky global inflation eclipse central bank easing hopes."
+    "marketSentiment": "Global equities retreat and the US dollar surges to 21-month highs as institutional portfolios defensive-position ahead of the Fed rate decision and escalating Middle East energy risks."
   }
 }

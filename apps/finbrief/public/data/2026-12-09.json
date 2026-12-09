@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-09",
+  "timestamp": "2026-12-09T06:54:23.055Z",
+  "newsCount": 51,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 31,
+    "rating": "fear",
+    "timestamp": "2026-12-09T01:00:00+00:00"
+  },
+  "oneWayIndex": {
+    "score": 66,
+    "direction": "bear",
+    "label": "Strong One-Way Trend",
+    "components": {
+      "adx": 60,
+      "maAlignment": 67,
+      "rsiTrend": 100,
+      "bbWidth": 70,
+      "vix": 45,
+      "volume": 40,
+      "fearGreed": 70
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "Stock futures slip as traders await Federal Reserve interest rate decision",
+        "summary": "Equity index futures declined globally as institutional desks squared positions ahead of the FOMC rate announcement. Central bank credibility faces a stern test as market participants price in persistent policy tightness against slowing macroeconomic data. This impending decision will recalibrate risk premiums across fixed income and growth equities over the immediate horizon.",
+        "sentiment": "bear",
+        "reason": "Short-term pressure on large-cap equity indexes and duration-sensitive fixed income assets."
+      },
+      {
+        "title": "US dollar hits 21-month peak as global central banks diverge on policy",
+        "summary": "The greenback surged to a twenty-one-month high supported by robust yield differentials and hawkish central bank signals. Meanwhile, international monetary authorities like the RBNZ tightened policy further, highlighting a fractured global monetary landscape. This dollar strength directly compresses emerging market asset valuations and multinational earnings.",
+        "sentiment": "bull",
+        "reason": "Outperformance of US dollar cash equivalents and continued headwinds for multinational exporters."
+      },
+      {
+        "title": "KKR and Blackstone lead landmark foreign-backed acquisition of Tepco utility assets",
+        "summary": "Private equity giants KKR and Blackstone have emerged as frontrunners to acquire major power assets from Tepco in a multi-billion-dollar transaction. This deal represents a structural shift toward foreign private capital taking control of critical Asian infrastructure. Such mega-transactions confirm the deployment urgency sitting within alternative asset manager dry powder pools.",
+        "sentiment": "bull",
+        "reason": "Direct validation of cash flow generative infrastructure assets for private equity and alternative investment funds."
+      },
+      {
+        "title": "Houthi strike on Riyadh tower injures 13 as US doubles down on Iranian oil sanctions",
+        "summary": "Geopolitical risk in the Middle East escalated sharply following a missile strike on a commercial tower in Riyadh alongside tightening US petroleum sanctions against Iran. Energy markets must re-price immediate supply disruption premiums across maritime shipping lanes and regional crude output. This kinetic escalation directly threatens global energy price stability heading into year-end.",
+        "sentiment": "bull",
+        "reason": "Upward price pressure on global crude oil futures and aerospace-defense equities."
+      },
+      {
+        "title": "US lawmakers release text of temporary spending bill to avert government shutdown",
+        "summary": "Senate leadership published legislative text for a stopgap spending measure designed to avert a federal government shutdown ahead of the December deadline. Bipartisan agreement removes a looming operational risk that would have otherwise triggered administrative freezes and consumer confidence shocks. Fixed income markets can now price sovereign debt issuance without near-term fiscal default noise.",
+        "sentiment": "neutral",
+        "reason": "Elimination of short-term volatility for US Treasury yields and federal contractor equities."
+      },
+      {
+        "title": "US brings chip-diversion charges against executives linked to illegal technology pipelines",
+        "summary": "Federal prosecutors charged corporate executives with illicitly smuggling and diverting advanced semiconductor technology to restricted foreign entities. This enforcement action underscores the aggressive posture of US industrial policy regarding critical technology supply chains. Semiconductor manufacturers face intensified compliance overhead and tighter geographic sales restrictions.",
+        "sentiment": "bear",
+        "reason": "Increased compliance costs and revenue friction for high-end semiconductor equipment manufacturers."
+      },
+      {
+        "title": "Citi sharply lowers target for key AI-trade index while maintaining upside room",
+        "summary": "Citigroup analysts cut their consensus price targets for the primary artificial intelligence benchmark index while asserting that considerable fundamental upside remains intact. Institutional investors are systematically pruning hyper-growth valuation multiples to align with realistic infrastructure monetization timelines. This valuation reset separates hardware capex beneficiaries from software application monetizers.",
+        "sentiment": "bear",
+        "reason": "Near-term multiple compression for mega-cap artificial intelligence hardware and infrastructure plays."
+      },
+      {
+        "title": "Samsung shares fall following multi-billion dollar Modexus buyout to expand AI cooling",
+        "summary": "Samsung Electronics equity prices retreated as the firm announced a massive $14.5 billion acquisition of Modexus to capture thermal management market share. Capital allocation toward specialized cooling infrastructure highlights the severe physical constraints facing next-generation data centers. Traditional memory chipmakers are aggressively buying inorganic growth to diversify away from commoditized cycles.",
+        "sentiment": "neutral",
+        "reason": "Margin dilution risk for Samsung shareholders offset by strategic positioning in data center thermal infrastructure."
+      },
+      {
+        "title": "China's producer deflation warning signals fading industrial inflation boost",
+        "summary": "Economists warned of an imminent return to factory-gate deflation across mainland China as initial stimulus momentum dissipates. Weak domestic aggregate demand forces Chinese industrial complexes to export deflationary pressures via global supply chains. This structural weakness dampens earnings prospects for global mining and industrial commodity producers.",
+        "sentiment": "bear",
+        "reason": "Persistent margin pressure for global industrial metals, basic materials, and mining conglomerates."
+      },
+      {
+        "title": "Trump aides pressure Federal Reserve board members demanding immediate interest rate cuts",
+        "summary": "Political emissaries directly contacted Federal Reserve officials to demand aggressive monetary easing in an unusual breach of traditional institutional independence. Central bank governors now face heightened political scrutiny that complicates their dual-mandate credibility during delicate inflation inflection points. Financial markets must price the rising tail risk of compromised monetary policy independence.",
+        "sentiment": "neutral",
+        "reason": "Elevated volatility across long-duration sovereign bonds and gold as an inflation hedge."
+      }
+    ],
+    "keywords": [
+      "#FederalReserve",
+      "#SemiconductorSecurity",
+      "#PrivateInfrastructure"
+    ],
+    "marketSentiment": "Global equities retreat and the US dollar surges to 21-month highs as institutional portfolios defensive-position ahead of the Fed rate decision and escalating Middle East energy risks."
+  }
+}
