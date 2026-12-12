@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-12",
+  "timestamp": "2026-12-12T11:54:29.542Z",
+  "newsCount": 45,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 24,
+    "rating": "extreme fear",
+    "timestamp": "2026-12-11T23:59:50+00:00"
+  },
+  "oneWayIndex": {
+    "score": 70,
+    "direction": "bear",
+    "label": "Strong One-Way Trend",
+    "components": {
+      "adx": 60,
+      "maAlignment": 83,
+      "rsiTrend": 100,
+      "bbWidth": 70,
+      "vix": 45,
+      "volume": 40,
+      "fearGreed": 90
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "Iran War Threatens Gulf Shipping as Tehran Tightens Hormuz Restrictions",
+        "summary": "Military conflict in the Middle East has escalated as Iran restricts maritime traffic through the Strait of Hormuz. This chokepoint handles a significant percentage of the world's petroleum transit, making supply disruptions an immediate threat to global energy delivery. Higher shipping tariffs and constrained crude supply will push energy prices upward and pressure global manufacturing margins.",
+        "sentiment": "bear",
+        "reason": "Directly impacts global energy commodities, shipping equities, and broad industrial input costs."
+      },
+      {
+        "title": "U.S. Naval Blockade Against Iran Triggers Escalation Risks",
+        "summary": "The U.S. military has initiated a naval blockade against Iran as Tehran faces severe depletion of oil export revenues. This direct confrontation raises geopolitical tensions and risks prolonged military engagement in the Persian Gulf. Energy markets must reprice immediate supply risk premiums as maritime security deteriorates.",
+        "sentiment": "bear",
+        "reason": "Increases downside volatility across global equity indices while driving safe-haven flows into crude oil."
+      },
+      {
+        "title": "U.S. Calls Mexico Manufacturing Practices Unreasonable Under Trade Act",
+        "summary": "The United States government has formally declared Mexico's manufacturing practices unreasonable and actionable under trade legislation. This escalation threatens existing cross-border supply chains established under the USMCA framework. Importers and multinational manufacturers operating in Mexico face impending tariff risks and regulatory friction.",
+        "sentiment": "bear",
+        "reason": "Weighs heavily on cross-border industrial manufacturers, automotive suppliers, and Mexican peso assets."
+      },
+      {
+        "title": "Nvidia Changes Supply Model for New Chips as Crisis Deepens",
+        "summary": "Nvidia is altering the distribution and supply methodology for its latest generation of artificial intelligence processors amid intensifying scrutiny and market pressures. These logistical adjustments aim to stabilize delivery schedules and manage component allocations for major cloud service providers. Hardware bottlenecks will dictate revenue recognition timing for the semiconductor sector.",
+        "sentiment": "neutral",
+        "reason": "Modifies near-term revenue timelines for Nvidia and downstream enterprise technology buyers."
+      },
+      {
+        "title": "Principal Financial 401(k) Outage Locks Out Millions of Corporate Employees",
+        "summary": "A severe cyber incident at Principal Financial has left millions of participants and major corporations locked out of their retirement accounts. Affected enterprise clients, including American Express and McCormick, are managing operational disruptions tied to employee benefit administration. This failure exposes vulnerabilities in outsourced financial infrastructure and heightens regulatory scrutiny on fintech providers.",
+        "sentiment": "bear",
+        "reason": "Triggers immediate equity repricing for Principal Financial and highlights systemic cyber risk in financial services."
+      },
+      {
+        "title": "U.S. Senate Passes Funding Bill to Avert Government Shutdown",
+        "summary": "Congress has successfully passed a federal funding bill, sending the legislation to the White House to avert a government shutdown. This legislative action removes a near-term macroeconomic distraction and ensures continuity in federal operations and data releases. Markets can now redirect focus entirely toward upcoming inflation metrics and monetary policy adjustments.",
+        "sentiment": "bull",
+        "reason": "Removes short-term fiscal uncertainty, supporting risk asset stability across U.S. equities."
+      },
+      {
+        "title": "U.S. Senate Grants Executive Control Over Copyright Office in Funding Bill",
+        "summary": "The newly passed federal funding bill includes provisions granting the executive branch direct control over the U.S. Copyright Office. This legislative shift redefines regulatory oversight for intellectual property, particularly regarding training data for artificial intelligence models. Technology conglomerates must reassess legal exposure for generative AI systems under new administrative standards.",
+        "sentiment": "neutral",
+        "reason": "Introduces regulatory uncertainty for large-cap technology and media companies utilizing proprietary data."
+      },
+      {
+        "title": "Europe Betting on Homegrown Energy Startups to Power AI Ambitions",
+        "summary": "European policymakers and venture investors are funneling capital into domestic energy startups to secure power grids for artificial intelligence infrastructure. The continent's acute energy constraints threaten to stall regional datacenter expansion relative to the United States. Private equity and clean energy funds are targeting localized power solutions to bridge the infrastructure deficit.",
+        "sentiment": "bull",
+        "reason": "Drives capital allocation toward European clean tech, utilities, and regional grid infrastructure providers."
+      },
+      {
+        "title": "Data Breaches Hit European Budget Airlines Ryanair and Wizz Air",
+        "summary": "Major European low-cost carriers Ryanair and Wizz Air have confirmed extensive data breaches compromising customer information. These incidents expose ongoing vulnerabilities in commercial aviation digital infrastructure and third-party vendor security. Affected airlines face regulatory penalties under GDPR and potential reputational damage impacting consumer bookings.",
+        "sentiment": "bear",
+        "reason": "Pressures European airline equities and increases compliance cost overhead for the consumer transport sector."
+      },
+      {
+        "title": "Netflix Enters Sports Rights with World Cup Deal Despite Analyst Skepticism",
+        "summary": "Netflix has secured a broadcasting deal for the World Cup, marking a structural shift into live sports streaming. Financial analysts remain skeptical regarding the return on investment given escalating rights acquisition costs and advertising revenue execution risks. This strategic pivot requires significant capital outlay that will test subscriber monetization models.",
+        "sentiment": "neutral",
+        "reason": "Affects valuation multiples for streaming media operators and alters competitive dynamics in sports broadcasting."
+      }
+    ],
+    "keywords": [
+      "#GeopoliticalRisk",
+      "#CyberSecurity",
+      "#SemiconductorSupply"
+    ],
+    "marketSentiment": "Equities trade mixed as Middle East supply shocks and cyber infrastructure failures offset the relief of averted U.S. government funding shutdowns."
+  }
+}

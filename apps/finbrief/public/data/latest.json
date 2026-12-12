@@ -1,95 +1,95 @@
 {
-  "date": "2026-12-09",
-  "timestamp": "2026-12-09T06:54:23.055Z",
-  "newsCount": 51,
+  "date": "2026-12-12",
+  "timestamp": "2026-12-12T11:54:29.542Z",
+  "newsCount": 45,
   "outputLanguage": "en",
   "fearGreedIndex": {
-    "score": 31,
-    "rating": "fear",
-    "timestamp": "2026-12-09T01:00:00+00:00"
+    "score": 24,
+    "rating": "extreme fear",
+    "timestamp": "2026-12-11T23:59:50+00:00"
   },
   "oneWayIndex": {
-    "score": 66,
+    "score": 70,
     "direction": "bear",
     "label": "Strong One-Way Trend",
     "components": {
       "adx": 60,
-      "maAlignment": 67,
+      "maAlignment": 83,
       "rsiTrend": 100,
       "bbWidth": 70,
       "vix": 45,
       "volume": 40,
-      "fearGreed": 70
+      "fearGreed": 90
     }
   },
   "analysis": {
     "topNews": [
       {
-        "title": "Stock futures slip as traders await Federal Reserve interest rate decision",
-        "summary": "Equity index futures declined globally as institutional desks squared positions ahead of the FOMC rate announcement. Central bank credibility faces a stern test as market participants price in persistent policy tightness against slowing macroeconomic data. This impending decision will recalibrate risk premiums across fixed income and growth equities over the immediate horizon.",
+        "title": "Iran War Threatens Gulf Shipping as Tehran Tightens Hormuz Restrictions",
+        "summary": "Military conflict in the Middle East has escalated as Iran restricts maritime traffic through the Strait of Hormuz. This chokepoint handles a significant percentage of the world's petroleum transit, making supply disruptions an immediate threat to global energy delivery. Higher shipping tariffs and constrained crude supply will push energy prices upward and pressure global manufacturing margins.",
         "sentiment": "bear",
-        "reason": "Short-term pressure on large-cap equity indexes and duration-sensitive fixed income assets."
+        "reason": "Directly impacts global energy commodities, shipping equities, and broad industrial input costs."
       },
       {
-        "title": "US dollar hits 21-month peak as global central banks diverge on policy",
-        "summary": "The greenback surged to a twenty-one-month high supported by robust yield differentials and hawkish central bank signals. Meanwhile, international monetary authorities like the RBNZ tightened policy further, highlighting a fractured global monetary landscape. This dollar strength directly compresses emerging market asset valuations and multinational earnings.",
-        "sentiment": "bull",
-        "reason": "Outperformance of US dollar cash equivalents and continued headwinds for multinational exporters."
+        "title": "U.S. Naval Blockade Against Iran Triggers Escalation Risks",
+        "summary": "The U.S. military has initiated a naval blockade against Iran as Tehran faces severe depletion of oil export revenues. This direct confrontation raises geopolitical tensions and risks prolonged military engagement in the Persian Gulf. Energy markets must reprice immediate supply risk premiums as maritime security deteriorates.",
+        "sentiment": "bear",
+        "reason": "Increases downside volatility across global equity indices while driving safe-haven flows into crude oil."
       },
       {
-        "title": "KKR and Blackstone lead landmark foreign-backed acquisition of Tepco utility assets",
-        "summary": "Private equity giants KKR and Blackstone have emerged as frontrunners to acquire major power assets from Tepco in a multi-billion-dollar transaction. This deal represents a structural shift toward foreign private capital taking control of critical Asian infrastructure. Such mega-transactions confirm the deployment urgency sitting within alternative asset manager dry powder pools.",
-        "sentiment": "bull",
-        "reason": "Direct validation of cash flow generative infrastructure assets for private equity and alternative investment funds."
+        "title": "U.S. Calls Mexico Manufacturing Practices Unreasonable Under Trade Act",
+        "summary": "The United States government has formally declared Mexico's manufacturing practices unreasonable and actionable under trade legislation. This escalation threatens existing cross-border supply chains established under the USMCA framework. Importers and multinational manufacturers operating in Mexico face impending tariff risks and regulatory friction.",
+        "sentiment": "bear",
+        "reason": "Weighs heavily on cross-border industrial manufacturers, automotive suppliers, and Mexican peso assets."
       },
       {
-        "title": "Houthi strike on Riyadh tower injures 13 as US doubles down on Iranian oil sanctions",
-        "summary": "Geopolitical risk in the Middle East escalated sharply following a missile strike on a commercial tower in Riyadh alongside tightening US petroleum sanctions against Iran. Energy markets must re-price immediate supply disruption premiums across maritime shipping lanes and regional crude output. This kinetic escalation directly threatens global energy price stability heading into year-end.",
-        "sentiment": "bull",
-        "reason": "Upward price pressure on global crude oil futures and aerospace-defense equities."
-      },
-      {
-        "title": "US lawmakers release text of temporary spending bill to avert government shutdown",
-        "summary": "Senate leadership published legislative text for a stopgap spending measure designed to avert a federal government shutdown ahead of the December deadline. Bipartisan agreement removes a looming operational risk that would have otherwise triggered administrative freezes and consumer confidence shocks. Fixed income markets can now price sovereign debt issuance without near-term fiscal default noise.",
+        "title": "Nvidia Changes Supply Model for New Chips as Crisis Deepens",
+        "summary": "Nvidia is altering the distribution and supply methodology for its latest generation of artificial intelligence processors amid intensifying scrutiny and market pressures. These logistical adjustments aim to stabilize delivery schedules and manage component allocations for major cloud service providers. Hardware bottlenecks will dictate revenue recognition timing for the semiconductor sector.",
         "sentiment": "neutral",
-        "reason": "Elimination of short-term volatility for US Treasury yields and federal contractor equities."
+        "reason": "Modifies near-term revenue timelines for Nvidia and downstream enterprise technology buyers."
       },
       {
-        "title": "US brings chip-diversion charges against executives linked to illegal technology pipelines",
-        "summary": "Federal prosecutors charged corporate executives with illicitly smuggling and diverting advanced semiconductor technology to restricted foreign entities. This enforcement action underscores the aggressive posture of US industrial policy regarding critical technology supply chains. Semiconductor manufacturers face intensified compliance overhead and tighter geographic sales restrictions.",
+        "title": "Principal Financial 401(k) Outage Locks Out Millions of Corporate Employees",
+        "summary": "A severe cyber incident at Principal Financial has left millions of participants and major corporations locked out of their retirement accounts. Affected enterprise clients, including American Express and McCormick, are managing operational disruptions tied to employee benefit administration. This failure exposes vulnerabilities in outsourced financial infrastructure and heightens regulatory scrutiny on fintech providers.",
         "sentiment": "bear",
-        "reason": "Increased compliance costs and revenue friction for high-end semiconductor equipment manufacturers."
+        "reason": "Triggers immediate equity repricing for Principal Financial and highlights systemic cyber risk in financial services."
       },
       {
-        "title": "Citi sharply lowers target for key AI-trade index while maintaining upside room",
-        "summary": "Citigroup analysts cut their consensus price targets for the primary artificial intelligence benchmark index while asserting that considerable fundamental upside remains intact. Institutional investors are systematically pruning hyper-growth valuation multiples to align with realistic infrastructure monetization timelines. This valuation reset separates hardware capex beneficiaries from software application monetizers.",
-        "sentiment": "bear",
-        "reason": "Near-term multiple compression for mega-cap artificial intelligence hardware and infrastructure plays."
+        "title": "U.S. Senate Passes Funding Bill to Avert Government Shutdown",
+        "summary": "Congress has successfully passed a federal funding bill, sending the legislation to the White House to avert a government shutdown. This legislative action removes a near-term macroeconomic distraction and ensures continuity in federal operations and data releases. Markets can now redirect focus entirely toward upcoming inflation metrics and monetary policy adjustments.",
+        "sentiment": "bull",
+        "reason": "Removes short-term fiscal uncertainty, supporting risk asset stability across U.S. equities."
       },
       {
-        "title": "Samsung shares fall following multi-billion dollar Modexus buyout to expand AI cooling",
-        "summary": "Samsung Electronics equity prices retreated as the firm announced a massive $14.5 billion acquisition of Modexus to capture thermal management market share. Capital allocation toward specialized cooling infrastructure highlights the severe physical constraints facing next-generation data centers. Traditional memory chipmakers are aggressively buying inorganic growth to diversify away from commoditized cycles.",
+        "title": "U.S. Senate Grants Executive Control Over Copyright Office in Funding Bill",
+        "summary": "The newly passed federal funding bill includes provisions granting the executive branch direct control over the U.S. Copyright Office. This legislative shift redefines regulatory oversight for intellectual property, particularly regarding training data for artificial intelligence models. Technology conglomerates must reassess legal exposure for generative AI systems under new administrative standards.",
         "sentiment": "neutral",
-        "reason": "Margin dilution risk for Samsung shareholders offset by strategic positioning in data center thermal infrastructure."
+        "reason": "Introduces regulatory uncertainty for large-cap technology and media companies utilizing proprietary data."
       },
       {
-        "title": "China's producer deflation warning signals fading industrial inflation boost",
-        "summary": "Economists warned of an imminent return to factory-gate deflation across mainland China as initial stimulus momentum dissipates. Weak domestic aggregate demand forces Chinese industrial complexes to export deflationary pressures via global supply chains. This structural weakness dampens earnings prospects for global mining and industrial commodity producers.",
+        "title": "Europe Betting on Homegrown Energy Startups to Power AI Ambitions",
+        "summary": "European policymakers and venture investors are funneling capital into domestic energy startups to secure power grids for artificial intelligence infrastructure. The continent's acute energy constraints threaten to stall regional datacenter expansion relative to the United States. Private equity and clean energy funds are targeting localized power solutions to bridge the infrastructure deficit.",
+        "sentiment": "bull",
+        "reason": "Drives capital allocation toward European clean tech, utilities, and regional grid infrastructure providers."
+      },
+      {
+        "title": "Data Breaches Hit European Budget Airlines Ryanair and Wizz Air",
+        "summary": "Major European low-cost carriers Ryanair and Wizz Air have confirmed extensive data breaches compromising customer information. These incidents expose ongoing vulnerabilities in commercial aviation digital infrastructure and third-party vendor security. Affected airlines face regulatory penalties under GDPR and potential reputational damage impacting consumer bookings.",
         "sentiment": "bear",
-        "reason": "Persistent margin pressure for global industrial metals, basic materials, and mining conglomerates."
+        "reason": "Pressures European airline equities and increases compliance cost overhead for the consumer transport sector."
       },
       {
-        "title": "Trump aides pressure Federal Reserve board members demanding immediate interest rate cuts",
-        "summary": "Political emissaries directly contacted Federal Reserve officials to demand aggressive monetary easing in an unusual breach of traditional institutional independence. Central bank governors now face heightened political scrutiny that complicates their dual-mandate credibility during delicate inflation inflection points. Financial markets must price the rising tail risk of compromised monetary policy independence.",
+        "title": "Netflix Enters Sports Rights with World Cup Deal Despite Analyst Skepticism",
+        "summary": "Netflix has secured a broadcasting deal for the World Cup, marking a structural shift into live sports streaming. Financial analysts remain skeptical regarding the return on investment given escalating rights acquisition costs and advertising revenue execution risks. This strategic pivot requires significant capital outlay that will test subscriber monetization models.",
         "sentiment": "neutral",
-        "reason": "Elevated volatility across long-duration sovereign bonds and gold as an inflation hedge."
+        "reason": "Affects valuation multiples for streaming media operators and alters competitive dynamics in sports broadcasting."
       }
     ],
     "keywords": [
-      "#FederalReserve",
-      "#SemiconductorSecurity",
-      "#PrivateInfrastructure"
+      "#GeopoliticalRisk",
+      "#CyberSecurity",
+      "#SemiconductorSupply"
     ],
-    "marketSentiment": "Global equities retreat and the US dollar surges to 21-month highs as institutional portfolios defensive-position ahead of the Fed rate decision and escalating Middle East energy risks."
+    "marketSentiment": "Equities trade mixed as Middle East supply shocks and cyber infrastructure failures offset the relief of averted U.S. government funding shutdowns."
   }
 }
