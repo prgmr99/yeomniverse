@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-12",
-  "timestamp": "2026-12-12T11:54:29.542Z",
-  "newsCount": 45,
+  "date": "2026-12-13",
+  "timestamp": "2026-12-13T09:43:27.383Z",
+  "newsCount": 51,
   "outputLanguage": "en",
   "fearGreedIndex": {
     "score": 24,
@@ -25,71 +25,71 @@
   "analysis": {
     "topNews": [
       {
-        "title": "Iran War Threatens Gulf Shipping as Tehran Tightens Hormuz Restrictions",
-        "summary": "Military conflict in the Middle East has escalated as Iran restricts maritime traffic through the Strait of Hormuz. This chokepoint handles a significant percentage of the world's petroleum transit, making supply disruptions an immediate threat to global energy delivery. Higher shipping tariffs and constrained crude supply will push energy prices upward and pressure global manufacturing margins.",
+        "title": "Iran War Disrupts Global Energy Markets as U.S. Enforces China Oil Embargo",
+        "summary": "The ongoing Iran conflict has severely escalated, with the U.S. successfully cutting off Chinese crude oil imports. This disruption compounds the existing European winter energy crisis, driving up input costs globally. Consequently, energy producers are realizing unprecedented windfalls while downstream industrial margins face immediate contraction.",
         "sentiment": "bear",
-        "reason": "Directly impacts global energy commodities, shipping equities, and broad industrial input costs."
+        "reason": "Directly compresses operating margins for global industrials and consumer discretionary sectors while driving cash flow outperformance in upstream energy equities."
       },
       {
-        "title": "U.S. Naval Blockade Against Iran Triggers Escalation Risks",
-        "summary": "The U.S. military has initiated a naval blockade against Iran as Tehran faces severe depletion of oil export revenues. This direct confrontation raises geopolitical tensions and risks prolonged military engagement in the Persian Gulf. Energy markets must reprice immediate supply risk premiums as maritime security deteriorates.",
+        "title": "Microsoft Considers Shifting Multi-Billion Dollar Investment from South Korea to Japan",
+        "summary": "Microsoft is actively evaluating a massive infrastructure relocation, bypassing South Korea in favor of Japan for a multi-billion dollar capital commitment. This shift stems from regulatory bottlenecks and legislative gridlock stalling domestic Korean wealth funds and foreign direct investment. The redirection highlights how regional governance and policy friction directly dictate cross-border tech capital allocation.",
         "sentiment": "bear",
-        "reason": "Increases downside volatility across global equity indices while driving safe-haven flows into crude oil."
+        "reason": "Weighs heavily on South Korean sovereign debt and domestic equities while bolstering Japanese real estate, utilities, and domestic tech infrastructure plays."
       },
       {
-        "title": "U.S. Calls Mexico Manufacturing Practices Unreasonable Under Trade Act",
-        "summary": "The United States government has formally declared Mexico's manufacturing practices unreasonable and actionable under trade legislation. This escalation threatens existing cross-border supply chains established under the USMCA framework. Importers and multinational manufacturers operating in Mexico face impending tariff risks and regulatory friction.",
-        "sentiment": "bear",
-        "reason": "Weighs heavily on cross-border industrial manufacturers, automotive suppliers, and Mexican peso assets."
-      },
-      {
-        "title": "Nvidia Changes Supply Model for New Chips as Crisis Deepens",
-        "summary": "Nvidia is altering the distribution and supply methodology for its latest generation of artificial intelligence processors amid intensifying scrutiny and market pressures. These logistical adjustments aim to stabilize delivery schedules and manage component allocations for major cloud service providers. Hardware bottlenecks will dictate revenue recognition timing for the semiconductor sector.",
-        "sentiment": "neutral",
-        "reason": "Modifies near-term revenue timelines for Nvidia and downstream enterprise technology buyers."
-      },
-      {
-        "title": "Principal Financial 401(k) Outage Locks Out Millions of Corporate Employees",
-        "summary": "A severe cyber incident at Principal Financial has left millions of participants and major corporations locked out of their retirement accounts. Affected enterprise clients, including American Express and McCormick, are managing operational disruptions tied to employee benefit administration. This failure exposes vulnerabilities in outsourced financial infrastructure and heightens regulatory scrutiny on fintech providers.",
-        "sentiment": "bear",
-        "reason": "Triggers immediate equity repricing for Principal Financial and highlights systemic cyber risk in financial services."
-      },
-      {
-        "title": "U.S. Senate Passes Funding Bill to Avert Government Shutdown",
-        "summary": "Congress has successfully passed a federal funding bill, sending the legislation to the White House to avert a government shutdown. This legislative action removes a near-term macroeconomic distraction and ensures continuity in federal operations and data releases. Markets can now redirect focus entirely toward upcoming inflation metrics and monetary policy adjustments.",
+        "title": "Canada Secures Comprehensive Trade and Investment Deal with India",
+        "summary": "Canada has finalized a bilateral trade agreement with India, anchored by significant agricultural tariff concessions and mutual investment pledges. This pact diversifies Canadian export channels away from traditional North American dependencies into a high-growth South Asian market. The agreement creates immediate revenue tailwinds for Canadian agricultural conglomerates and logistics providers.",
         "sentiment": "bull",
-        "reason": "Removes short-term fiscal uncertainty, supporting risk asset stability across U.S. equities."
+        "reason": "Drives immediate top-line expansion for Canadian agricultural commodity producers and transport infrastructure linked to Asian export terminals."
       },
       {
-        "title": "U.S. Senate Grants Executive Control Over Copyright Office in Funding Bill",
-        "summary": "The newly passed federal funding bill includes provisions granting the executive branch direct control over the U.S. Copyright Office. This legislative shift redefines regulatory oversight for intellectual property, particularly regarding training data for artificial intelligence models. Technology conglomerates must reassess legal exposure for generative AI systems under new administrative standards.",
-        "sentiment": "neutral",
-        "reason": "Introduces regulatory uncertainty for large-cap technology and media companies utilizing proprietary data."
-      },
-      {
-        "title": "Europe Betting on Homegrown Energy Startups to Power AI Ambitions",
-        "summary": "European policymakers and venture investors are funneling capital into domestic energy startups to secure power grids for artificial intelligence infrastructure. The continent's acute energy constraints threaten to stall regional datacenter expansion relative to the United States. Private equity and clean energy funds are targeting localized power solutions to bridge the infrastructure deficit.",
-        "sentiment": "bull",
-        "reason": "Drives capital allocation toward European clean tech, utilities, and regional grid infrastructure providers."
-      },
-      {
-        "title": "Data Breaches Hit European Budget Airlines Ryanair and Wizz Air",
-        "summary": "Major European low-cost carriers Ryanair and Wizz Air have confirmed extensive data breaches compromising customer information. These incidents expose ongoing vulnerabilities in commercial aviation digital infrastructure and third-party vendor security. Affected airlines face regulatory penalties under GDPR and potential reputational damage impacting consumer bookings.",
+        "title": "Corporate Bond Issuance Hits Decade Low Amid Corporate Growth Stagnation",
+        "summary": "Investment-grade and speculative corporate debt issuance has plummeted to its lowest level in ten years as companies prioritize balance sheet defense over expansion. Management teams are hunkering down rather than funding capital expenditures amid macroeconomic volatility and lingering growth scares. This dry-up in primary debt markets threatens to starve smaller enterprises of necessary refinancing liquidity.",
         "sentiment": "bear",
-        "reason": "Pressures European airline equities and increases compliance cost overhead for the consumer transport sector."
+        "reason": "Reduces underwriting fee revenues for major investment banks and signals broad capital expenditure contraction across corporate balance sheets."
       },
       {
-        "title": "Netflix Enters Sports Rights with World Cup Deal Despite Analyst Skepticism",
-        "summary": "Netflix has secured a broadcasting deal for the World Cup, marking a structural shift into live sports streaming. Financial analysts remain skeptical regarding the return on investment given escalating rights acquisition costs and advertising revenue execution risks. This strategic pivot requires significant capital outlay that will test subscriber monetization models.",
+        "title": "Samsung Electronics Evaluates 300 Billion Won Investment in Domestic AI Fabless Startup Rebellion",
+        "summary": "Samsung Electronics is conducting advanced due diligence on a 300 billion won equity investment in local AI fabless designer Rebellion. The move is a strategic effort to fortify South Korea's domestic semiconductor supply chain against intensifying global AI competition. This capital infusion will accelerate Rebellion's chip design capabilities and secure captive foundry volume for Samsung.",
+        "sentiment": "bull",
+        "reason": "Provides a domestic valuation catalyst for South Korean semiconductor equipment suppliers and enhances Samsung's foundry ecosystem positioning."
+      },
+      {
+        "title": "Janus Henderson Issues Growth Scare Warning as Market Pullback Deepens",
+        "summary": "Janus Henderson Investors has issued a formal bull market warning, highlighting mounting growth scare concerns across institutional portfolios. While stopping short of systemic panic, the firm notes that equity valuations remain disconnected from softening macroeconomic fundamentals. Portfolio managers are responding by rotating aggressively out of high-beta growth equities into defensive fixed-income vehicles.",
+        "sentiment": "bear",
+        "reason": "Accelerates institutional capital rotation out of growth equities into duration-heavy fixed income and defensive cash proxies."
+      },
+      {
+        "title": "South Korea Advances Regulatory Test for Foreign Won Accounts in Local Equities",
+        "summary": "The South Korean government is initiating live-fire operational tests for foreign investor won-denominated accounts. This reform is designed to eliminate structural friction for offshore institutional capital entering the domestic stock exchange. Removing these currency and custody barriers will likely unlock substantial passive and active foreign inflows.",
+        "sentiment": "bull",
+        "reason": "Acts as a structural catalyst for South Korean large-cap equities and broad improvement in KOSPI market liquidity."
+      },
+      {
+        "title": "U.S. Administration Signals Absolute End to Era of Globalism Ahead of Miami G20",
+        "summary": "Vice President Vance is preparing to deliver a definitive address to top CEOs stating that the era of globalism has officially ended. This ideological stance foreshadows aggressive protectionist measures, bilateral trade enforcement, and localized manufacturing mandates at the upcoming G20 summit. Multinationals with heavily integrated cross-border supply chains face mandatory operational restructuring.",
+        "sentiment": "bear",
+        "reason": "Forces multinational corporations with global supply chains to reprice operational risk, penalizing asset-heavy international industrials."
+      },
+      {
+        "title": "U.S. Lawmakers Pass Funding Bill to Avert Government Shutdown",
+        "summary": "Congress has successfully passed a continuing funding resolution, narrowly averting a federal government shutdown. The legislation maintains baseline public sector operations but kicks difficult fiscal debates further down the calendar. This temporary resolution removes immediate macro tail-risk, allowing markets to refocus on corporate earnings and monetary policy.",
         "sentiment": "neutral",
-        "reason": "Affects valuation multiples for streaming media operators and alters competitive dynamics in sports broadcasting."
+        "reason": "Removes a near-term volatility catalyst for U.S. Treasury yields and short-duration government contractor equities."
+      },
+      {
+        "title": "Nvidia Implements Additional Equity Grants to Stem Talent Flight Amid Stock Slump",
+        "summary": "Nvidia is executing a targeted wave of supplemental stock grants to retain core engineering talent following a sharp correction in its share price. The steep drop in equity value threatened to trigger an exodus of critical artificial intelligence researchers to competitors. By topping up compensation packages, management is prioritizing long-term technological dominance over near-term margin dilution.",
+        "sentiment": "neutral",
+        "reason": "Increases stock-based compensation expense and near-term equity dilution for Nvidia shareholders while protecting core R&D intellectual property."
       }
     ],
     "keywords": [
-      "#GeopoliticalRisk",
-      "#CyberSecurity",
-      "#SemiconductorSupply"
+      "#EnergyCrisis",
+      "#Geopolitics",
+      "#SupplyChainRestructuring"
     ],
-    "marketSentiment": "Equities trade mixed as Middle East supply shocks and cyber infrastructure failures offset the relief of averted U.S. government funding shutdowns."
+    "marketSentiment": "Global markets trade defensively as energy supply shocks collide with structural manufacturing realignment and tightening corporate credit availability."
   }
 }
