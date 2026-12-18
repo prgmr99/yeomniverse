@@ -1,95 +1,95 @@
 {
-  "date": "2026-12-13",
-  "timestamp": "2026-12-13T09:43:27.383Z",
-  "newsCount": 51,
+  "date": "2026-12-18",
+  "timestamp": "2026-12-18T01:36:34.984Z",
+  "newsCount": 54,
   "outputLanguage": "en",
   "fearGreedIndex": {
-    "score": 24,
-    "rating": "extreme fear",
-    "timestamp": "2026-12-11T23:59:50+00:00"
+    "score": 32,
+    "rating": "fear",
+    "timestamp": "2026-12-17T23:59:52+00:00"
   },
   "oneWayIndex": {
-    "score": 70,
+    "score": 62,
     "direction": "bear",
     "label": "Strong One-Way Trend",
     "components": {
       "adx": 60,
       "maAlignment": 83,
-      "rsiTrend": 100,
+      "rsiTrend": 50,
       "bbWidth": 70,
       "vix": 45,
       "volume": 40,
-      "fearGreed": 90
+      "fearGreed": 70
     }
   },
   "analysis": {
     "topNews": [
       {
-        "title": "Iran War Disrupts Global Energy Markets as U.S. Enforces China Oil Embargo",
-        "summary": "The ongoing Iran conflict has severely escalated, with the U.S. successfully cutting off Chinese crude oil imports. This disruption compounds the existing European winter energy crisis, driving up input costs globally. Consequently, energy producers are realizing unprecedented windfalls while downstream industrial margins face immediate contraction.",
+        "title": "Bank of Japan Set to Raise Rates to 31-Year High as Core Inflation Surges",
+        "summary": "The Bank of Japan is preparing to hike interest rates to a 31-year high following a surge in core consumer inflation. This policy shift marks a definitive departure from decades of ultra-loose monetary accommodation. The adjustment will accelerate capital repatriation by Japanese institutional investors, tightening global liquidity conditions.",
         "sentiment": "bear",
-        "reason": "Directly compresses operating margins for global industrials and consumer discretionary sectors while driving cash flow outperformance in upstream energy equities."
+        "reason": "Triggers rapid unwinding of the yen carry trade and puts downward pressure on global sovereign bonds."
       },
       {
-        "title": "Microsoft Considers Shifting Multi-Billion Dollar Investment from South Korea to Japan",
-        "summary": "Microsoft is actively evaluating a massive infrastructure relocation, bypassing South Korea in favor of Japan for a multi-billion dollar capital commitment. This shift stems from regulatory bottlenecks and legislative gridlock stalling domestic Korean wealth funds and foreign direct investment. The redirection highlights how regional governance and policy friction directly dictate cross-border tech capital allocation.",
-        "sentiment": "bear",
-        "reason": "Weighs heavily on South Korean sovereign debt and domestic equities while bolstering Japanese real estate, utilities, and domestic tech infrastructure plays."
-      },
-      {
-        "title": "Canada Secures Comprehensive Trade and Investment Deal with India",
-        "summary": "Canada has finalized a bilateral trade agreement with India, anchored by significant agricultural tariff concessions and mutual investment pledges. This pact diversifies Canadian export channels away from traditional North American dependencies into a high-growth South Asian market. The agreement creates immediate revenue tailwinds for Canadian agricultural conglomerates and logistics providers.",
+        "title": "Nasdaq Surges 4% as Artificial Intelligence Rally Resumes",
+        "summary": "U.S. equities rallied sharply, led by a 4% surge in the Nasdaq driven by renewed institutional demand for AI-linked technology shares. This rebound follows a brief consolidation phase that tested market conviction in secular tech growth narratives. Mega-cap semiconductor valuations remain the primary beta driver for broader market direction.",
         "sentiment": "bull",
-        "reason": "Drives immediate top-line expansion for Canadian agricultural commodity producers and transport infrastructure linked to Asian export terminals."
+        "reason": "Reasserts momentum leadership in U.S. large-cap growth equities and broadens risk appetite across the technology sector."
       },
       {
-        "title": "Corporate Bond Issuance Hits Decade Low Amid Corporate Growth Stagnation",
-        "summary": "Investment-grade and speculative corporate debt issuance has plummeted to its lowest level in ten years as companies prioritize balance sheet defense over expansion. Management teams are hunkering down rather than funding capital expenditures amid macroeconomic volatility and lingering growth scares. This dry-up in primary debt markets threatens to starve smaller enterprises of necessary refinancing liquidity.",
+        "title": "Micron Technology Reports Strong Earnings and Revenue Growth Amid Sector Expansion",
+        "summary": "Micron posted strong financial results with revenue more than quadrupling year-over-year, beating analyst consensus estimates. Despite the beat, the equity experienced post-earnings downward pressure due to elevated expectations regarding future guidance. This price action signals that cyclical peak pricing concerns are beginning to weigh on semiconductor valuations.",
         "sentiment": "bear",
-        "reason": "Reduces underwriting fee revenues for major investment banks and signals broad capital expenditure contraction across corporate balance sheets."
+        "reason": "Creates near-term volatility and multiple contraction risk across high-beta semiconductor equities."
       },
       {
-        "title": "Samsung Electronics Evaluates 300 Billion Won Investment in Domestic AI Fabless Startup Rebellion",
-        "summary": "Samsung Electronics is conducting advanced due diligence on a 300 billion won equity investment in local AI fabless designer Rebellion. The move is a strategic effort to fortify South Korea's domestic semiconductor supply chain against intensifying global AI competition. This capital infusion will accelerate Rebellion's chip design capabilities and secure captive foundry volume for Samsung.",
+        "title": "Foreign Investors Unload Record Volumes of South Korean Equities",
+        "summary": "Foreign capital outflows from the South Korean stock market accelerated significantly, reaching nearly 20 trillion won over a three-month period. This sustained divestment reflects broader risk aversion among international institutional allocators toward emerging Asian markets. The outflow places persistent depreciation pressure on the South Korean won.",
+        "sentiment": "bear",
+        "reason": "Depresses valuation multiples across KOSPI-listed export and technology heavyweights."
+      },
+      {
+        "title": "Nike Misses Earnings and Revenue Estimates as Key Market Sales Contract",
+        "summary": "Nike reported weaker-than-expected fiscal results marked by declining sales across all primary geographic segments. The persistent operational stumble highlights structural execution challenges and aggressive competition in the athletic footwear space. Management's multi-year turnaround strategy continues to face severe skepticism from institutional shareholders.",
+        "sentiment": "bear",
+        "reason": "Warrants capital re-allocation away from discretionary consumer apparel and into resilient staples."
+      },
+      {
+        "title": "FDA Approves Novo Nordisk Next-Generation Obesity Treatment Glemway",
+        "summary": "The U.S. Food and Drug Administration has granted regulatory approval to Novo Nordisk for its next-generation weight-loss injection, Glemway. This approval introduces a formidable competitor into the high-growth metabolic disease therapeutics market alongside established treatments. The commercial rollout will reshape market share dynamics within the pharmaceutical obesity sector.",
         "sentiment": "bull",
-        "reason": "Provides a domestic valuation catalyst for South Korean semiconductor equipment suppliers and enhances Samsung's foundry ecosystem positioning."
+        "reason": "Drives top-line revenue expansion for Novo Nordisk while increasing competitive pressure on Eli Lilly."
       },
       {
-        "title": "Janus Henderson Issues Growth Scare Warning as Market Pullback Deepens",
-        "summary": "Janus Henderson Investors has issued a formal bull market warning, highlighting mounting growth scare concerns across institutional portfolios. While stopping short of systemic panic, the firm notes that equity valuations remain disconnected from softening macroeconomic fundamentals. Portfolio managers are responding by rotating aggressively out of high-beta growth equities into defensive fixed-income vehicles.",
-        "sentiment": "bear",
-        "reason": "Accelerates institutional capital rotation out of growth equities into duration-heavy fixed income and defensive cash proxies."
-      },
-      {
-        "title": "South Korea Advances Regulatory Test for Foreign Won Accounts in Local Equities",
-        "summary": "The South Korean government is initiating live-fire operational tests for foreign investor won-denominated accounts. This reform is designed to eliminate structural friction for offshore institutional capital entering the domestic stock exchange. Removing these currency and custody barriers will likely unlock substantial passive and active foreign inflows.",
-        "sentiment": "bull",
-        "reason": "Acts as a structural catalyst for South Korean large-cap equities and broad improvement in KOSPI market liquidity."
-      },
-      {
-        "title": "U.S. Administration Signals Absolute End to Era of Globalism Ahead of Miami G20",
-        "summary": "Vice President Vance is preparing to deliver a definitive address to top CEOs stating that the era of globalism has officially ended. This ideological stance foreshadows aggressive protectionist measures, bilateral trade enforcement, and localized manufacturing mandates at the upcoming G20 summit. Multinationals with heavily integrated cross-border supply chains face mandatory operational restructuring.",
-        "sentiment": "bear",
-        "reason": "Forces multinational corporations with global supply chains to reprice operational risk, penalizing asset-heavy international industrials."
-      },
-      {
-        "title": "U.S. Lawmakers Pass Funding Bill to Avert Government Shutdown",
-        "summary": "Congress has successfully passed a continuing funding resolution, narrowly averting a federal government shutdown. The legislation maintains baseline public sector operations but kicks difficult fiscal debates further down the calendar. This temporary resolution removes immediate macro tail-risk, allowing markets to refocus on corporate earnings and monetary policy.",
+        "title": "Global Central Bank Policy Divergence Widens Between Fed and European Peers",
+        "summary": "The Bank of England paused its easing cycle while the European Central Bank proceeded with a rate hike, highlighting a growing divergence from Federal Reserve policy. This monetary disconnect is redefining foreign exchange valuation drivers and cross-border yield differentials. Global fixed-income portfolios must adjust duration exposures to reflect asynchronous economic cycles.",
         "sentiment": "neutral",
-        "reason": "Removes a near-term volatility catalyst for U.S. Treasury yields and short-duration government contractor equities."
+        "reason": "Strengthens the US dollar index and creates cross-currency hedging implications for international bond allocations."
       },
       {
-        "title": "Nvidia Implements Additional Equity Grants to Stem Talent Flight Amid Stock Slump",
-        "summary": "Nvidia is executing a targeted wave of supplemental stock grants to retain core engineering talent following a sharp correction in its share price. The steep drop in equity value threatened to trigger an exodus of critical artificial intelligence researchers to competitors. By topping up compensation packages, management is prioritizing long-term technological dominance over near-term margin dilution.",
-        "sentiment": "neutral",
-        "reason": "Increases stock-based compensation expense and near-term equity dilution for Nvidia shareholders while protecting core R&D intellectual property."
+        "title": "Modi Trade Agreements Position India as Emerging Export Powerhouse",
+        "summary": "Recent trade agreements spearheaded by Prime Minister Modi aim to scale India into a $2 billion export manufacturing powerhouse. This structural push is attracting multinational supply chain diversification away from traditional Asian manufacturing hubs. Capital expenditure inflows into Indian industrial and infrastructure assets are accelerating.",
+        "sentiment": "bull",
+        "reason": "Directs institutional capital into Indian industrial equities and infrastructure development funds."
+      },
+      {
+        "title": "Moderna Bladder Cancer Vaccine Yields Encouraging Clinical Trial Results",
+        "summary": "Moderna announced positive clinical data for its experimental cancer vaccine developed in partnership with Merck for the treatment of bladder cancer. The successful trial readout validates the commercial viability of messenger RNA technology beyond infectious disease applications. Equity markets responded favorably to the clinical milestone, boosting biotech sector sentiment.",
+        "sentiment": "bull",
+        "reason": "Provides a fundamental catalyst for mRNA platform developers and specialized healthcare funds."
+      },
+      {
+        "title": "Citi Upgrades Dollar Store Segment on Improving Low-Income Consumer Spending",
+        "summary": "Citigroup upgraded select dollar store retailers citing measured improvement in spending metrics among low-income consumers. Conversely, higher-income cohorts are pulling back discretionary expenditures due to stagnant asset markets. This consumption shift highlights a bifurcation in retail performance driven by macroeconomic pressures.",
+        "sentiment": "bull",
+        "reason": "Diverts retail sector exposure away from high-end discretionary brands toward defensive discount retailers."
       }
     ],
     "keywords": [
-      "#EnergyCrisis",
-      "#Geopolitics",
-      "#SupplyChainRestructuring"
+      "#SemiconductorCycle",
+      "#BOJRateHike",
+      "#AIInfrastructure"
     ],
-    "marketSentiment": "Global markets trade defensively as energy supply shocks collide with structural manufacturing realignment and tightening corporate credit availability."
+    "marketSentiment": "Global equities rebound on renewed technology momentum while Japanese monetary tightening pressures fixed-income liquidity."
   }
 }

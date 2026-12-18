@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-18",
+  "timestamp": "2026-12-18T01:36:34.984Z",
+  "newsCount": 54,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 32,
+    "rating": "fear",
+    "timestamp": "2026-12-17T23:59:52+00:00"
+  },
+  "oneWayIndex": {
+    "score": 62,
+    "direction": "bear",
+    "label": "Strong One-Way Trend",
+    "components": {
+      "adx": 60,
+      "maAlignment": 83,
+      "rsiTrend": 50,
+      "bbWidth": 70,
+      "vix": 45,
+      "volume": 40,
+      "fearGreed": 70
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "Bank of Japan Set to Raise Rates to 31-Year High as Core Inflation Surges",
+        "summary": "The Bank of Japan is preparing to hike interest rates to a 31-year high following a surge in core consumer inflation. This policy shift marks a definitive departure from decades of ultra-loose monetary accommodation. The adjustment will accelerate capital repatriation by Japanese institutional investors, tightening global liquidity conditions.",
+        "sentiment": "bear",
+        "reason": "Triggers rapid unwinding of the yen carry trade and puts downward pressure on global sovereign bonds."
+      },
+      {
+        "title": "Nasdaq Surges 4% as Artificial Intelligence Rally Resumes",
+        "summary": "U.S. equities rallied sharply, led by a 4% surge in the Nasdaq driven by renewed institutional demand for AI-linked technology shares. This rebound follows a brief consolidation phase that tested market conviction in secular tech growth narratives. Mega-cap semiconductor valuations remain the primary beta driver for broader market direction.",
+        "sentiment": "bull",
+        "reason": "Reasserts momentum leadership in U.S. large-cap growth equities and broadens risk appetite across the technology sector."
+      },
+      {
+        "title": "Micron Technology Reports Strong Earnings and Revenue Growth Amid Sector Expansion",
+        "summary": "Micron posted strong financial results with revenue more than quadrupling year-over-year, beating analyst consensus estimates. Despite the beat, the equity experienced post-earnings downward pressure due to elevated expectations regarding future guidance. This price action signals that cyclical peak pricing concerns are beginning to weigh on semiconductor valuations.",
+        "sentiment": "bear",
+        "reason": "Creates near-term volatility and multiple contraction risk across high-beta semiconductor equities."
+      },
+      {
+        "title": "Foreign Investors Unload Record Volumes of South Korean Equities",
+        "summary": "Foreign capital outflows from the South Korean stock market accelerated significantly, reaching nearly 20 trillion won over a three-month period. This sustained divestment reflects broader risk aversion among international institutional allocators toward emerging Asian markets. The outflow places persistent depreciation pressure on the South Korean won.",
+        "sentiment": "bear",
+        "reason": "Depresses valuation multiples across KOSPI-listed export and technology heavyweights."
+      },
+      {
+        "title": "Nike Misses Earnings and Revenue Estimates as Key Market Sales Contract",
+        "summary": "Nike reported weaker-than-expected fiscal results marked by declining sales across all primary geographic segments. The persistent operational stumble highlights structural execution challenges and aggressive competition in the athletic footwear space. Management's multi-year turnaround strategy continues to face severe skepticism from institutional shareholders.",
+        "sentiment": "bear",
+        "reason": "Warrants capital re-allocation away from discretionary consumer apparel and into resilient staples."
+      },
+      {
+        "title": "FDA Approves Novo Nordisk Next-Generation Obesity Treatment Glemway",
+        "summary": "The U.S. Food and Drug Administration has granted regulatory approval to Novo Nordisk for its next-generation weight-loss injection, Glemway. This approval introduces a formidable competitor into the high-growth metabolic disease therapeutics market alongside established treatments. The commercial rollout will reshape market share dynamics within the pharmaceutical obesity sector.",
+        "sentiment": "bull",
+        "reason": "Drives top-line revenue expansion for Novo Nordisk while increasing competitive pressure on Eli Lilly."
+      },
+      {
+        "title": "Global Central Bank Policy Divergence Widens Between Fed and European Peers",
+        "summary": "The Bank of England paused its easing cycle while the European Central Bank proceeded with a rate hike, highlighting a growing divergence from Federal Reserve policy. This monetary disconnect is redefining foreign exchange valuation drivers and cross-border yield differentials. Global fixed-income portfolios must adjust duration exposures to reflect asynchronous economic cycles.",
+        "sentiment": "neutral",
+        "reason": "Strengthens the US dollar index and creates cross-currency hedging implications for international bond allocations."
+      },
+      {
+        "title": "Modi Trade Agreements Position India as Emerging Export Powerhouse",
+        "summary": "Recent trade agreements spearheaded by Prime Minister Modi aim to scale India into a $2 billion export manufacturing powerhouse. This structural push is attracting multinational supply chain diversification away from traditional Asian manufacturing hubs. Capital expenditure inflows into Indian industrial and infrastructure assets are accelerating.",
+        "sentiment": "bull",
+        "reason": "Directs institutional capital into Indian industrial equities and infrastructure development funds."
+      },
+      {
+        "title": "Moderna Bladder Cancer Vaccine Yields Encouraging Clinical Trial Results",
+        "summary": "Moderna announced positive clinical data for its experimental cancer vaccine developed in partnership with Merck for the treatment of bladder cancer. The successful trial readout validates the commercial viability of messenger RNA technology beyond infectious disease applications. Equity markets responded favorably to the clinical milestone, boosting biotech sector sentiment.",
+        "sentiment": "bull",
+        "reason": "Provides a fundamental catalyst for mRNA platform developers and specialized healthcare funds."
+      },
+      {
+        "title": "Citi Upgrades Dollar Store Segment on Improving Low-Income Consumer Spending",
+        "summary": "Citigroup upgraded select dollar store retailers citing measured improvement in spending metrics among low-income consumers. Conversely, higher-income cohorts are pulling back discretionary expenditures due to stagnant asset markets. This consumption shift highlights a bifurcation in retail performance driven by macroeconomic pressures.",
+        "sentiment": "bull",
+        "reason": "Diverts retail sector exposure away from high-end discretionary brands toward defensive discount retailers."
+      }
+    ],
+    "keywords": [
+      "#SemiconductorCycle",
+      "#BOJRateHike",
+      "#AIInfrastructure"
+    ],
+    "marketSentiment": "Global equities rebound on renewed technology momentum while Japanese monetary tightening pressures fixed-income liquidity."
+  }
+}
