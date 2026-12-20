@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-20",
+  "timestamp": "2026-12-20T01:14:44.971Z",
+  "newsCount": 48,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 40,
+    "rating": "fear",
+    "timestamp": "2026-12-18T23:59:51+00:00"
+  },
+  "oneWayIndex": {
+    "score": 53,
+    "direction": "bear",
+    "label": "Moderate Trend",
+    "components": {
+      "adx": 60,
+      "maAlignment": 83,
+      "rsiTrend": 10,
+      "bbWidth": 70,
+      "vix": 20,
+      "volume": 40,
+      "fearGreed": 70
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "Iran Reports New Tanker Attacks in Strait of Hormuz Amid Regional Threats",
+        "summary": "Iranian state media reported that two additional oil tankers were struck by mines in the Strait of Hormuz, while Houthi forces issued explicit threats against Saudi Red Sea energy infrastructure. This escalation directly menaces a vital artery responsible for moving a significant portion of the world's daily petroleum supply. Consequently, physical crude markets face immediate supply disruption risks that will manifest as sudden volatility spikes in prompt Brent and WTI futures contracts.",
+        "sentiment": "bear",
+        "reason": "Energy futures and petrochemical equities face immediate risk premiums as physical supply lines through the Strait of Hormuz encounter direct kinetic threats."
+      },
+      {
+        "title": "Trump Demands Fed Governor Cook's Removal as Policy Pressure Mounts",
+        "summary": "Former President Trump publicly stated his intention to remove Federal Reserve Governor Lisa Cook, coinciding with preparations for a comprehensive economic report by Kevin Hassett. This unprecedented challenge to central bank governance injects direct political interference risk into monetary policy deliberations. As a result, the front end of the U.S. Treasury yield curve will price in heightened institutional uncertainty and prospective shifts in FOMC reaction functions.",
+        "sentiment": "neutral",
+        "reason": "Short-duration U.S. Treasuries and the U.S. dollar face elevated policy risk premium as executive pressure on central bank independence intensifies."
+      },
+      {
+        "title": "Anthropic Crosses $2 Trillion Valuation Following Surge in Institutional AI Deployment",
+        "summary": "Shares of AI pioneer Anthropic surged 12% to close above a $2 trillion market capitalization for the first time on heavy institutional buying. This milestone reflects accelerating enterprise software spending and the massive monetization potential of foundational large language models. The valuation re-rating will pull additional capital into tier-one private AI developers and upstream semiconductor suppliers.",
+        "sentiment": "bull",
+        "reason": "Mega-cap artificial intelligence equities and specialized semiconductor suppliers will experience continued capital inflows as sector valuations re-rate upward."
+      },
+      {
+        "title": "BofA Highlights Cybersecurity as Premier Contra-AI Trade Strategy",
+        "summary": "Bank of America strategists released a note advising allocators to overweight cybersecurity equities as a defensive hedge against generative AI proliferation. The thesis argues that rising automated cyber threats guarantee enterprise demand for advanced protective software regardless of broader macroeconomic cycles. This dynamic establishes cybersecurity as a high-margin growth sector capable of outperforming during periods of tech sector valuation compression.",
+        "sentiment": "bull",
+        "reason": "Enterprise software and dedicated cybersecurity exchange-traded funds will capture defensive institutional capital rotating out of overextended mega-cap hardware."
+      },
+      {
+        "title": "BCA Research Warns of Structural End to Real Asset Bull Market",
+        "summary": "Macro research firm BCA published a definitive analysis declaring the structural conclusion of the multi-year real asset bull market. The shift is driven by stabilizing global supply chains, easing commodity shortages, and higher baseline real interest rates. Consequently, institutional allocators will likely trim overweighted positions in physical commodities and real estate investment trusts in favor of fixed income.",
+        "sentiment": "bear",
+        "reason": "Commodity futures, mining equities, and real estate investment trusts face sustained institutional selling pressure as capital reallocates to fixed income."
+      },
+      {
+        "title": "Taiwanese Authorities Investigate Domestic Firms Over Alleged AI Chip Smuggling",
+        "summary": "Taiwanese regulators have initiated formal investigations into local technology firms suspected of illicitly smuggling high-end U.S.-blacklisted artificial intelligence chips to restricted jurisdictions. The probe underscores intensifying geopolitical enforcement of semiconductor export controls by Western governments. This regulatory crackdown threatens to disrupt established supply chains for advanced graphics processing units and introduce compliance headwinds for Asian hardware manufacturers.",
+        "sentiment": "bear",
+        "reason": "Asia-Pacific semiconductor foundries and hardware exporters will experience compressed valuation multiples due to heightened regulatory and compliance risks."
+      },
+      {
+        "title": "Japan Expands Individual Stock Options Market to Revitalize Domestic Capital Flows",
+        "summary": "Japanese financial authorities are actively promoting the expansion of the domestic options market, with individual stock options trading volumes nearly doubling year-over-year. This structural reform aims to enhance market liquidity and provide sophisticated hedging tools for local retail and institutional participants. The resulting depth in derivatives markets will encourage greater foreign portfolio allocation into the Tokyo Stock Exchange.",
+        "sentiment": "bull",
+        "reason": "Japanese equities and exchange-traded derivatives linked to the Nikkei and individual large-cap stocks will see improved liquidity and institutional participation."
+      },
+      {
+        "title": "Micron Commits $100 Billion to Rust Belt Facility for Advanced AI Chip Production",
+        "summary": "Micron Technology has finalized plans to construct a massive $100 billion manufacturing facility in the American Rust Belt dedicated to high-bandwidth memory for AI infrastructure. This capital expenditure represents one of the largest domestic manufacturing investments in modern industrial history, heavily backed by federal subsidies. The project will generate multi-year revenue streams for domestic construction, industrial machinery, and specialized chemical suppliers.",
+        "sentiment": "bull",
+        "reason": "Industrial machinery, domestic construction firms, and memory semiconductor equipment manufacturers will capture sustained multi-year revenue growth."
+      },
+      {
+        "title": "Colombian Congress Approves Compromise Tax Reform Bill to Stabilize Fiscal Deficit",
+        "summary": "Colombia's congress successfully passed a watered-down version of the administration's proposed tax reform package to address mounting fiscal deficits. While less aggressive than initial executive demands, the legislation preserves critical revenue mechanisms required to maintain sovereign credit ratings. International capital markets are expected to stabilize sovereign debt yields following the resolution of this prolonged legislative impasse.",
+        "sentiment": "neutral",
+        "reason": "Colombian sovereign bonds and domestic banking equities will experience reduced yield spreads following the removal of fiscal policy uncertainty."
+      },
+      {
+        "title": "South Korea Faces Renewed U.S. Pressure on Bilateral Trade Imbalances and Defense Costs",
+        "summary": "Recent bilateral summit discussions revealed renewed U.S. demands directed at South Korea regarding trade imbalances and cost-sharing for military troop deployment. These ongoing trade negotiations create an overhang for major South Korean export conglomerates operating in automotive and technology sectors. Consequently, foreign institutional investors will demand a higher risk premium before committing fresh capital to Korean equities.",
+        "sentiment": "bear",
+        "reason": "South Korean export-oriented conglomerates and broad market index funds face valuation headwinds from renewed bilateral trade friction."
+      }
+    ],
+    "keywords": [
+      "#GeopoliticalRisk",
+      "#ArtificialIntelligence",
+      "#MonetaryPolicy"
+    ],
+    "marketSentiment": "Global equities consolidate near highs as energy supply risks and central bank independence concerns offset robust enterprise technology spending."
+  }
+}
