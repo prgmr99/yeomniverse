@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-21",
+  "timestamp": "2026-12-21T01:25:16.667Z",
+  "newsCount": 47,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 40,
+    "rating": "fear",
+    "timestamp": "2026-12-18T23:59:51+00:00"
+  },
+  "oneWayIndex": {
+    "score": 53,
+    "direction": "bear",
+    "label": "Moderate Trend",
+    "components": {
+      "adx": 60,
+      "maAlignment": 83,
+      "rsiTrend": 10,
+      "bbWidth": 70,
+      "vix": 20,
+      "volume": 40,
+      "fearGreed": 70
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "US Senate Approves AI Chip Export Control Bills Amid Nvidia Scrutiny",
+        "summary": "The United States Senate has officially approved new export control legislation targeting advanced artificial intelligence chips. This regulatory tightening directly impacts major semiconductor manufacturers and restricts global distribution channels to key geopolitical markets. Institutional capital in the technology sector must reprice for compressed margins and restricted addressable markets for high-end hardware.",
+        "sentiment": "bear",
+        "reason": "Directly compresses the valuation multiples of US semiconductor equities and AI hardware providers."
+      },
+      {
+        "title": "South Korean Semiconductor Equipment Investment Projected at 120 Trillion Won",
+        "summary": "Major South Korean memory producers are slated to pour over 120 trillion won into semiconductor facility investments this year to maintain global dominance. This capital expenditure acceleration aims to secure technological leads in high-bandwidth memory and advanced nodes amid relentless demand. Equipment suppliers and localized manufacturing supply chains will experience an immediate surge in revenue visibility.",
+        "sentiment": "bull",
+        "reason": "Drives substantial revenue growth for global semiconductor capital equipment manufacturers and material suppliers."
+      },
+      {
+        "title": "China Resumes Gallium Shipments to US After Three-Year Halt",
+        "summary": "Beijing has officially resumed exports of gallium to the United States following a multi-year restriction that choked critical supply chains. This material is indispensable for manufacturing compound semiconductors, high-frequency radio frequency devices, and defense electronics. The lifting of this embargo temporarily de-risks input costs for domestic US technology and defense manufacturing firms.",
+        "sentiment": "bull",
+        "reason": "Relieves input cost pressures and supply chain bottlenecks for US semiconductor and defense manufacturers."
+      },
+      {
+        "title": "Inflation Data Headlines Holiday-Shortened Week as Investors Seek Santa Rally",
+        "summary": "Markets enter a low-liquidity holiday-shortened trading week dominated by critical upcoming inflation prints. Traders are positioning for potential year-end momentum while remaining hyper-sensitive to any macroeconomic data surprises. Elevated valuations leave risk assets exceptionally vulnerable to any upward prints in consumer or producer price indices.",
+        "sentiment": "neutral",
+        "reason": "Triggers immediate re-pricing across broad equity indices and duration assets based on the incoming inflation print."
+      },
+      {
+        "title": "Wall Street Strategist Warns of 30 Percent US Stock Market Drop on AI Slower Growth",
+        "summary": "Prominent Wall Street strategists are issuing severe warnings that decelerating artificial intelligence returns could trigger a 30 percent correction in US equities next year. The market's heavy concentration in a handful of mega-cap technology names creates systemic vulnerability if earnings fail to justify lofty capital expenditures. Asset allocators should review portfolio tail-risk hedges and rotate into defensive, cash-generative sectors.",
+        "sentiment": "bear",
+        "reason": "Undermines institutional confidence in mega-cap technology valuations and prompts defensive equity sector rotation."
+      },
+      {
+        "title": "Anthropic Blocks Claude from Pretraining New AI Models",
+        "summary": "Anthropic has implemented strict operational blocks to prevent its Claude model from being utilized to pretrain competing artificial intelligence systems. This move signals a hardening competitive landscape where foundational model providers protect their intellectual property and data moats. Venture capital and private equity investors must recalibrate valuations for secondary generative AI startups relying on synthetic training data.",
+        "sentiment": "neutral",
+        "reason": "Re-architects the competitive dynamics and intellectual property valuations within the generative AI software sector."
+      },
+      {
+        "title": "Middle East Oil Pipeline Expansions Aim to Reduce Strait of Hormuz Dependence",
+        "summary": "Strategic pipeline expansions across the Middle East are scheduled to significantly reduce regional oil transport dependence on the Strait of Hormuz by 2027. This infrastructure buildout mitigates a primary geopolitical chokepoint that has historically threatened global energy supplies. Crude oil markets will gradually price in lower structural risk premiums for long-term tanker shipping and energy futures.",
+        "sentiment": "bull",
+        "reason": "Lowers structural geopolitical risk premiums embedded in long-term crude oil and energy transport futures."
+      },
+      {
+        "title": "Apollo Warns US Retirement Savings Face Severe Diversification Deficit",
+        "summary": "Private equity firm Apollo has highlighted a systemic diversification deficit within traditional US retirement savings portfolios. The heavy reliance on traditional 60/40 public equity and fixed income allocations leaves household wealth exposed to modern macroeconomic shocks. Institutional asset managers will see accelerated inflows into private credit and alternative asset classes designed for defined contribution plans.",
+        "sentiment": "neutral",
+        "reason": "Accelerates capital flows from public markets into private credit and alternative asset management vehicles."
+      },
+      {
+        "title": "Cybersecurity Stocks Outperform as Contra-AI Trade in Any Scenario",
+        "summary": "Bank of America identifies cybersecurity equities as premier contra-AI investments capable of winning regardless of broader technological disruption. As automated threats and generative AI agents proliferate, enterprise spending on defensive digital infrastructure accelerates. Enterprise software portfolios should overweight specialized cyber defense providers to capture this structural tailwind.",
+        "sentiment": "bull",
+        "reason": "Drives institutional capital inflows into cybersecurity software providers and specialized defense equities."
+      },
+      {
+        "title": "US Senate Blocks Trillion-Dollar Defense Bill and Renews Surveillance",
+        "summary": "The United States Senate has blocked a massive $1.15 trillion defense spending package while concurrently approving a short-term surveillance extension. This legislative gridlock temporarily delays funding disbursements to major defense contractors and aerospace primes. Government contractors will face near-term earnings uncertainty until a compromise appropriations bill is successfully negotiated.",
+        "sentiment": "bear",
+        "reason": "Delays revenue recognition and creates near-term earnings uncertainty for defense prime contractors and aerospace equities."
+      }
+    ],
+    "keywords": [
+      "#ArtificialIntelligence",
+      "#Semiconductors",
+      "#Inflation"
+    ],
+    "marketSentiment": "Equities hover near record highs amid low holiday liquidity while bond markets price in sticky inflation and regulatory risks."
+  }
+}
