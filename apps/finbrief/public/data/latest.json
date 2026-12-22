@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-21",
-  "timestamp": "2026-12-21T01:25:16.667Z",
-  "newsCount": 47,
+  "date": "2026-12-22",
+  "timestamp": "2026-12-22T03:24:58.738Z",
+  "newsCount": 51,
   "outputLanguage": "en",
   "fearGreedIndex": {
     "score": 40,
     "rating": "fear",
-    "timestamp": "2026-12-18T23:59:51+00:00"
+    "timestamp": "2026-12-21T23:59:53+00:00"
   },
   "oneWayIndex": {
     "score": 53,
@@ -25,71 +25,71 @@
   "analysis": {
     "topNews": [
       {
-        "title": "US Senate Approves AI Chip Export Control Bills Amid Nvidia Scrutiny",
-        "summary": "The United States Senate has officially approved new export control legislation targeting advanced artificial intelligence chips. This regulatory tightening directly impacts major semiconductor manufacturers and restricts global distribution channels to key geopolitical markets. Institutional capital in the technology sector must reprice for compressed margins and restricted addressable markets for high-end hardware.",
+        "title": "US 10-Year Treasury Yield Breaches 5% Threshold",
+        "summary": "The benchmark 10-year Treasury yield climbed past 5% ahead of the holiday trading period. This rise reflects persistent concerns over fiscal supply and inflation stickiness. Higher risk-free rates will compress equity valuation multiples, particularly in long-duration growth and technology sectors.",
         "sentiment": "bear",
-        "reason": "Directly compresses the valuation multiples of US semiconductor equities and AI hardware providers."
+        "reason": "Higher discount rates directly pressure long-duration technology equities and fixed-income portfolios."
       },
       {
-        "title": "South Korean Semiconductor Equipment Investment Projected at 120 Trillion Won",
-        "summary": "Major South Korean memory producers are slated to pour over 120 trillion won into semiconductor facility investments this year to maintain global dominance. This capital expenditure acceleration aims to secure technological leads in high-bandwidth memory and advanced nodes amid relentless demand. Equipment suppliers and localized manufacturing supply chains will experience an immediate surge in revenue visibility.",
-        "sentiment": "bull",
-        "reason": "Drives substantial revenue growth for global semiconductor capital equipment manufacturers and material suppliers."
-      },
-      {
-        "title": "China Resumes Gallium Shipments to US After Three-Year Halt",
-        "summary": "Beijing has officially resumed exports of gallium to the United States following a multi-year restriction that choked critical supply chains. This material is indispensable for manufacturing compound semiconductors, high-frequency radio frequency devices, and defense electronics. The lifting of this embargo temporarily de-risks input costs for domestic US technology and defense manufacturing firms.",
-        "sentiment": "bull",
-        "reason": "Relieves input cost pressures and supply chain bottlenecks for US semiconductor and defense manufacturers."
-      },
-      {
-        "title": "Inflation Data Headlines Holiday-Shortened Week as Investors Seek Santa Rally",
-        "summary": "Markets enter a low-liquidity holiday-shortened trading week dominated by critical upcoming inflation prints. Traders are positioning for potential year-end momentum while remaining hyper-sensitive to any macroeconomic data surprises. Elevated valuations leave risk assets exceptionally vulnerable to any upward prints in consumer or producer price indices.",
-        "sentiment": "neutral",
-        "reason": "Triggers immediate re-pricing across broad equity indices and duration assets based on the incoming inflation print."
-      },
-      {
-        "title": "Wall Street Strategist Warns of 30 Percent US Stock Market Drop on AI Slower Growth",
-        "summary": "Prominent Wall Street strategists are issuing severe warnings that decelerating artificial intelligence returns could trigger a 30 percent correction in US equities next year. The market's heavy concentration in a handful of mega-cap technology names creates systemic vulnerability if earnings fail to justify lofty capital expenditures. Asset allocators should review portfolio tail-risk hedges and rotate into defensive, cash-generative sectors.",
+        "title": "Washington Passes Sweeping AI Export Controls on Advanced Semiconductors",
+        "summary": "Congress passed legislation tightening export restrictions on cutting-edge artificial intelligence chips to foreign adversaries. The move follows ongoing scandals and aims to safeguard domestic technological dominance. Semiconductor manufacturers face immediate supply chain disruptions and lower revenue visibility in key Asian markets.",
         "sentiment": "bear",
-        "reason": "Undermines institutional confidence in mega-cap technology valuations and prompts defensive equity sector rotation."
+        "reason": "Semiconductor manufacturers and equipment providers will see compressed margins and lower export volumes to China."
       },
       {
-        "title": "Anthropic Blocks Claude from Pretraining New AI Models",
-        "summary": "Anthropic has implemented strict operational blocks to prevent its Claude model from being utilized to pretrain competing artificial intelligence systems. This move signals a hardening competitive landscape where foundational model providers protect their intellectual property and data moats. Venture capital and private equity investors must recalibrate valuations for secondary generative AI startups relying on synthetic training data.",
-        "sentiment": "neutral",
-        "reason": "Re-architects the competitive dynamics and intellectual property valuations within the generative AI software sector."
-      },
-      {
-        "title": "Middle East Oil Pipeline Expansions Aim to Reduce Strait of Hormuz Dependence",
-        "summary": "Strategic pipeline expansions across the Middle East are scheduled to significantly reduce regional oil transport dependence on the Strait of Hormuz by 2027. This infrastructure buildout mitigates a primary geopolitical chokepoint that has historically threatened global energy supplies. Crude oil markets will gradually price in lower structural risk premiums for long-term tanker shipping and energy futures.",
-        "sentiment": "bull",
-        "reason": "Lowers structural geopolitical risk premiums embedded in long-term crude oil and energy transport futures."
-      },
-      {
-        "title": "Apollo Warns US Retirement Savings Face Severe Diversification Deficit",
-        "summary": "Private equity firm Apollo has highlighted a systemic diversification deficit within traditional US retirement savings portfolios. The heavy reliance on traditional 60/40 public equity and fixed income allocations leaves household wealth exposed to modern macroeconomic shocks. Institutional asset managers will see accelerated inflows into private credit and alternative asset classes designed for defined contribution plans.",
-        "sentiment": "neutral",
-        "reason": "Accelerates capital flows from public markets into private credit and alternative asset management vehicles."
-      },
-      {
-        "title": "Cybersecurity Stocks Outperform as Contra-AI Trade in Any Scenario",
-        "summary": "Bank of America identifies cybersecurity equities as premier contra-AI investments capable of winning regardless of broader technological disruption. As automated threats and generative AI agents proliferate, enterprise spending on defensive digital infrastructure accelerates. Enterprise software portfolios should overweight specialized cyber defense providers to capture this structural tailwind.",
-        "sentiment": "bull",
-        "reason": "Drives institutional capital inflows into cybersecurity software providers and specialized defense equities."
-      },
-      {
-        "title": "US Senate Blocks Trillion-Dollar Defense Bill and Renews Surveillance",
-        "summary": "The United States Senate has blocked a massive $1.15 trillion defense spending package while concurrently approving a short-term surveillance extension. This legislative gridlock temporarily delays funding disbursements to major defense contractors and aerospace primes. Government contractors will face near-term earnings uncertainty until a compromise appropriations bill is successfully negotiated.",
+        "title": "China Records Historically Low Bond Yields Amid Stagnation Fears",
+        "summary": "Chinese sovereign bond yields touched record lows as domestic demand faltered. This dynamic mirrors the structural stagnation experienced by Japan during its prolonged economic downturn. Global investors are rotating capital away from Chinese equities and toward more resilient Western markets.",
         "sentiment": "bear",
-        "reason": "Delays revenue recognition and creates near-term earnings uncertainty for defense prime contractors and aerospace equities."
+        "reason": "Emerging market equity funds with high Chinese allocations will suffer sustained capital outflows."
+      },
+      {
+        "title": "House Passes Legislation Banning Terrorism and War Prediction Market Contracts",
+        "summary": "Congress enacted a ban on event contracts tied to terrorism, military operations, and geopolitical conflict. This regulatory action curtails the expansion of decentralized betting platforms into sensitive security domains. Prediction market operators must restructure their product offerings to comply with federal law.",
+        "sentiment": "neutral",
+        "reason": "Alternative data providers and specialized betting exchanges face regulatory contraction in niche derivative products."
+      },
+      {
+        "title": "Anthropic Valuation Slips Below $2 Trillion Following Rapid Market Volatility",
+        "summary": "Anthropic's market capitalization dropped below the $2 trillion threshold shortly after reaching the milestone. The sudden pullback highlights extreme valuation sensitivity in foundational AI developers. Venture capital and late-stage private equity investors are re-evaluating risk premiums across the generative AI landscape.",
+        "sentiment": "bear",
+        "reason": "Private and public technology valuations face a downward repricing as growth assumptions meet capital constraints."
+      },
+      {
+        "title": "Bank of Japan Faces Intense Political Hurdles Over 2027 Rate-Hike Path",
+        "summary": "The Bank of Japan encounters growing political resistance against its anticipated monetary tightening schedule. Domestic politicians remain wary of destabilizing growth through aggressive interest rate normalization. The resulting policy uncertainty introduces heightened volatility to the yen carry trade.",
+        "sentiment": "neutral",
+        "reason": "Foreign exchange traders must hedge against erratic yen fluctuations driven by political interference in central bank policy."
+      },
+      {
+        "title": "South Korea Upgrades 2027 Economic Growth Forecast on Surging AI Chip Demand",
+        "summary": "Seoul revised its macroeconomic growth projections upward for 2027, driven by robust global demand for advanced memory chips. Government initiatives are simultaneously targeting economic inequality and boosting domestic capital market participation. This policy mix provides strong fundamental support for domestic technology conglomerates.",
+        "sentiment": "bull",
+        "reason": "South Korean memory chip manufacturers and domestic equity indexes will outperform regional peers."
+      },
+      {
+        "title": "Major Korean Financial Institutions Deploy 114 Trillion Won Into Corporate Lending",
+        "summary": "South Korea's top financial groups and state banks directed 114 trillion won toward corporate loans and industrial investments, outpacing household lending growth by sixfold. This capital allocation shifts credit creation from the residential property sector toward productive industrial capacity. Corporate borrowers in manufacturing and infrastructure will benefit from improved credit availability.",
+        "sentiment": "bull",
+        "reason": "Korean industrial and manufacturing sectors gain vital liquidity to expand operational capacity."
+      },
+      {
+        "title": "Apollo Private Credit Fund Redemption Requests Ease in Fourth Quarter",
+        "summary": "Redemption requests across Apollo's flagship private credit vehicles moderated during the fourth quarter. This stabilization signals restored investor confidence in alternative credit liquidity structures. Private credit managers can avoid forced asset sales and maintain deployment discipline into year-end.",
+        "sentiment": "bull",
+        "reason": "Alternative asset managers and private debt funds will see reduced liquidity pressure and stable fee generation."
+      },
+      {
+        "title": "Alphabet Accelerates Artificial Intelligence Product Launches to Capture Market Share",
+        "summary": "Alphabet rolled out a series of rapid-fire AI product updates, providing a much-needed catalyst for its equity valuation. The releases demonstrate accelerating monetization of enterprise and consumer AI applications. Increased competition in the sector will pressure legacy software providers while rewarding infrastructure leaders.",
+        "sentiment": "bull",
+        "reason": "Alphabet shares and cloud infrastructure providers gain structural upside from accelerated enterprise adoption."
       }
     ],
     "keywords": [
+      "#InterestRates",
       "#ArtificialIntelligence",
-      "#Semiconductors",
-      "#Inflation"
+      "#ExportControls"
     ],
-    "marketSentiment": "Equities hover near record highs amid low holiday liquidity while bond markets price in sticky inflation and regulatory risks."
+    "marketSentiment": "Equities under pressure as the 10-year Treasury yield retakes 5% and trade restrictions weigh on technology valuations."
   }
 }
