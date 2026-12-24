@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-24",
+  "timestamp": "2026-12-24T02:50:29.042Z",
+  "newsCount": 49,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 49,
+    "rating": "neutral",
+    "timestamp": "2026-12-23T23:59:41+00:00"
+  },
+  "oneWayIndex": {
+    "score": 49,
+    "direction": "bear",
+    "label": "Moderate Trend",
+    "components": {
+      "adx": 60,
+      "maAlignment": 67,
+      "rsiTrend": 10,
+      "bbWidth": 70,
+      "vix": 20,
+      "volume": 40,
+      "fearGreed": 40
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "U.S. and China Extend Trade Truce by Six Months Amid AI Chip Bill Debate",
+        "summary": "Washington and Beijing have agreed to a six-month extension of their trade truce as lawmakers weigh restrictive semiconductor export legislation. This diplomatic extension temporarily removes a major tail-risk event for global supply chains heading into the new year. Consequently, multinational technology firms and semiconductor manufacturers gain a brief window of operational clarity before regulatory headwinds inevitably return.",
+        "sentiment": "bull",
+        "reason": "Provides immediate near-term relief for semiconductor equities and cyclical technology sectors exposed to cross-border supply chains."
+      },
+      {
+        "title": "SK Hynix Commits $10 Billion to Artificial Intelligence and Semiconductor Expansion",
+        "summary": "South Korean memory giant SK Hynix has announced a $10 billion capital expenditure program directed squarely at AI infrastructure and advanced semiconductors. This aggressive commitment underscores sustained enterprise demand for high-bandwidth memory required in large-scale data center deployments. As a result, capital equipment vendors and wafer fabrication suppliers will experience sustained order visibility throughout the upcoming fiscal year.",
+        "sentiment": "bull",
+        "reason": "Validates robust long-term capital spending trends within the semiconductor equipment and memory sub-sectors."
+      },
+      {
+        "title": "Sticky U.S. PCE Inflation and Core Pressures Keep Federal Reserve on Tightening Path",
+        "summary": "Recent economic data confirms that underlying price pressures remain elevated despite moderating headline figures driven by gasoline. This persistence in core inflation reinforces market expectations for sustained high interest rates through upcoming policy cycles. Fixed-income portfolios must therefore reprice for a higher-for-longer rate environment that penalizes duration.",
+        "sentiment": "bear",
+        "reason": "Dampens valuation multiples for long-duration growth equities while increasing yields across intermediate Treasury notes."
+      },
+      {
+        "title": "Japan’s Key Services Inflation Remains Elevated, Complicating Central Bank Policy",
+        "summary": "Key services inflation in Japan stayed stubbornly high through November, pointing to entrenched domestic wage and price momentum. This persistent inflationary pressure increases the probability that the Bank of Japan will continue normalizing monetary policy. Global carry traders must adjust positions as Japanese government bond yields trend higher.",
+        "sentiment": "bear",
+        "reason": "Presents headwinds for Japanese domestic equities while exerting upward pressure on global sovereign yields as repatriation flows accelerate."
+      },
+      {
+        "title": "U.S. New Home Sales Drop to Four-Year Low in November",
+        "summary": "New single-family home sales in the United States declined to their lowest level in over four years during November. High mortgage rates and elevated property prices continue to sideline prospective buyers, freezing transactional velocity in the residential sector. Building products manufacturers and homebuilders face compressed margins and inventory absorption risks.",
+        "sentiment": "bear",
+        "reason": "Signals ongoing contraction in residential construction activity, directly impacting building materials and regional banking real estate portfolios."
+      },
+      {
+        "title": "U.S. Department of Energy Proposes Rules to Bar Risky Foreign Power-Grid Gear",
+        "summary": "The Department of Energy has introduced sweeping regulatory proposals designed to exclude foreign-sourced components from critical domestic electrical grids. This mandate forces domestic utility providers to completely overhaul their supply chains and replace high-risk hardware over the medium term. Electrical equipment manufacturers with domestic manufacturing footprints will capture substantial replacement demand.",
+        "sentiment": "bull",
+        "reason": "Drives mandatory capital expenditure into domestic electrical grid equipment manufacturers and specialized industrial suppliers."
+      },
+      {
+        "title": "U.S. Core Capital Goods Orders Fall Unexpectedly in November",
+        "summary": "New orders for non-defense capital goods excluding aircraft dropped unexpectedly in November, pointing to a cooling in domestic business investment. This contraction suggests that corporate capital expenditure is pausing as firms digest existing capacity and navigate policy uncertainty. Industrial automation and machinery sectors will face slowing near-term order inflows.",
+        "sentiment": "bear",
+        "reason": "Highlights softening industrial demand, negatively impacting heavy machinery manufacturers and industrial automation providers."
+      },
+      {
+        "title": "Japan to More Than Double Retail Government Bond Issuance in Fiscal 2027",
+        "summary": "Tokyo plans to aggressively scale up retail Japanese government bond issuance beginning in fiscal 2027 to restructure domestic debt ownership. This structural shift aims to mobilize household savings away from zero-yielding bank deposits and into sovereign debt instruments. Commercial banks face increased competition for retail deposits, altering their domestic funding cost structures.",
+        "sentiment": "neutral",
+        "reason": "Shifts domestic Japanese banking liquidity dynamics and alters the yield curve structure for JGBs."
+      },
+      {
+        "title": "Altimeter’s Gerstner Restarts Nvidia and CoreWeave Purchases on Valuation Pullback",
+        "summary": "Prominent technology investor Brad Gerstner has aggressively resumed buying shares of Nvidia and CoreWeave following recent market consolidation. This insider reallocation signals that institutional conviction in the AI infrastructure buildout remains absolute despite recent valuation volatility. Mega-cap tech leadership is being re-established by smart money ahead of year-end portfolio positioning.",
+        "sentiment": "bull",
+        "reason": "Reinforces institutional price support for artificial intelligence infrastructure leaders and specialized cloud providers."
+      },
+      {
+        "title": "Trump Signs Farm Bill into Law, Securing Agricultural Safety Net",
+        "summary": "President Trump has signed the comprehensive farm bill into law, securing federal agricultural subsidies while deferring structural entitlement cuts. This legislation provides immediate revenue stability and predictable cash flows for major agribusiness operators and food distributors. Agrochemical and farm equipment manufacturers benefit from sustained producer purchasing power.",
+        "sentiment": "bull",
+        "reason": "Provides fiscal certainty and revenue protection for agricultural conglomerates and fertilizer producers."
+      }
+    ],
+    "keywords": [
+      "#Semiconductors",
+      "#Inflation",
+      "#AIInfrastructure"
+    ],
+    "marketSentiment": "Equities advance on a temporary trade truce and AI infrastructure demand while persistent inflation data caps duration and compresses homebuilder valuations."
+  }
+}

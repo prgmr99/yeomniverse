@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-23",
-  "timestamp": "2026-12-23T02:40:44.536Z",
+  "date": "2026-12-24",
+  "timestamp": "2026-12-24T02:50:29.042Z",
   "newsCount": 49,
   "outputLanguage": "en",
   "fearGreedIndex": {
-    "score": 44,
-    "rating": "fear",
-    "timestamp": "2026-12-22T23:59:53+00:00"
+    "score": 49,
+    "rating": "neutral",
+    "timestamp": "2026-12-23T23:59:41+00:00"
   },
   "oneWayIndex": {
-    "score": 52,
+    "score": 49,
     "direction": "bear",
     "label": "Moderate Trend",
     "components": {
       "adx": 60,
-      "maAlignment": 83,
+      "maAlignment": 67,
       "rsiTrend": 10,
       "bbWidth": 70,
       "vix": 20,
@@ -25,71 +25,71 @@
   "analysis": {
     "topNews": [
       {
-        "title": "US Inflation Gauge Approaches Amid Dollar Strength and Rate Uncertainty",
-        "summary": "The dollar remains near a 21-month high as markets await the release of the Federal Reserve's preferred inflation gauge. This data point will dictate the path of monetary easing and real yields heading into the new year. Sustained price pressures will force a repricing of rate-cut expectations across global fixed income.",
-        "sentiment": "bear",
-        "reason": "Persistent inflation readings will pressure long-duration US Treasuries and cap equity valuations."
-      },
-      {
-        "title": "Bank of Japan Signals Intent to Move Toward Neutral Interest Rates",
-        "summary": "October minutes from the Bank of Japan reveal unanimous agreement to continue raising rates, with several members advocating for a neutral policy stance soon. This ongoing normalization marks a permanent departure from decades of aggressive monetary accommodation. Global carry trades funded in yen face systematic unwinding as a result.",
-        "sentiment": "bear",
-        "reason": "Higher Japanese sovereign yields will repatriate domestic capital, draining liquidity from US and European risk assets."
-      },
-      {
-        "title": "Global Bankers Project Significant Surge in Corporate Megadeals Through 2027",
-        "summary": "Investment banking pipelines indicate an impending wave of multi-billion-dollar mergers and acquisitions extending well into 2027. Corporate balance sheets are flush with cash and emboldened by clearer regulatory horizons following political transitions. Private equity sponsors and strategic buyers are actively deploying dry powder into sector consolidation.",
+        "title": "U.S. and China Extend Trade Truce by Six Months Amid AI Chip Bill Debate",
+        "summary": "Washington and Beijing have agreed to a six-month extension of their trade truce as lawmakers weigh restrictive semiconductor export legislation. This diplomatic extension temporarily removes a major tail-risk event for global supply chains heading into the new year. Consequently, multinational technology firms and semiconductor manufacturers gain a brief window of operational clarity before regulatory headwinds inevitably return.",
         "sentiment": "bull",
-        "reason": "Merger arbitrage strategies and high-margin advisory fees for bulge-bracket investment banks will outperform."
+        "reason": "Provides immediate near-term relief for semiconductor equities and cyclical technology sectors exposed to cross-border supply chains."
       },
       {
-        "title": "Semiconductor Sector Faces Volatility as Policy Uncertainty Shakes Export Controls",
-        "summary": "Asia-Pacific equities ticked higher after President-elect Trump cast doubt on the implementation of sweeping semiconductor export restrictions. The policy ambiguity directly impacts capital expenditure plans for leading foundries and fabless chipmakers alike. Markets are forced to re-evaluate the regulatory discount applied to global technology supply chains.",
-        "sentiment": "neutral",
-        "reason": "Semiconductor equipment manufacturers and domestic US chipmakers will experience heightened earnings volatility pending concrete legislation."
-      },
-      {
-        "title": "SpaceX Completes Historic Full-System Recovery of Starship Booster and Spacecraft",
-        "summary": "SpaceX successfully caught and recovered both its Super Heavy booster and Starship spacecraft during a single test flight. This technical milestone drastically reduces launch costs and accelerates the timeline for commercial payload deployment. Aerospace supply chains and private defense contractors must adjust their competitive positioning.",
+        "title": "SK Hynix Commits $10 Billion to Artificial Intelligence and Semiconductor Expansion",
+        "summary": "South Korean memory giant SK Hynix has announced a $10 billion capital expenditure program directed squarely at AI infrastructure and advanced semiconductors. This aggressive commitment underscores sustained enterprise demand for high-bandwidth memory required in large-scale data center deployments. As a result, capital equipment vendors and wafer fabrication suppliers will experience sustained order visibility throughout the upcoming fiscal year.",
         "sentiment": "bull",
-        "reason": "Private space infrastructure leaders and specialized aerospace component suppliers gain a decisive economic moat."
+        "reason": "Validates robust long-term capital spending trends within the semiconductor equipment and memory sub-sectors."
       },
       {
-        "title": "South Korean Financial Institutions Deploy 2.1 Trillion Won into Digital Asset Infrastructure",
-        "summary": "Major Korean financial institutions are allocating 2.1 trillion won directly into domestic cryptocurrency exchanges and blockchain ventures. Traditional finance institutions are aggressively expanding into digital asset custody and tokenized securities to capture new revenue streams. Regulatory backing is transforming digital assets from a fringe asset class into institutional core offerings.",
+        "title": "Sticky U.S. PCE Inflation and Core Pressures Keep Federal Reserve on Tightening Path",
+        "summary": "Recent economic data confirms that underlying price pressures remain elevated despite moderating headline figures driven by gasoline. This persistence in core inflation reinforces market expectations for sustained high interest rates through upcoming policy cycles. Fixed-income portfolios must therefore reprice for a higher-for-longer rate environment that penalizes duration.",
+        "sentiment": "bear",
+        "reason": "Dampens valuation multiples for long-duration growth equities while increasing yields across intermediate Treasury notes."
+      },
+      {
+        "title": "Japan’s Key Services Inflation Remains Elevated, Complicating Central Bank Policy",
+        "summary": "Key services inflation in Japan stayed stubbornly high through November, pointing to entrenched domestic wage and price momentum. This persistent inflationary pressure increases the probability that the Bank of Japan will continue normalizing monetary policy. Global carry traders must adjust positions as Japanese government bond yields trend higher.",
+        "sentiment": "bear",
+        "reason": "Presents headwinds for Japanese domestic equities while exerting upward pressure on global sovereign yields as repatriation flows accelerate."
+      },
+      {
+        "title": "U.S. New Home Sales Drop to Four-Year Low in November",
+        "summary": "New single-family home sales in the United States declined to their lowest level in over four years during November. High mortgage rates and elevated property prices continue to sideline prospective buyers, freezing transactional velocity in the residential sector. Building products manufacturers and homebuilders face compressed margins and inventory absorption risks.",
+        "sentiment": "bear",
+        "reason": "Signals ongoing contraction in residential construction activity, directly impacting building materials and regional banking real estate portfolios."
+      },
+      {
+        "title": "U.S. Department of Energy Proposes Rules to Bar Risky Foreign Power-Grid Gear",
+        "summary": "The Department of Energy has introduced sweeping regulatory proposals designed to exclude foreign-sourced components from critical domestic electrical grids. This mandate forces domestic utility providers to completely overhaul their supply chains and replace high-risk hardware over the medium term. Electrical equipment manufacturers with domestic manufacturing footprints will capture substantial replacement demand.",
         "sentiment": "bull",
-        "reason": "Asian digital asset exchanges and regulated blockchain infrastructure providers will see accelerated enterprise adoption."
+        "reason": "Drives mandatory capital expenditure into domestic electrical grid equipment manufacturers and specialized industrial suppliers."
       },
       {
-        "title": "Bank of Korea Warns of Systemic Risks Stemming from Overleveraged Borrowers",
-        "summary": "The Bank of Korea issued a formal warning regarding the convergence of artificial intelligence investment uncertainty and rising vulnerable borrower defaults. Commercial banks face mounting non-performing loan pressures within domestic real estate and unsecured retail segments. Financial stability mandates will likely constrain aggressive domestic credit expansion.",
+        "title": "U.S. Core Capital Goods Orders Fall Unexpectedly in November",
+        "summary": "New orders for non-defense capital goods excluding aircraft dropped unexpectedly in November, pointing to a cooling in domestic business investment. This contraction suggests that corporate capital expenditure is pausing as firms digest existing capacity and navigate policy uncertainty. Industrial automation and machinery sectors will face slowing near-term order inflows.",
         "sentiment": "bear",
-        "reason": "Korean commercial banks and domestic cyclical equities face compressed net interest margins and rising credit loss provisions."
+        "reason": "Highlights softening industrial demand, negatively impacting heavy machinery manufacturers and industrial automation providers."
       },
       {
-        "title": "China Records Historic Low Bond Yields Amid Growing Stagnation Concerns",
-        "summary": "Chinese sovereign bond yields have dropped to historic lows, reflecting deep-seated economic stagnation reminiscent of Japan's lost decades. Domestic private demand remains anemically weak despite repeated monetary easing from the People's Bank of China. Global manufacturing bellwethers exposed to Chinese end-demand face sustained earnings headwinds.",
-        "sentiment": "bear",
-        "reason": "Emerging market equities and industrial commodities tied to Chinese domestic consumption will underperform."
-      },
-      {
-        "title": "IMF Secures Funding Agreements for Ukraine and Senegal Amid Sovereign Debt Restructuring",
-        "summary": "The International Monetary Fund has advanced a $1.6 billion funding package for Ukraine alongside a $2.1 billion rescue for Senegal to clear debt paths. These interventions prevent immediate sovereign defaults but highlight the fragile fiscal state of frontier and war-torn economies. Creditors must navigate complex restructuring frameworks under heightened geopolitical risk.",
+        "title": "Japan to More Than Double Retail Government Bond Issuance in Fiscal 2027",
+        "summary": "Tokyo plans to aggressively scale up retail Japanese government bond issuance beginning in fiscal 2027 to restructure domestic debt ownership. This structural shift aims to mobilize household savings away from zero-yielding bank deposits and into sovereign debt instruments. Commercial banks face increased competition for retail deposits, altering their domestic funding cost structures.",
         "sentiment": "neutral",
-        "reason": "Frontier market sovereign debt instruments will experience heightened risk premiums and selective debt write-downs."
+        "reason": "Shifts domestic Japanese banking liquidity dynamics and alters the yield curve structure for JGBs."
       },
       {
-        "title": "Insurance Sector Prepares for Escalating Claims Driven by Climate and Geopolitical Risk",
-        "summary": "Global property and casualty insurers are releasing 2027 outlooks pricing in compounding shocks from extreme weather, ongoing military conflicts, and El Niño phenomena. The rising frequency of catastrophe losses is permanently resetting underwriting standards across commercial lines. Insurers are passing these costs directly onto corporate policyholders through steep premium hikes.",
-        "sentiment": "neutral",
-        "reason": "Global reinsurance carriers with strong pricing power will expand margins, while property-heavy commercial enterprises face rising overhead."
+        "title": "Altimeter’s Gerstner Restarts Nvidia and CoreWeave Purchases on Valuation Pullback",
+        "summary": "Prominent technology investor Brad Gerstner has aggressively resumed buying shares of Nvidia and CoreWeave following recent market consolidation. This insider reallocation signals that institutional conviction in the AI infrastructure buildout remains absolute despite recent valuation volatility. Mega-cap tech leadership is being re-established by smart money ahead of year-end portfolio positioning.",
+        "sentiment": "bull",
+        "reason": "Reinforces institutional price support for artificial intelligence infrastructure leaders and specialized cloud providers."
+      },
+      {
+        "title": "Trump Signs Farm Bill into Law, Securing Agricultural Safety Net",
+        "summary": "President Trump has signed the comprehensive farm bill into law, securing federal agricultural subsidies while deferring structural entitlement cuts. This legislation provides immediate revenue stability and predictable cash flows for major agribusiness operators and food distributors. Agrochemical and farm equipment manufacturers benefit from sustained producer purchasing power.",
+        "sentiment": "bull",
+        "reason": "Provides fiscal certainty and revenue protection for agricultural conglomerates and fertilizer producers."
       }
     ],
     "keywords": [
-      "#InterestRates",
       "#Semiconductors",
-      "#MergersAndAcquisitions"
+      "#Inflation",
+      "#AIInfrastructure"
     ],
-    "marketSentiment": "Equities consolidate near record highs as sticky inflation data challenges rate-cut assumptions and sovereign bond yields reprice globally."
+    "marketSentiment": "Equities advance on a temporary trade truce and AI infrastructure demand while persistent inflation data caps duration and compresses homebuilder valuations."
   }
 }
