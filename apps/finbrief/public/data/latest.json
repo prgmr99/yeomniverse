@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-24",
-  "timestamp": "2026-12-24T02:50:29.042Z",
-  "newsCount": 49,
+  "date": "2026-12-26",
+  "timestamp": "2026-12-26T02:28:46.169Z",
+  "newsCount": 48,
   "outputLanguage": "en",
   "fearGreedIndex": {
-    "score": 49,
+    "score": 54,
     "rating": "neutral",
-    "timestamp": "2026-12-23T23:59:41+00:00"
+    "timestamp": "2026-12-24T23:59:55+00:00"
   },
   "oneWayIndex": {
-    "score": 49,
-    "direction": "bear",
-    "label": "Moderate Trend",
+    "score": 69,
+    "direction": "bull",
+    "label": "Strong One-Way Trend",
     "components": {
       "adx": 60,
       "maAlignment": 67,
-      "rsiTrend": 10,
+      "rsiTrend": 100,
       "bbWidth": 70,
-      "vix": 20,
+      "vix": 90,
       "volume": 40,
       "fearGreed": 40
     }
@@ -25,71 +25,71 @@
   "analysis": {
     "topNews": [
       {
-        "title": "U.S. and China Extend Trade Truce by Six Months Amid AI Chip Bill Debate",
-        "summary": "Washington and Beijing have agreed to a six-month extension of their trade truce as lawmakers weigh restrictive semiconductor export legislation. This diplomatic extension temporarily removes a major tail-risk event for global supply chains heading into the new year. Consequently, multinational technology firms and semiconductor manufacturers gain a brief window of operational clarity before regulatory headwinds inevitably return.",
+        "title": "China Plans Major Fiscal Spending Increase to Prop Up Economy",
+        "summary": "Beijing announced a comprehensive fiscal expansion package scheduled for next year to arrest ongoing domestic economic deterioration. The stimulus targets infrastructure and consumer support to offset structural deflationary pressures. This policy pivot should improve near-term demand for industrial metals and emerging market equities.",
         "sentiment": "bull",
-        "reason": "Provides immediate near-term relief for semiconductor equities and cyclical technology sectors exposed to cross-border supply chains."
+        "reason": "Increases capital allocation potential toward copper, industrial commodities, and China-exposed equities."
       },
       {
-        "title": "SK Hynix Commits $10 Billion to Artificial Intelligence and Semiconductor Expansion",
-        "summary": "South Korean memory giant SK Hynix has announced a $10 billion capital expenditure program directed squarely at AI infrastructure and advanced semiconductors. This aggressive commitment underscores sustained enterprise demand for high-bandwidth memory required in large-scale data center deployments. As a result, capital equipment vendors and wafer fabrication suppliers will experience sustained order visibility throughout the upcoming fiscal year.",
-        "sentiment": "bull",
-        "reason": "Validates robust long-term capital spending trends within the semiconductor equipment and memory sub-sectors."
-      },
-      {
-        "title": "Sticky U.S. PCE Inflation and Core Pressures Keep Federal Reserve on Tightening Path",
-        "summary": "Recent economic data confirms that underlying price pressures remain elevated despite moderating headline figures driven by gasoline. This persistence in core inflation reinforces market expectations for sustained high interest rates through upcoming policy cycles. Fixed-income portfolios must therefore reprice for a higher-for-longer rate environment that penalizes duration.",
+        "title": "China Warns of Resolute Countermeasures Against New U.S. Chip Export Rules",
+        "summary": "The Chinese government issued formal warnings of retaliation following the latest tightening of U.S. semiconductor export controls. These restrictions aim to further curtail Beijing's access to advanced computing technology and AI hardware. The resulting supply chain fragmentation will force semiconductor equipment makers to navigate higher regulatory hurdles and margin compression.",
         "sentiment": "bear",
-        "reason": "Dampens valuation multiples for long-duration growth equities while increasing yields across intermediate Treasury notes."
+        "reason": "Weighs directly on global semiconductor manufacturers and capital goods exposed to the Asia-Pacific tech supply chain."
       },
       {
-        "title": "Japan’s Key Services Inflation Remains Elevated, Complicating Central Bank Policy",
-        "summary": "Key services inflation in Japan stayed stubbornly high through November, pointing to entrenched domestic wage and price momentum. This persistent inflationary pressure increases the probability that the Bank of Japan will continue normalizing monetary policy. Global carry traders must adjust positions as Japanese government bond yields trend higher.",
+        "title": "China Stocks Head for Worst Week in Two Months on U.S. Chip Curbs",
+        "summary": "Equities in mainland China and Hong Kong suffered sharp weekly losses driven by deteriorating geopolitical sentiment and export restrictions. Investors rapidly unwound risk positions as regulatory friction between Washington and Beijing intensified. Persistent capital outflows threaten to establish a lower valuation floor for Chinese technology shares.",
         "sentiment": "bear",
-        "reason": "Presents headwinds for Japanese domestic equities while exerting upward pressure on global sovereign yields as repatriation flows accelerate."
+        "reason": "Triggers immediate risk reduction in Hang Seng and mainland Chinese indices."
       },
       {
-        "title": "U.S. New Home Sales Drop to Four-Year Low in November",
-        "summary": "New single-family home sales in the United States declined to their lowest level in over four years during November. High mortgage rates and elevated property prices continue to sideline prospective buyers, freezing transactional velocity in the residential sector. Building products manufacturers and homebuilders face compressed margins and inventory absorption risks.",
-        "sentiment": "bear",
-        "reason": "Signals ongoing contraction in residential construction activity, directly impacting building materials and regional banking real estate portfolios."
-      },
-      {
-        "title": "U.S. Department of Energy Proposes Rules to Bar Risky Foreign Power-Grid Gear",
-        "summary": "The Department of Energy has introduced sweeping regulatory proposals designed to exclude foreign-sourced components from critical domestic electrical grids. This mandate forces domestic utility providers to completely overhaul their supply chains and replace high-risk hardware over the medium term. Electrical equipment manufacturers with domestic manufacturing footprints will capture substantial replacement demand.",
-        "sentiment": "bull",
-        "reason": "Drives mandatory capital expenditure into domestic electrical grid equipment manufacturers and specialized industrial suppliers."
-      },
-      {
-        "title": "U.S. Core Capital Goods Orders Fall Unexpectedly in November",
-        "summary": "New orders for non-defense capital goods excluding aircraft dropped unexpectedly in November, pointing to a cooling in domestic business investment. This contraction suggests that corporate capital expenditure is pausing as firms digest existing capacity and navigate policy uncertainty. Industrial automation and machinery sectors will face slowing near-term order inflows.",
-        "sentiment": "bear",
-        "reason": "Highlights softening industrial demand, negatively impacting heavy machinery manufacturers and industrial automation providers."
-      },
-      {
-        "title": "Japan to More Than Double Retail Government Bond Issuance in Fiscal 2027",
-        "summary": "Tokyo plans to aggressively scale up retail Japanese government bond issuance beginning in fiscal 2027 to restructure domestic debt ownership. This structural shift aims to mobilize household savings away from zero-yielding bank deposits and into sovereign debt instruments. Commercial banks face increased competition for retail deposits, altering their domestic funding cost structures.",
+        "title": "Investors Eye Federal Reserve Minutes to Close Out Volatile Year",
+        "summary": "Market participants are positioning for the release of the latest Federal Reserve meeting minutes to gauge the central bank's rate trajectory. Inflation persistence and resilient labor data continue to complicate the monetary easing timeline for the upcoming year. Fixed income desks are adjusting duration risk ahead of anticipated policy signaling.",
         "sentiment": "neutral",
-        "reason": "Shifts domestic Japanese banking liquidity dynamics and alters the yield curve structure for JGBs."
+        "reason": "Directs duration positioning across U.S. Treasuries and interest-rate-sensitive equities."
       },
       {
-        "title": "Altimeter’s Gerstner Restarts Nvidia and CoreWeave Purchases on Valuation Pullback",
-        "summary": "Prominent technology investor Brad Gerstner has aggressively resumed buying shares of Nvidia and CoreWeave following recent market consolidation. This insider reallocation signals that institutional conviction in the AI infrastructure buildout remains absolute despite recent valuation volatility. Mega-cap tech leadership is being re-established by smart money ahead of year-end portfolio positioning.",
+        "title": "South Korea Customs Reports Suspected AI Hack Leaking Personal Data",
+        "summary": "South Korean customs authorities disclosed a significant security breach involving artificial intelligence systems that compromised sensitive personal information. The incident highlights the growing vulnerabilities of automated public sector and enterprise data architectures. Cybersecurity providers are likely to see accelerated enterprise software budgets as organizations scramble to patch similar vectors.",
         "sentiment": "bull",
-        "reason": "Reinforces institutional price support for artificial intelligence infrastructure leaders and specialized cloud providers."
+        "reason": "Drives institutional capital flows into cybersecurity software and infrastructure protection equities."
       },
       {
-        "title": "Trump Signs Farm Bill into Law, Securing Agricultural Safety Net",
-        "summary": "President Trump has signed the comprehensive farm bill into law, securing federal agricultural subsidies while deferring structural entitlement cuts. This legislation provides immediate revenue stability and predictable cash flows for major agribusiness operators and food distributors. Agrochemical and farm equipment manufacturers benefit from sustained producer purchasing power.",
+        "title": "Japan Agrees to Record $10 Billion U.S. Troop Hosting Payment",
+        "summary": "Tokyo finalized a historic $10 billion financial agreement to support U.S. military presence within its borders. This defense pact underscores strengthening bilateral security ties amid escalating regional tensions in the Indo-Pacific. Defense contractors stand to benefit from sustained long-term allied procurement commitments.",
         "sentiment": "bull",
-        "reason": "Provides fiscal certainty and revenue protection for agricultural conglomerates and fertilizer producers."
+        "reason": "Reinforces revenue visibility for major U.S. and Japanese defense prime contractors."
+      },
+      {
+        "title": "Projectile Strikes Tanker Off Saudi Arabia Coast",
+        "summary": "A commercial oil tanker sustained damage following a projectile strike near Al Jubail in the Persian Gulf. Maritime security agencies confirmed the attack, heightening trade route disruption fears in the Middle East. Energy markets are recalibrating geopolitical risk premiums embedded in crude futures.",
+        "sentiment": "bull",
+        "reason": "Supports short-term upward price momentum in Brent crude and energy transport equities."
+      },
+      {
+        "title": "Oil Slips as Trump Eases Iran Fears Despite Annual Gain",
+        "summary": "Crude oil benchmarks retreated after political commentary mitigated immediate fears of supply disruptions involving Iran. Despite the recent pullback, the commodity remains on track for a solid annual price gain. Energy producers continue to generate robust free cash flow despite spot price volatility.",
+        "sentiment": "neutral",
+        "reason": "Caps near-term upside for upstream oil and gas exploration equities."
+      },
+      {
+        "title": "Meta Ordered to Halt Sales of Smart Glasses in the Netherlands",
+        "summary": "Dutch regulatory authorities prohibited Meta Platforms from selling its smart glasses due to unresolved data privacy violations. The enforcement action sets a restrictive legal precedent for wearable tech integration across the European Union. This regulatory friction threatens to slow adoption rates and monetization timelines for consumer hardware divisions.",
+        "sentiment": "bear",
+        "reason": "Weighs on near-term hardware revenue growth and regulatory sentiment for Meta Platforms."
+      },
+      {
+        "title": "Apple Wins Praise for AI Investment Discipline and Shareholder Returns",
+        "summary": "Market analysts highlighted Apple's measured capital expenditure on artificial intelligence as a prudent strategy compared to peers. By prioritizing shareholder returns and margin protection over aggressive infrastructure spending, the company has insulated its earnings profile. This conservative capital allocation model continues to attract risk-averse institutional equity inflows.",
+        "sentiment": "bull",
+        "reason": "Favors mega-cap technology allocation toward disciplined cash-generators like Apple."
       }
     ],
     "keywords": [
-      "#Semiconductors",
-      "#Inflation",
-      "#AIInfrastructure"
+      "#Geopolitics",
+      "#FiscalStimulus",
+      "#Semiconductors"
     ],
-    "marketSentiment": "Equities advance on a temporary trade truce and AI infrastructure demand while persistent inflation data caps duration and compresses homebuilder valuations."
+    "marketSentiment": "Global equities trade mixed as investors weigh Chinese fiscal stimulus against escalating U.S.-China technology export restrictions."
   }
 }

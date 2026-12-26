@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-26",
+  "timestamp": "2026-12-26T02:28:46.169Z",
+  "newsCount": 48,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 54,
+    "rating": "neutral",
+    "timestamp": "2026-12-24T23:59:55+00:00"
+  },
+  "oneWayIndex": {
+    "score": 69,
+    "direction": "bull",
+    "label": "Strong One-Way Trend",
+    "components": {
+      "adx": 60,
+      "maAlignment": 67,
+      "rsiTrend": 100,
+      "bbWidth": 70,
+      "vix": 90,
+      "volume": 40,
+      "fearGreed": 40
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "China Plans Major Fiscal Spending Increase to Prop Up Economy",
+        "summary": "Beijing announced a comprehensive fiscal expansion package scheduled for next year to arrest ongoing domestic economic deterioration. The stimulus targets infrastructure and consumer support to offset structural deflationary pressures. This policy pivot should improve near-term demand for industrial metals and emerging market equities.",
+        "sentiment": "bull",
+        "reason": "Increases capital allocation potential toward copper, industrial commodities, and China-exposed equities."
+      },
+      {
+        "title": "China Warns of Resolute Countermeasures Against New U.S. Chip Export Rules",
+        "summary": "The Chinese government issued formal warnings of retaliation following the latest tightening of U.S. semiconductor export controls. These restrictions aim to further curtail Beijing's access to advanced computing technology and AI hardware. The resulting supply chain fragmentation will force semiconductor equipment makers to navigate higher regulatory hurdles and margin compression.",
+        "sentiment": "bear",
+        "reason": "Weighs directly on global semiconductor manufacturers and capital goods exposed to the Asia-Pacific tech supply chain."
+      },
+      {
+        "title": "China Stocks Head for Worst Week in Two Months on U.S. Chip Curbs",
+        "summary": "Equities in mainland China and Hong Kong suffered sharp weekly losses driven by deteriorating geopolitical sentiment and export restrictions. Investors rapidly unwound risk positions as regulatory friction between Washington and Beijing intensified. Persistent capital outflows threaten to establish a lower valuation floor for Chinese technology shares.",
+        "sentiment": "bear",
+        "reason": "Triggers immediate risk reduction in Hang Seng and mainland Chinese indices."
+      },
+      {
+        "title": "Investors Eye Federal Reserve Minutes to Close Out Volatile Year",
+        "summary": "Market participants are positioning for the release of the latest Federal Reserve meeting minutes to gauge the central bank's rate trajectory. Inflation persistence and resilient labor data continue to complicate the monetary easing timeline for the upcoming year. Fixed income desks are adjusting duration risk ahead of anticipated policy signaling.",
+        "sentiment": "neutral",
+        "reason": "Directs duration positioning across U.S. Treasuries and interest-rate-sensitive equities."
+      },
+      {
+        "title": "South Korea Customs Reports Suspected AI Hack Leaking Personal Data",
+        "summary": "South Korean customs authorities disclosed a significant security breach involving artificial intelligence systems that compromised sensitive personal information. The incident highlights the growing vulnerabilities of automated public sector and enterprise data architectures. Cybersecurity providers are likely to see accelerated enterprise software budgets as organizations scramble to patch similar vectors.",
+        "sentiment": "bull",
+        "reason": "Drives institutional capital flows into cybersecurity software and infrastructure protection equities."
+      },
+      {
+        "title": "Japan Agrees to Record $10 Billion U.S. Troop Hosting Payment",
+        "summary": "Tokyo finalized a historic $10 billion financial agreement to support U.S. military presence within its borders. This defense pact underscores strengthening bilateral security ties amid escalating regional tensions in the Indo-Pacific. Defense contractors stand to benefit from sustained long-term allied procurement commitments.",
+        "sentiment": "bull",
+        "reason": "Reinforces revenue visibility for major U.S. and Japanese defense prime contractors."
+      },
+      {
+        "title": "Projectile Strikes Tanker Off Saudi Arabia Coast",
+        "summary": "A commercial oil tanker sustained damage following a projectile strike near Al Jubail in the Persian Gulf. Maritime security agencies confirmed the attack, heightening trade route disruption fears in the Middle East. Energy markets are recalibrating geopolitical risk premiums embedded in crude futures.",
+        "sentiment": "bull",
+        "reason": "Supports short-term upward price momentum in Brent crude and energy transport equities."
+      },
+      {
+        "title": "Oil Slips as Trump Eases Iran Fears Despite Annual Gain",
+        "summary": "Crude oil benchmarks retreated after political commentary mitigated immediate fears of supply disruptions involving Iran. Despite the recent pullback, the commodity remains on track for a solid annual price gain. Energy producers continue to generate robust free cash flow despite spot price volatility.",
+        "sentiment": "neutral",
+        "reason": "Caps near-term upside for upstream oil and gas exploration equities."
+      },
+      {
+        "title": "Meta Ordered to Halt Sales of Smart Glasses in the Netherlands",
+        "summary": "Dutch regulatory authorities prohibited Meta Platforms from selling its smart glasses due to unresolved data privacy violations. The enforcement action sets a restrictive legal precedent for wearable tech integration across the European Union. This regulatory friction threatens to slow adoption rates and monetization timelines for consumer hardware divisions.",
+        "sentiment": "bear",
+        "reason": "Weighs on near-term hardware revenue growth and regulatory sentiment for Meta Platforms."
+      },
+      {
+        "title": "Apple Wins Praise for AI Investment Discipline and Shareholder Returns",
+        "summary": "Market analysts highlighted Apple's measured capital expenditure on artificial intelligence as a prudent strategy compared to peers. By prioritizing shareholder returns and margin protection over aggressive infrastructure spending, the company has insulated its earnings profile. This conservative capital allocation model continues to attract risk-averse institutional equity inflows.",
+        "sentiment": "bull",
+        "reason": "Favors mega-cap technology allocation toward disciplined cash-generators like Apple."
+      }
+    ],
+    "keywords": [
+      "#Geopolitics",
+      "#FiscalStimulus",
+      "#Semiconductors"
+    ],
+    "marketSentiment": "Global equities trade mixed as investors weigh Chinese fiscal stimulus against escalating U.S.-China technology export restrictions."
+  }
+}
