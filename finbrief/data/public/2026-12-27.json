@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-27",
+  "timestamp": "2026-12-27T01:45:08.986Z",
+  "newsCount": 48,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 54,
+    "rating": "neutral",
+    "timestamp": "2026-12-24T23:59:55+00:00"
+  },
+  "oneWayIndex": {
+    "score": 69,
+    "direction": "bull",
+    "label": "Strong One-Way Trend",
+    "components": {
+      "adx": 60,
+      "maAlignment": 67,
+      "rsiTrend": 100,
+      "bbWidth": 70,
+      "vix": 90,
+      "volume": 40,
+      "fearGreed": 40
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "Iranian Military Reports Four Tankers Catch Fire After Hitting Mines Near Strait",
+        "summary": "Four oil tankers caught fire after striking marine mines near a critical global energy chokepoint. This disruption threatens immediate maritime traffic restrictions and physical supply squeezes across the Middle East. Energy markets face an immediate risk premium expansion, driving crude futures higher.",
+        "sentiment": "bear",
+        "reason": "Geopolitical escalation in energy corridors directly increases Brent crude oil futures and tanker shipping equities."
+      },
+      {
+        "title": "US Navy Warship Spotted Off Cuba Coast Amid Rising Regional Tensions",
+        "summary": "A United States Navy warship was positioned off the coast of Cuba as regional friction intensifies. The deployment signals heightened military posture in the Western Hemisphere, echoing historical diplomatic strains. Defense sector contractors and sovereign risk assets will reprice to reflect elevated geopolitical threat levels.",
+        "sentiment": "bear",
+        "reason": "Increased geopolitical friction supports long positions in aerospace and defense prime contractors."
+      },
+      {
+        "title": "Russia Pounds Kyiv With Missiles Following Conclusion of Christmas Ceasefire",
+        "summary": "Russian military forces launched heavy missile strikes against Kyiv immediately after a temporary Christmas ceasefire expired. The renewed intensity underscores the prolonged nature of the conflict and the permanent impairment of regional infrastructure. European industrial equities and sovereign debt yields face renewed volatility.",
+        "sentiment": "bear",
+        "reason": "Durable conflict escalation penalizes European equities and drives flight-to-safety flows into US Treasuries."
+      },
+      {
+        "title": "China Stocks Head for Worst Week in Two Months on Tighter US Chip Curbs",
+        "summary": "Chinese equity markets are tracking their steepest weekly decline in two months following the implementation of stricter United States semiconductor export controls. These regulatory barriers accelerate technological decoupling and impair earnings visibility for domestic hardware producers. Global semiconductor supply chains must reallocate capital toward non-restricted manufacturing hubs.",
+        "sentiment": "bear",
+        "reason": "Tightening export controls weigh directly on Chinese technology equities and global semiconductor capital expenditure."
+      },
+      {
+        "title": "South Korea Commences Design Work for Nuclear-Powered Submarines",
+        "summary": "South Korea has officially initiated design work for indigenous nuclear-powered submarines to counter regional maritime threats. The strategic shift requires substantial capital outlays toward specialized defense manufacturers and advanced naval engineering firms. This initiative alters the naval balance of power in East Asia, accelerating defense spending across the peninsula.",
+        "sentiment": "bull",
+        "reason": "Accelerated defense procurement flows directly into South Korean naval shipbuilders and defense supply chains."
+      },
+      {
+        "title": "Government Approves Venture Investment Access for 2 Trillion Won Corporate Pension Fund",
+        "summary": "Regulatory authorities have authorized the allocation of a 2 trillion won mid-sized corporate pension fund into domestic venture capital assets. This policy adjustment injects institutional liquidity into early-stage and growth equity portfolios that previously faced capital constraints. Venture capital funds and domestic startup ecosystems will experience improved fundraising velocity.",
+        "sentiment": "bull",
+        "reason": "New institutional capital inflows benefit domestic South Korean venture capital funds and early-stage growth equities."
+      },
+      {
+        "title": "China Accelerates AI Data Rules and Construction of National Data Market",
+        "summary": "Chinese regulators are expediting comprehensive artificial intelligence data regulations alongside the physical construction of a centralized national data market. The framework aims to formalize data monetization while tightly controlling cross-border information flows for domestic enterprises. Technology platforms operating within the jurisdiction must restructure compliance systems to align with state-mandated monetization standards.",
+        "sentiment": "neutral",
+        "reason": "Regulatory centralization impacts earnings multiples for Chinese artificial intelligence and big data platform operators."
+      },
+      {
+        "title": "Copper Faces $332 Billion Mining Investment Gap Amid Persistent Supply Deficits",
+        "summary": "Global copper markets are confronting a cumulative $332 billion capital expenditure deficit as extraction projects fail to keep pace with demand. Chronic underinvestment in primary mining infrastructure guarantees multi-year structural supply deficits against rising electrification needs. Industrial metal producers with existing producing assets hold significant pricing power.",
+        "sentiment": "bull",
+        "reason": "Structural supply deficits create robust pricing power for senior copper mining operators and industrial metals ETFs."
+      },
+      {
+        "title": "Brazil's President Lula to Return to Davos After 20 Years to Push Multilateralism",
+        "summary": "Brazilian President Luiz Inácio Lula da Silva will attend the World Economic Forum in Davos for the first time in two decades to advocate for global multilateralism. The diplomatic push aims to attract foreign direct investment into green transition projects and fiscal partnerships. Emerging market debt and Brazilian sovereign bonds will react to shifting policy signals regarding fiscal discipline.",
+        "sentiment": "neutral",
+        "reason": "Renewed multilateral engagement influences foreign direct investment flows into Brazilian sovereign debt and green infrastructure."
+      },
+      {
+        "title": "Goldman Sachs Highlights Attractive Equity Valuations for the Upcoming Year",
+        "summary": "Goldman Sachs research analysts have published a selective basket of equities identified as fundamentally mispriced heading into the new year. The portfolio highlights specific sectors offering earnings resilience despite macroeconomic headwinds. Institutional portfolio managers are utilizing these target lists to rebalance sector allocations ahead of quarterly rebalancing.",
+        "sentiment": "bull",
+        "reason": "Wall Street institutional equity strategies direct capital flows into large-cap value and quality growth sectors."
+      }
+    ],
+    "keywords": [
+      "#GeopoliticalRisk",
+      "#SemiconductorControls",
+      "#CommodityDeficits"
+    ],
+    "marketSentiment": "Equities trade mixed near year-end highs as Middle East supply disruptions and stricter semiconductor export curbs counter holiday volume thinness."
+  }
+}
