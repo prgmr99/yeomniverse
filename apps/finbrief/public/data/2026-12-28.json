@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-28",
+  "timestamp": "2026-12-28T02:15:31.825Z",
+  "newsCount": 50,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 54,
+    "rating": "neutral",
+    "timestamp": "2026-12-24T23:59:55+00:00"
+  },
+  "oneWayIndex": {
+    "score": 69,
+    "direction": "bull",
+    "label": "Strong One-Way Trend",
+    "components": {
+      "adx": 60,
+      "maAlignment": 67,
+      "rsiTrend": 100,
+      "bbWidth": 70,
+      "vix": 90,
+      "volume": 40,
+      "fearGreed": 40
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "US Export-Control Legislation Enacts Without Presidential Signature",
+        "summary": "President Trump allowed the restrictive export-control bill targeting semiconductor technology to become law without his signature. The legislation formalizes strict barriers curtailing China's access to advanced chip architecture. Capital equipment manufacturers face immediate compliance pressures and compressed margins in their Asian supply chains.",
+        "sentiment": "bear",
+        "reason": "Semiconductor equipment manufacturers and domestic chip designers face direct revenue headwinds from restricted access to Chinese end-markets."
+      },
+      {
+        "title": "Global Debt Issuance Reaches Record $15 Trillion",
+        "summary": "Global issuance across sovereign bonds, corporate credit, and equities surpassed $15 trillion in 2026, marking an all-time high. This unprecedented liquidity absorption reflects heavy sovereign borrowing requirements and corporate refinancing activity. Yield curves globally will experience persistent upward pressure as supply continues to outpace organic demand.",
+        "sentiment": "bear",
+        "reason": "Sovereign and corporate debt instruments face sustained yield pressure and wider spreads as secondary markets absorb record primary issuance."
+      },
+      {
+        "title": "Bank of Japan Debates Weak Yen Inflationary Pass-Through",
+        "summary": "The Bank of Japan's December summary revealed deep internal debate regarding the inflationary consequences of persistent currency depreciation. Officials are weighing imminent policy adjustments to stabilize domestic purchasing power. Fixed-income desks are pricing in a higher probability of aggressive rate normalization in early 2027.",
+        "sentiment": "bear",
+        "reason": "Japanese Government Bonds and the Nikkei equity index face heightened volatility as monetary tightening timelines accelerate."
+      },
+      {
+        "title": "Japan’s Megabanks Deploy Capital into India’s Credit Expansion",
+        "summary": "Japanese financial institutions are committing billions of dollars directly into India's expanding private credit and banking sectors. This cross-border capital reallocation captures high-yield domestic lending opportunities in South Asia. Domestic Japanese lenders are diversifying away from stagnant domestic loan growth toward high-beta emerging markets.",
+        "sentiment": "bull",
+        "reason": "Indian financial institutions and private credit vehicles benefit from substantial foreign direct investment inflows, supporting localized loan growth."
+      },
+      {
+        "title": "Euro Posts Worst Annual Performance Since 2015",
+        "summary": "The shared currency is closing 2026 with its weakest annual performance in over a decade against the US dollar. Diverging monetary policy trajectories between the European Central Bank and the Federal Reserve drove steady capital outflows. European exporters gain temporary margin support while domestic asset valuations remain depressed.",
+        "sentiment": "bear",
+        "reason": "EUR/USD currency pairs and European domestic equities face sustained downward momentum as capital migrates to higher-yielding dollar-denominated assets."
+      },
+      {
+        "title": "Israel Central Bank Governor Steps Down Ahead of Schedule",
+        "summary": "The Governor of the Bank of Israel has announced his resignation nearly two years prior to the expiration of his term. This leadership departure introduces institutional uncertainty during an active regional military conflict. Financial markets must navigate potential shifts in monetary independence and emergency fiscal management.",
+        "sentiment": "bear",
+        "reason": "Israeli sovereign debt and local equity benchmarks face rising risk premiums due to central bank leadership instability during wartime."
+      },
+      {
+        "title": "China Concludes US Trade Barrier Investigations Without Disclosing Findings",
+        "summary": "Beijing has finalized its formal trade barrier investigations directed at United States commercial policies while withholding specific conclusions. The strategic withholding of these findings leaves foreign market participants exposed to retaliatory regulatory actions. Multinational corporations dependent on bilateral trade face persistent operational ambiguity.",
+        "sentiment": "neutral",
+        "reason": "Multinational industrial and consumer goods equities with heavy exposure to US-China trade routes carry elevated regulatory risk."
+      },
+      {
+        "title": "Israel Expands Airstrikes in Lebanon Following Commander's Death",
+        "summary": "The Israeli military launched a coordinated wave of airstrikes across eastern Lebanon following the targeted elimination of a senior Hezbollah commander. Regional supply lines and energy infrastructure remain vulnerable to sudden retaliatory escalations. Defense sector equities retain strong earnings visibility as operational tempos accelerate.",
+        "sentiment": "neutral",
+        "reason": "Global energy futures and defense contractor equities reflect immediate geopolitical risk premiums tied to Middle Eastern escalation."
+      },
+      {
+        "title": "Western Automakers Face Dual Pressures from Chinese Lookalike Vehicles",
+        "summary": "Chinese manufacturers are pressuring legacy Western automakers by flooding international markets with competitively priced designs and rapid product cycles. Traditional automotive incumbents are forced to accelerate margin-dilutive EV transitions to protect market share. Legacy balance sheets will experience severe ROIC compression throughout the upcoming fiscal year.",
+        "sentiment": "bear",
+        "reason": "Legacy European and North American automotive manufacturers face severe margin compression and declining global market share."
+      },
+      {
+        "title": "Iran Prioritizes Military Outlays Amid Financial Strain",
+        "summary": "Tehran's fiscal policy has shifted decisively toward funding military operations at the direct expense of domestic economic stabilization. This reallocation deepens internal monetary collapse and accelerates structural currency depreciation. Regional instability remains entrenched as state resources bypass civilian infrastructure entirely.",
+        "sentiment": "neutral",
+        "reason": "Middle Eastern regional risk assets and localized foreign exchange markets trade under perpetual geopolitical distress."
+      }
+    ],
+    "keywords": [
+      "#SemiconductorControls",
+      "#GlobalDebtSupply",
+      "#JapaneseMonetaryPolicy"
+    ],
+    "marketSentiment": "Global risk assets face persistent headwinds from aggressive sovereign debt issuance, intensifying technology export restrictions, and tightening monetary policies."
+  }
+}
