@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-29",
+  "timestamp": "2026-12-29T04:18:01.636Z",
+  "newsCount": 51,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 52,
+    "rating": "neutral",
+    "timestamp": "2026-12-28T23:59:42+00:00"
+  },
+  "oneWayIndex": {
+    "score": 59,
+    "direction": "bull",
+    "label": "Moderate Trend",
+    "components": {
+      "adx": 30,
+      "maAlignment": 50,
+      "rsiTrend": 100,
+      "bbWidth": 70,
+      "vix": 90,
+      "volume": 40,
+      "fearGreed": 40
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "US Military Strikes Cuba, Prompting Diplomatic Severance and Geopolitical Risk Premium",
+        "summary": "United States military forces launched direct attacks on Cuba, citing a direct homeland threat and triggering the immediate severance of diplomatic ties by Havana. This kinetic action abruptly injects a localized geopolitical shock into the Caribbean basin, rattling risk appetite across global equity indices. The resulting flight to safety strengthens the US dollar and introduces persistent supply chain and shipping friction across the region.",
+        "sentiment": "bear",
+        "reason": "Escalating Caribbean conflict compresses equity valuation multiples and drives institutional capital into safe-haven US Treasuries and the dollar."
+      },
+      {
+        "title": "Washington Imposes Aggressive New Export Controls on Advanced Semiconductors to China",
+        "summary": "The United States enacted tougher restrictions on chip exports to China, testing the fragility of existing bilateral trade truces and technology supply chains. These tightened curbs directly target semiconductor manufacturers and hyperscalers, complicating international revenue streams for domestic tech leaders. The measures threaten to accelerate technological decoupling and permanently alter margin profiles across the broader artificial intelligence infrastructure trade.",
+        "sentiment": "bear",
+        "reason": "Stringent export limitations restrict addressable markets for US semiconductor firms and create severe supply-chain friction for global tech hardware."
+      },
+      {
+        "title": "White House Escalates Rhetoric Against Federal Reserve While Demanding Lower Interest Rates",
+        "summary": "President Trump launched a sharp public attack labeling the Federal Reserve as America's most dangerous enemy and demanding immediate monetary easing. Despite political pressure, structural inflation dynamics and statutory independence prevent the central bank from capitulating to executive demands for rate cuts. This ongoing institutional friction undermines policy predictability and increases term premium requirements across long-duration debt instruments.",
+        "sentiment": "bear",
+        "reason": "Executive pressure on the central bank degrades institutional credibility, driving up volatility in long-dated US Treasury yields and interest-rate derivatives."
+      },
+      {
+        "title": "US Administration Threatens 50 Percent Tariffs on Canadian Automotive Imports",
+        "summary": "The White House signaled intent to levy punitive 50 percent tariffs on Canadian vehicles and auto parts effective January 1. This potential trade barrier threatens deeply integrated North American automotive manufacturing supply chains and corporate earnings. Affected original equipment manufacturers face immediate cost pressures that will either squeeze operating margins or force severe consumer price hikes.",
+        "sentiment": "bear",
+        "reason": "Proposed automobile tariffs inflict direct margin compression on North American auto manufacturers and their Tier-1 component suppliers."
+      },
+      {
+        "title": "US Authorities Enforce Total Control of Strait of Hormuz Amid Iranian Standoff",
+        "summary": "The United States asserted total operational control over the Strait of Hormuz even as Iranian leadership questioned the viability of bilateral diplomatic talks. This critical maritime chokepoint remains a perennial vulnerability for global energy flows and maritime insurance underwriting. Any escalation in this theater guarantees immediate spikes in energy risk premiums despite underlying supply-demand imbalances.",
+        "sentiment": "neutral",
+        "reason": "Strait of Hormuz tensions maintain a persistent geopolitical risk premium on global crude oil futures and energy shipping equities."
+      },
+      {
+        "title": "Michael Burry Warns AI Capital Expenditure Peak Imminent as Bubble Bursts",
+        "summary": "Prominent investor Michael Burry declared that the artificial intelligence market bubble has already burst and capital expenditures will peak next year. This assessment challenges the foundational growth narrative supporting mega-cap technology valuations and semiconductor demand. Institutional portfolios heavily weighted in AI infrastructure must now reassess return-on-invested-capital metrics for enterprise data center spending.",
+        "sentiment": "bear",
+        "reason": "Skepticism over artificial intelligence capital expenditure sustainability threatens valuation multiples across mega-cap technology and semiconductor equities."
+      },
+      {
+        "title": "Brazil Treasury Projects Structural Rise in Debt-to-GDP Ratio Through 2031",
+        "summary": "Brazil’s Treasury released fiscal projections indicating an uninterrupted upward trajectory for the national debt-to-GDP ratio over the next five years. This structural deterioration reflects persistent fiscal deficits and elevated domestic borrowing costs that constrain macroeconomic growth. International fixed-income investors face heightened sovereign risk premiums and currency depreciation pressures within Latin American emerging markets.",
+        "sentiment": "bear",
+        "reason": "Deteriorating fiscal metrics in Brazil elevate sovereign default risk and drive underperformance in local currency bonds and the Brazilian real."
+      },
+      {
+        "title": "Hong Kong Residential Property Prices Contract for Second Consecutive Month",
+        "summary": "Property prices in Hong Kong declined through November, marking a sustained two-month contraction in the territory's vital real estate sector. This ongoing correction highlights persistent weakness in local consumer confidence and tighter financial conditions linked to high interest rates. Commercial lenders and property developers face mounting balance-sheet pressure as asset values adjust downward.",
+        "sentiment": "bear",
+        "reason": "Weakness in Hong Kong real estate weighs heavily on regional bank balance sheets and property development equities."
+      },
+      {
+        "title": "Natural Gas Prices Plump on Mild Weather Forecasts and Geopolitical Supply Shocks",
+        "summary": "Natural gas futures tumbled significantly as unseasonably mild weather forecasts undermined near-term domestic heating demand. Simultaneously, shipping disruptions stemming from Caribbean geopolitical events stoked localized supply glut fears in regional markets. These competing forces create extreme near-term volatility for commodity traders navigating decoupled physical and futures markets.",
+        "sentiment": "bear",
+        "reason": "Unfavorable weather outlooks and supply dislocations drive heavy selling pressure across natural gas futures and utility commodities."
+      },
+      {
+        "title": "Institutional Capital Flows Favor Developed Market Equities and High-Grade Corporate Bonds",
+        "summary": "Major institutional allocators and family offices are strategically pivoting their new-year deployment toward developed market equities and high-grade corporate bonds. This positioning reflects a defensive rotation away from speculative risk assets in favor of yield and balance-sheet quality. Fixed-income investors are prioritizing investment-grade credit while maintaining cautious duration profiles against macroeconomic uncertainty.",
+        "sentiment": "bull",
+        "reason": "Capital rotation into developed market equities and investment-grade corporate bonds provides structural support for high-quality balance sheets."
+      }
+    ],
+    "keywords": [
+      "#GeopoliticalRisk",
+      "#ExportControls",
+      "#FiscalSustainability"
+    ],
+    "marketSentiment": "Global equities retreat under fresh geopolitical shocks and tightening semiconductor trade curbs as the dollar strengthens."
+  }
+}
