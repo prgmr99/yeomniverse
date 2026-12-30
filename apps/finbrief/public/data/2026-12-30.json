@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-30",
+  "timestamp": "2026-12-30T02:52:30.875Z",
+  "newsCount": 50,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 49,
+    "rating": "neutral",
+    "timestamp": "2026-12-29T23:59:46+00:00"
+  },
+  "oneWayIndex": {
+    "score": 51,
+    "direction": "bull",
+    "label": "Moderate Trend",
+    "components": {
+      "adx": 30,
+      "maAlignment": 50,
+      "rsiTrend": 50,
+      "bbWidth": 70,
+      "vix": 90,
+      "volume": 40,
+      "fearGreed": 40
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "Federal Reserve Minutes and Dollar Strength Drive Macro Cautiousness",
+        "summary": "Global equity indices are sliding and the U.S. dollar is perched near a 22-month high as traders await the upcoming Federal Reserve minutes. Rising yields and tightening financial conditions are colliding with stretched valuations in equity markets. This macroeconomic backdrop will compress valuation multiples across risk assets over the near term.",
+        "sentiment": "bear",
+        "reason": "Compresses equity multiples and pressures long-duration growth stocks across global indices."
+      },
+      {
+        "title": "AI Infrastructure Capex Surpasses Operating Cash Flows",
+        "summary": "Capital expenditures for artificial intelligence infrastructure are projected to outpace cash generation, triggering a surge in credit market borrowing demands. Technology conglomerates are increasingly relying on debt issuance to fund continuous compute expansion. This shift will widen credit spreads for tech issuers and elevate refinancing risks across the sector.",
+        "sentiment": "bear",
+        "reason": "Increases debt issuance and widens credit spreads for technology sector borrowers."
+      },
+      {
+        "title": "Google Discloses Gemini AI Code Theft in Cyber Breach",
+        "summary": "Alphabet revealed that an attacker successfully stole proprietary source code belonging to its Gemini AI models. The breach exposes critical intellectual property and highlights structural vulnerabilities in advanced AI development pipelines. Competitors and bad actors may accelerate the replication of foundational models, eroding technological moats.",
+        "sentiment": "bear",
+        "reason": "Degrades the structural competitive moat of Alphabet and introduces regulatory compliance risks."
+      },
+      {
+        "title": "US Military Strike on Cuba Raises Geopolitical Tension and Oil Supply Risk",
+        "summary": "The United States executed a military strike on Cuba, with subsequent diplomatic signaling involving regional actors and Taiwan implications. This kinetic action abruptly elevates geopolitical risk premia in the Western Hemisphere and complicates global trade routes. Energy and defense equities will reprice to reflect a permanently higher threat environment.",
+        "sentiment": "neutral",
+        "reason": "Elevates geopolitical risk premia, benefiting defense contractors while introducing volatility to broader equities."
+      },
+      {
+        "title": "Dow and S&P 500 Trigger First Death Crosses Since April 2025",
+        "summary": "Technical momentum indicators deteriorated as the Dow Jones Industrial Average and S&P 500 recorded their first death crosses since mid-2025. This technical breach signals exhaustion among institutional trend-followers and automated systematic strategies. Consequently, institutional rebalancing will likely favor defensive value sectors over high-beta momentum equities.",
+        "sentiment": "bear",
+        "reason": "Triggers systematic selling and institutional rebalancing away from high-beta equities into defensive value."
+      },
+      {
+        "title": "House Democrats Summon Big Tech CEOs for Antitrust and Safety Hearings",
+        "summary": "Congressional leaders have formally called the chief executives of leading artificial intelligence firms to testify in upcoming February hearings. Lawmakers are intensifying scrutiny over safety protocols, market dominance, and monetization practices. Increased regulatory oversight will raise compliance overhead and potentially constrain aggressive product rollouts.",
+        "sentiment": "bear",
+        "reason": "Imposes regulatory compliance overhead and caps valuation upside for mega-cap technology stocks."
+      },
+      {
+        "title": "U.S. Court Blocks Kalshi and Coinbase Perpetual Stock Futures",
+        "summary": "A federal court has issued an injunction halting the launch of perpetual stock futures products by prediction markets and crypto exchanges. The ruling asserts regulatory jurisdiction over synthetic equity instruments, curbing retail access to leveraged derivatives. This legal barrier halts the monetization of prediction market expansion for fintech operators.",
+        "sentiment": "bear",
+        "reason": "Limits product expansion and revenue growth for digital asset platforms and prediction market operators."
+      },
+      {
+        "title": "Korean Domestic Consumption and Facility Investment Contract for Two Consecutive Months",
+        "summary": "Official data confirms that South Korean domestic consumption and facility investments have declined simultaneously for two months amid persistent high inflation and interest rates. Domestic-facing industrial sectors and retail enterprises are facing severe margin compression. Capital allocation should rotate away from domestic cyclical plays toward export-oriented leaders.",
+        "sentiment": "bear",
+        "reason": "Compresses earnings for South Korean domestic cyclicals, retail, and industrial capital goods providers."
+      },
+      {
+        "title": "Moderna Avoids $1.3 Billion Arbutus Patent Liability in U.S. Appeal Victory",
+        "summary": "Moderna successfully overturned a major patent ruling in federal court, evading a $1.3 billion payout related to lipid nanoparticle delivery systems. This legal victory removes a catastrophic balance-sheet overhang that threatened the biotechnology pioneer's cash reserves. Capital markets will reprice Moderna shares to reflect stabilized fundamental solvency.",
+        "sentiment": "bull",
+        "reason": "Eliminates a massive balance-sheet liability, driving a positive fundamental re-rating for Moderna shares."
+      },
+      {
+        "title": "Global Bankers Anticipate Megadeal M&A Surge Heading Into 2027",
+        "summary": "Investment banking syndicates report an expanding pipeline of large-scale corporate transactions slated to drive a merger and acquisition surge. Corporate boards are utilizing balance-sheet cash and stabilizing debt markets to execute strategic consolidation. This activity will generate substantial fee revenue for major advisory institutions and lift undervalued cyclical targets.",
+        "sentiment": "bull",
+        "reason": "Boosts fee revenue for tier-one investment banks and provides price support for undervalued corporate targets."
+      }
+    ],
+    "keywords": [
+      "#ArtificialIntelligence",
+      "#GeopoliticalRisk",
+      "#FederalReserve"
+    ],
+    "marketSentiment": "Equities slide near technical support levels as surging AI infrastructure debt, hawkish Federal Reserve expectations, and escalating geopolitical tensions compress risk appetite."
+  }
+}
