@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-31",
+  "timestamp": "2026-12-31T02:52:27.922Z",
+  "newsCount": 48,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 44,
+    "rating": "fear",
+    "timestamp": "2026-12-30T23:59:53+00:00"
+  },
+  "oneWayIndex": {
+    "score": 38,
+    "direction": "bear",
+    "label": "Weak Directional Bias",
+    "components": {
+      "adx": 30,
+      "maAlignment": 50,
+      "rsiTrend": 10,
+      "bbWidth": 70,
+      "vix": 20,
+      "volume": 40,
+      "fearGreed": 40
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "Fed December Minutes Signal Aggressive Rate Hikes Amid Persistent Inflation",
+        "summary": "Federal Reserve meeting minutes reveal a strong consensus among officials to pursue more aggressive monetary tightening in 2027. This shift is driven by a stalled inflation fight and heightened price pressures that have surprised policymakers. Consequently, higher borrowing costs will persist longer than markets anticipated, forcing a re-pricing of risk assets.",
+        "sentiment": "bear",
+        "reason": "Equity valuations and fixed-income duration face immediate downward pressure as terminal rate expectations reset higher."
+      },
+      {
+        "title": "China Factory Activity Extends Contraction for Third Consecutive Month",
+        "summary": "Official data confirms China's manufacturing sector contracted again in December, capping off a dismal year for the world's second-largest economy. Persistent weak domestic demand and structural property headwinds continue to undermine industrial output. This protracted slump threatens global commodity demand and weighs heavily on Asian equities.",
+        "sentiment": "bear",
+        "reason": "Industrial metals and emerging market equities with heavy China exposure will underperform near-term."
+      },
+      {
+        "title": "South Korea Inflation Accelerates to 2.7% as Monetary Tightening Bias Continues",
+        "summary": "South Korean inflation quickened to 2.7% in 2026, forcing the central bank to maintain its strict policy tightening bias. Domestic price stickiness has invalidated earlier expectations of an imminent monetary pivot. This environment pressures local consumer discretionary spending and tightens domestic liquidity.",
+        "sentiment": "bear",
+        "reason": "Korean domestic equities and local currency debt instruments face ongoing valuation headwinds."
+      },
+      {
+        "title": "Geopolitical Tensions Mount as Trump Weighs Fresh Iran Strikes",
+        "summary": "Reports indicate the Trump administration is actively weighing fresh military strikes against Iran as Hormuz tensions threaten severe regional escalation. Any disruption to the Strait of Hormuz would immediately choke off vital global energy supply routes. Energy markets are currently underpricing the probability of a physical supply shock.",
+        "sentiment": "bull",
+        "reason": "Crude oil futures and defense sector equities provide clear tactical upside in a conflict scenario."
+      },
+      {
+        "title": "Google Discloses Material Gemini AI Hack Amid Rising Tech Vulnerabilities",
+        "summary": "Google has formally acknowledged that a recent security breach involving its Gemini AI platform was material to the business. The company has withheld specific operational details, leaving the true scope of the code compromise opaque. This incident highlights structural cybersecurity vulnerabilities embedded within rapidly deployed enterprise artificial intelligence models.",
+        "sentiment": "bear",
+        "reason": "Mega-cap tech sentiment and enterprise software deployment timelines face immediate friction."
+      },
+      {
+        "title": "Palantir Deepens Pentagon Ties with AI Revenue Projected to Double",
+        "summary": "Palantir is expanding its entrenched defense contracts, with analysts projecting its Pentagon artificial intelligence revenue to double in 2027. The company continues to solidify its monopoly-like status in military-grade data integration and battlefield software. Federal defense spending priorities are decisively tilting toward automated warfare and intelligence platforms.",
+        "sentiment": "bull",
+        "reason": "Defense tech prime contractors and specialized AI software providers offer strong defensive growth characteristics."
+      },
+      {
+        "title": "Australian Equities Head for Worst Annual Gain Since 2014 on Rate Hikes",
+        "summary": "Australian shares are poised to record their smallest annual gain in over a decade as aggressive rate hikes and sticky inflation bite into corporate margins. The local macroeconomic environment has deteriorated under the weight of higher debt-servicing costs. Investors are rotating out of interest-rate-sensitive domestic sectors.",
+        "sentiment": "bear",
+        "reason": "Australian financials and domestic real estate investment trusts face extended earnings stagnation."
+      },
+      {
+        "title": "Gold Suffers Worst Drop Since 2013, Threatening India Lending Industry",
+        "summary": "Gold prices experienced their steepest annual decline in over a decade, sending shockwaves through India's booming gold-backed loan sector. As collateral values plunge, lenders face severe margin calls and rising default rates among borrowers. This credit crunch threatens systemic stability across non-banking financial companies in South Asia.",
+        "sentiment": "bear",
+        "reason": "Precious metals and Indian non-bank financial lenders require immediate risk reduction."
+      },
+      {
+        "title": "Snap Agrees to $500 Million Settlement with State AGs Over Youth Safety",
+        "summary": "Snap has agreed to pay up to $500 million to settle a sprawling investigation by state attorneys general regarding child social media use. The ruling arrives alongside a judicial rejection of tech giants' bids to block California's strict youth safety laws. Regulatory compliance costs and litigation risks for consumer internet platforms are permanently re-rating higher.",
+        "sentiment": "bear",
+        "reason": "Social media advertising platforms face compressed valuation multiples due to expanding regulatory liabilities."
+      },
+      {
+        "title": "Cybersecurity Stocks Positioned to Outperform as AI Breaches Surge",
+        "summary": "Enterprise cybersecurity spending is poised to accelerate sharply in 2027 as recent artificial intelligence-linked breaches prove to be systemic rather than isolated. Corporate boards are elevating cyber defense from an IT expense to a core board-level risk management priority. Demand for automated, AI-driven threat detection platforms is outstripping supply.",
+        "sentiment": "bull",
+        "reason": "Specialized cybersecurity hardware and software vendors will capture robust enterprise IT budget allocation."
+      }
+    ],
+    "keywords": [
+      "#Inflation",
+      "#ArtificialIntelligence",
+      "#Geopolitics"
+    ],
+    "marketSentiment": "Global capital markets price in a higher-for-longer rate regime as persistent inflation forces central banks to maintain tightening biases against a backdrop of slowing Chinese industrial demand."
+  }
+}

@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-30",
-  "timestamp": "2026-12-30T02:52:30.875Z",
-  "newsCount": 50,
+  "date": "2026-12-31",
+  "timestamp": "2026-12-31T02:52:27.922Z",
+  "newsCount": 48,
   "outputLanguage": "en",
   "fearGreedIndex": {
-    "score": 49,
-    "rating": "neutral",
-    "timestamp": "2026-12-29T23:59:46+00:00"
+    "score": 44,
+    "rating": "fear",
+    "timestamp": "2026-12-30T23:59:53+00:00"
   },
   "oneWayIndex": {
-    "score": 51,
-    "direction": "bull",
-    "label": "Moderate Trend",
+    "score": 38,
+    "direction": "bear",
+    "label": "Weak Directional Bias",
     "components": {
       "adx": 30,
       "maAlignment": 50,
-      "rsiTrend": 50,
+      "rsiTrend": 10,
       "bbWidth": 70,
-      "vix": 90,
+      "vix": 20,
       "volume": 40,
       "fearGreed": 40
     }
@@ -25,71 +25,71 @@
   "analysis": {
     "topNews": [
       {
-        "title": "Federal Reserve Minutes and Dollar Strength Drive Macro Cautiousness",
-        "summary": "Global equity indices are sliding and the U.S. dollar is perched near a 22-month high as traders await the upcoming Federal Reserve minutes. Rising yields and tightening financial conditions are colliding with stretched valuations in equity markets. This macroeconomic backdrop will compress valuation multiples across risk assets over the near term.",
+        "title": "Fed December Minutes Signal Aggressive Rate Hikes Amid Persistent Inflation",
+        "summary": "Federal Reserve meeting minutes reveal a strong consensus among officials to pursue more aggressive monetary tightening in 2027. This shift is driven by a stalled inflation fight and heightened price pressures that have surprised policymakers. Consequently, higher borrowing costs will persist longer than markets anticipated, forcing a re-pricing of risk assets.",
         "sentiment": "bear",
-        "reason": "Compresses equity multiples and pressures long-duration growth stocks across global indices."
+        "reason": "Equity valuations and fixed-income duration face immediate downward pressure as terminal rate expectations reset higher."
       },
       {
-        "title": "AI Infrastructure Capex Surpasses Operating Cash Flows",
-        "summary": "Capital expenditures for artificial intelligence infrastructure are projected to outpace cash generation, triggering a surge in credit market borrowing demands. Technology conglomerates are increasingly relying on debt issuance to fund continuous compute expansion. This shift will widen credit spreads for tech issuers and elevate refinancing risks across the sector.",
+        "title": "China Factory Activity Extends Contraction for Third Consecutive Month",
+        "summary": "Official data confirms China's manufacturing sector contracted again in December, capping off a dismal year for the world's second-largest economy. Persistent weak domestic demand and structural property headwinds continue to undermine industrial output. This protracted slump threatens global commodity demand and weighs heavily on Asian equities.",
         "sentiment": "bear",
-        "reason": "Increases debt issuance and widens credit spreads for technology sector borrowers."
+        "reason": "Industrial metals and emerging market equities with heavy China exposure will underperform near-term."
       },
       {
-        "title": "Google Discloses Gemini AI Code Theft in Cyber Breach",
-        "summary": "Alphabet revealed that an attacker successfully stole proprietary source code belonging to its Gemini AI models. The breach exposes critical intellectual property and highlights structural vulnerabilities in advanced AI development pipelines. Competitors and bad actors may accelerate the replication of foundational models, eroding technological moats.",
+        "title": "South Korea Inflation Accelerates to 2.7% as Monetary Tightening Bias Continues",
+        "summary": "South Korean inflation quickened to 2.7% in 2026, forcing the central bank to maintain its strict policy tightening bias. Domestic price stickiness has invalidated earlier expectations of an imminent monetary pivot. This environment pressures local consumer discretionary spending and tightens domestic liquidity.",
         "sentiment": "bear",
-        "reason": "Degrades the structural competitive moat of Alphabet and introduces regulatory compliance risks."
+        "reason": "Korean domestic equities and local currency debt instruments face ongoing valuation headwinds."
       },
       {
-        "title": "US Military Strike on Cuba Raises Geopolitical Tension and Oil Supply Risk",
-        "summary": "The United States executed a military strike on Cuba, with subsequent diplomatic signaling involving regional actors and Taiwan implications. This kinetic action abruptly elevates geopolitical risk premia in the Western Hemisphere and complicates global trade routes. Energy and defense equities will reprice to reflect a permanently higher threat environment.",
-        "sentiment": "neutral",
-        "reason": "Elevates geopolitical risk premia, benefiting defense contractors while introducing volatility to broader equities."
-      },
-      {
-        "title": "Dow and S&P 500 Trigger First Death Crosses Since April 2025",
-        "summary": "Technical momentum indicators deteriorated as the Dow Jones Industrial Average and S&P 500 recorded their first death crosses since mid-2025. This technical breach signals exhaustion among institutional trend-followers and automated systematic strategies. Consequently, institutional rebalancing will likely favor defensive value sectors over high-beta momentum equities.",
-        "sentiment": "bear",
-        "reason": "Triggers systematic selling and institutional rebalancing away from high-beta equities into defensive value."
-      },
-      {
-        "title": "House Democrats Summon Big Tech CEOs for Antitrust and Safety Hearings",
-        "summary": "Congressional leaders have formally called the chief executives of leading artificial intelligence firms to testify in upcoming February hearings. Lawmakers are intensifying scrutiny over safety protocols, market dominance, and monetization practices. Increased regulatory oversight will raise compliance overhead and potentially constrain aggressive product rollouts.",
-        "sentiment": "bear",
-        "reason": "Imposes regulatory compliance overhead and caps valuation upside for mega-cap technology stocks."
-      },
-      {
-        "title": "U.S. Court Blocks Kalshi and Coinbase Perpetual Stock Futures",
-        "summary": "A federal court has issued an injunction halting the launch of perpetual stock futures products by prediction markets and crypto exchanges. The ruling asserts regulatory jurisdiction over synthetic equity instruments, curbing retail access to leveraged derivatives. This legal barrier halts the monetization of prediction market expansion for fintech operators.",
-        "sentiment": "bear",
-        "reason": "Limits product expansion and revenue growth for digital asset platforms and prediction market operators."
-      },
-      {
-        "title": "Korean Domestic Consumption and Facility Investment Contract for Two Consecutive Months",
-        "summary": "Official data confirms that South Korean domestic consumption and facility investments have declined simultaneously for two months amid persistent high inflation and interest rates. Domestic-facing industrial sectors and retail enterprises are facing severe margin compression. Capital allocation should rotate away from domestic cyclical plays toward export-oriented leaders.",
-        "sentiment": "bear",
-        "reason": "Compresses earnings for South Korean domestic cyclicals, retail, and industrial capital goods providers."
-      },
-      {
-        "title": "Moderna Avoids $1.3 Billion Arbutus Patent Liability in U.S. Appeal Victory",
-        "summary": "Moderna successfully overturned a major patent ruling in federal court, evading a $1.3 billion payout related to lipid nanoparticle delivery systems. This legal victory removes a catastrophic balance-sheet overhang that threatened the biotechnology pioneer's cash reserves. Capital markets will reprice Moderna shares to reflect stabilized fundamental solvency.",
+        "title": "Geopolitical Tensions Mount as Trump Weighs Fresh Iran Strikes",
+        "summary": "Reports indicate the Trump administration is actively weighing fresh military strikes against Iran as Hormuz tensions threaten severe regional escalation. Any disruption to the Strait of Hormuz would immediately choke off vital global energy supply routes. Energy markets are currently underpricing the probability of a physical supply shock.",
         "sentiment": "bull",
-        "reason": "Eliminates a massive balance-sheet liability, driving a positive fundamental re-rating for Moderna shares."
+        "reason": "Crude oil futures and defense sector equities provide clear tactical upside in a conflict scenario."
       },
       {
-        "title": "Global Bankers Anticipate Megadeal M&A Surge Heading Into 2027",
-        "summary": "Investment banking syndicates report an expanding pipeline of large-scale corporate transactions slated to drive a merger and acquisition surge. Corporate boards are utilizing balance-sheet cash and stabilizing debt markets to execute strategic consolidation. This activity will generate substantial fee revenue for major advisory institutions and lift undervalued cyclical targets.",
+        "title": "Google Discloses Material Gemini AI Hack Amid Rising Tech Vulnerabilities",
+        "summary": "Google has formally acknowledged that a recent security breach involving its Gemini AI platform was material to the business. The company has withheld specific operational details, leaving the true scope of the code compromise opaque. This incident highlights structural cybersecurity vulnerabilities embedded within rapidly deployed enterprise artificial intelligence models.",
+        "sentiment": "bear",
+        "reason": "Mega-cap tech sentiment and enterprise software deployment timelines face immediate friction."
+      },
+      {
+        "title": "Palantir Deepens Pentagon Ties with AI Revenue Projected to Double",
+        "summary": "Palantir is expanding its entrenched defense contracts, with analysts projecting its Pentagon artificial intelligence revenue to double in 2027. The company continues to solidify its monopoly-like status in military-grade data integration and battlefield software. Federal defense spending priorities are decisively tilting toward automated warfare and intelligence platforms.",
         "sentiment": "bull",
-        "reason": "Boosts fee revenue for tier-one investment banks and provides price support for undervalued corporate targets."
+        "reason": "Defense tech prime contractors and specialized AI software providers offer strong defensive growth characteristics."
+      },
+      {
+        "title": "Australian Equities Head for Worst Annual Gain Since 2014 on Rate Hikes",
+        "summary": "Australian shares are poised to record their smallest annual gain in over a decade as aggressive rate hikes and sticky inflation bite into corporate margins. The local macroeconomic environment has deteriorated under the weight of higher debt-servicing costs. Investors are rotating out of interest-rate-sensitive domestic sectors.",
+        "sentiment": "bear",
+        "reason": "Australian financials and domestic real estate investment trusts face extended earnings stagnation."
+      },
+      {
+        "title": "Gold Suffers Worst Drop Since 2013, Threatening India Lending Industry",
+        "summary": "Gold prices experienced their steepest annual decline in over a decade, sending shockwaves through India's booming gold-backed loan sector. As collateral values plunge, lenders face severe margin calls and rising default rates among borrowers. This credit crunch threatens systemic stability across non-banking financial companies in South Asia.",
+        "sentiment": "bear",
+        "reason": "Precious metals and Indian non-bank financial lenders require immediate risk reduction."
+      },
+      {
+        "title": "Snap Agrees to $500 Million Settlement with State AGs Over Youth Safety",
+        "summary": "Snap has agreed to pay up to $500 million to settle a sprawling investigation by state attorneys general regarding child social media use. The ruling arrives alongside a judicial rejection of tech giants' bids to block California's strict youth safety laws. Regulatory compliance costs and litigation risks for consumer internet platforms are permanently re-rating higher.",
+        "sentiment": "bear",
+        "reason": "Social media advertising platforms face compressed valuation multiples due to expanding regulatory liabilities."
+      },
+      {
+        "title": "Cybersecurity Stocks Positioned to Outperform as AI Breaches Surge",
+        "summary": "Enterprise cybersecurity spending is poised to accelerate sharply in 2027 as recent artificial intelligence-linked breaches prove to be systemic rather than isolated. Corporate boards are elevating cyber defense from an IT expense to a core board-level risk management priority. Demand for automated, AI-driven threat detection platforms is outstripping supply.",
+        "sentiment": "bull",
+        "reason": "Specialized cybersecurity hardware and software vendors will capture robust enterprise IT budget allocation."
       }
     ],
     "keywords": [
+      "#Inflation",
       "#ArtificialIntelligence",
-      "#GeopoliticalRisk",
-      "#FederalReserve"
+      "#Geopolitics"
     ],
-    "marketSentiment": "Equities slide near technical support levels as surging AI infrastructure debt, hawkish Federal Reserve expectations, and escalating geopolitical tensions compress risk appetite."
+    "marketSentiment": "Global capital markets price in a higher-for-longer rate regime as persistent inflation forces central banks to maintain tightening biases against a backdrop of slowing Chinese industrial demand."
   }
 }
