@@ -1,0 +1,95 @@
+{
+  "date": "2027-01-01",
+  "timestamp": "2027-01-01T02:59:10.581Z",
+  "newsCount": 47,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 41,
+    "rating": "fear",
+    "timestamp": "2026-12-31T23:59:57+00:00"
+  },
+  "oneWayIndex": {
+    "score": 44,
+    "direction": "bear",
+    "label": "Moderate Trend",
+    "components": {
+      "adx": 30,
+      "maAlignment": 50,
+      "rsiTrend": 50,
+      "bbWidth": 70,
+      "vix": 20,
+      "volume": 40,
+      "fearGreed": 40
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "US Raises Tariff on Canadian Auto Imports to 35 Percent",
+        "summary": "The United States government has officially escalated trade tensions by increasing tariffs on Canadian automotive imports to 35 percent. This aggressive protectionist move disrupts tightly integrated North American supply chains and immediately compresses margins for major automakers. Capital will rotate away from auto manufacturers with cross-border exposure toward domestic producers and alternative industrial plays.",
+        "sentiment": "bear",
+        "reason": "Compresses margins for the global automotive sector, specifically hurting US and Canadian original equipment manufacturers."
+      },
+      {
+        "title": "Traders Price in Three Federal Reserve Rate Hikes Amid Rising Inflation Risks",
+        "summary": "Interest rate futures indicate that market participants are now aggressively pricing in three Federal Reserve rate hikes by June due to stubborn inflationary pressures. This dramatic repricing upends the previous monetary easing consensus and lifts the entire yield curve. Fixed income yields above 5 percent will continue to draw capital away from richly valued equities.",
+        "sentiment": "bear",
+        "reason": "Drives short-term and intermediate Treasury yields higher, increasing discount rates and pressuring high-multiple equity valuations."
+      },
+      {
+        "title": "Oil Prices Record Biggest Annual Gain in Five Years on Middle East Supply Risks",
+        "summary": "Crude oil futures finished the year with their strongest annual performance in five years as geopolitical friction and potential US strikes against Iran threaten supply. Concurrently, Houthi military actions have deployed mines in the southern Red Sea oil chokepoint, raising physical delivery risks. Energy portfolios must overweight upstream exploration and production companies benefiting from elevated geopolitical risk premiums.",
+        "sentiment": "bull",
+        "reason": "Provides a structural tailwind for global energy producers, upstream oilfield services, and commodity-linked equities."
+      },
+      {
+        "title": "Sovereign Wealth Funds Pivot Capital Away From US Assets Toward Asia and AI",
+        "summary": "Major global sovereign wealth funds are actively trimming their US asset allocations in favor of Asian markets and artificial intelligence infrastructure. This structural shift reflects growing concerns over US fiscal deficits, regulatory volatility, and currency overvaluation. Asset managers must prepare for sustained capital outflows from traditional Western large-cap equities into Eastern technology ecosystems.",
+        "sentiment": "bear",
+        "reason": "Weighs on US dollar liquidity and large-cap equity multiples as foreign capital pools reallocate overseas."
+      },
+      {
+        "title": "Bond Market Flashes Five Percent Warning Sign for Stocks and Economy",
+        "summary": "Benchmark bond yields are signaling severe stress for corporate borrowers and equity valuations as financing costs remain restrictive. The persistent 5 percent threshold acts as a gravitational pull, forcing risk-parity funds to deleverage equity holdings. Investors must rotate out of leveraged balance sheets and focus entirely on cash-generative value stocks.",
+        "sentiment": "bear",
+        "reason": "Raises corporate borrowing costs across the investment-grade and high-yield credit markets, choking earnings growth."
+      },
+      {
+        "title": "Copper Prices Surge Following Implementation of Fifteen Percent Tariff",
+        "summary": "Copper futures experienced their largest single-day jump since mid-2025 immediately following the announcement of a new 15 percent import tariff. This supply bottleneck forces domestic industrial consumers to pay a steep premium for critical electrification materials. Mining conglomerates and physical metal holders will capture significant windfall profits from this structural supply constriction.",
+        "sentiment": "bull",
+        "reason": "Boosts revenues and cash flows for major copper miners and raw material commodity ETFs."
+      },
+      {
+        "title": "Nvidia Suffers Worst Year Since 2022 as Analysts Eye 2027 Rebound",
+        "summary": "Nvidia shares closed out a punishing calendar year, marking their worst performance relative to expectations since 2022. Despite the drawdown, institutional analysts maintain high conviction in a fundamental recovery driven by enterprise artificial intelligence deployments. Market breadth will depend heavily on whether semiconductor bellwethers can reclaim their leadership status.",
+        "sentiment": "bull",
+        "reason": "Creates an attractive entry point for institutional accumulation in high-grade artificial intelligence hardware leaders."
+      },
+      {
+        "title": "US Dollar Posts Strongest Annual Performance in a Decade",
+        "summary": "The US dollar index concluded the year with its most dominant annual gain in ten years, driven by resilient domestic growth and shifting rate differentials. This currency strength punishes multinational corporations with substantial overseas earnings exposure while depressing emerging market currencies. Portfolio managers must hedge foreign currency risk or overweight domestic-focused small-cap indices.",
+        "sentiment": "neutral",
+        "reason": "Reduces international earnings translation for US multinational corporations and pressures emerging market debt."
+      },
+      {
+        "title": "Norfolk Southern Reaches One Hundred Sixty-Five Million Dollar Settlement for Ohio Derailment",
+        "summary": "Norfolk Southern has finalized a $165 million financial settlement to resolve outstanding legal liabilities tied to the 2023 Ohio train derailment. While the cash outflow is substantial, the resolution removes a persistent overhang on the railroad operator's balance sheet. Transport sector investors can now value the equity on operating fundamentals rather than litigation tail risk.",
+        "sentiment": "bull",
+        "reason": "Removes a multi-year legal liability and valuation discount for the specific rail operator."
+      },
+      {
+        "title": "Federal Reserve Injectz Twenty Point Five Billion Dollars via Repo Facility",
+        "summary": "The Federal Reserve executed a $20.5 billion liquidity injection through its repo facility to alleviate year-end funding pressures in the interbank market. This intervention highlights transient cash scarcity and structural collateral bottlenecks within the domestic banking system. Short-term money market funds and primary dealers must navigate elevated funding volatility as quantitative tightening continues.",
+        "sentiment": "neutral",
+        "reason": "Highlights short-term funding market strains and guides money market positioning for year-end liquidity squeezes."
+      }
+    ],
+    "keywords": [
+      "#Tariffs",
+      "#InterestRates",
+      "#Energy"
+    ],
+    "marketSentiment": "Equities face intense downward pressure as aggressive tariff implementation, rising rate hike expectations, and a five percent bond yield warning compress valuation multiples."
+  }
+}
