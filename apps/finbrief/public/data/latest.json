@@ -1,12 +1,12 @@
 {
-  "date": "2027-01-01",
-  "timestamp": "2027-01-01T02:59:10.581Z",
-  "newsCount": 47,
+  "date": "2027-01-02",
+  "timestamp": "2027-01-02T02:47:16.589Z",
+  "newsCount": 48,
   "outputLanguage": "en",
   "fearGreedIndex": {
     "score": 41,
     "rating": "fear",
-    "timestamp": "2026-12-31T23:59:57+00:00"
+    "timestamp": "2027-01-01T01:00:00+00:00"
   },
   "oneWayIndex": {
     "score": 44,
@@ -25,71 +25,71 @@
   "analysis": {
     "topNews": [
       {
-        "title": "US Raises Tariff on Canadian Auto Imports to 35 Percent",
-        "summary": "The United States government has officially escalated trade tensions by increasing tariffs on Canadian automotive imports to 35 percent. This aggressive protectionist move disrupts tightly integrated North American supply chains and immediately compresses margins for major automakers. Capital will rotate away from auto manufacturers with cross-border exposure toward domestic producers and alternative industrial plays.",
+        "title": "US and Israel Launch Airstrikes Against Iran, Sending Oil Prices Higher",
+        "summary": "The United States and Israel launched military airstrikes against Iran, triggering immediate explosions across Tehran and surrounding cities. This military escalation threatens critical Middle Eastern energy infrastructure and key supply corridors. Consequently, global oil prices surged in offshore trading as markets reprice geopolitical risk premia.",
         "sentiment": "bear",
-        "reason": "Compresses margins for the global automotive sector, specifically hurting US and Canadian original equipment manufacturers."
+        "reason": "Geopolitical risk premium immediately penalizes global equities while driving a flight to safety in crude oil and defensive fixed income."
       },
       {
-        "title": "Traders Price in Three Federal Reserve Rate Hikes Amid Rising Inflation Risks",
-        "summary": "Interest rate futures indicate that market participants are now aggressively pricing in three Federal Reserve rate hikes by June due to stubborn inflationary pressures. This dramatic repricing upends the previous monetary easing consensus and lifts the entire yield curve. Fixed income yields above 5 percent will continue to draw capital away from richly valued equities.",
+        "title": "US Raises Tariffs on Canadian Autos to 35% and Copper to 15%",
+        "summary": "The US administration escalated trade tensions by imposing a 35% tariff on Canadian automotive imports and a 15% levy on copper. These protectionist measures disrupt deeply integrated North American supply chains and industrial input costs. Automotive manufacturers and industrial consumers face immediate margin compression and higher input expenses.",
         "sentiment": "bear",
-        "reason": "Drives short-term and intermediate Treasury yields higher, increasing discount rates and pressuring high-multiple equity valuations."
+        "reason": "Cross-border supply chain disruption directly impacts automotive OEM margins and industrial manufacturing cost structures."
       },
       {
-        "title": "Oil Prices Record Biggest Annual Gain in Five Years on Middle East Supply Risks",
-        "summary": "Crude oil futures finished the year with their strongest annual performance in five years as geopolitical friction and potential US strikes against Iran threaten supply. Concurrently, Houthi military actions have deployed mines in the southern Red Sea oil chokepoint, raising physical delivery risks. Energy portfolios must overweight upstream exploration and production companies benefiting from elevated geopolitical risk premiums.",
-        "sentiment": "bull",
-        "reason": "Provides a structural tailwind for global energy producers, upstream oilfield services, and commodity-linked equities."
-      },
-      {
-        "title": "Sovereign Wealth Funds Pivot Capital Away From US Assets Toward Asia and AI",
-        "summary": "Major global sovereign wealth funds are actively trimming their US asset allocations in favor of Asian markets and artificial intelligence infrastructure. This structural shift reflects growing concerns over US fiscal deficits, regulatory volatility, and currency overvaluation. Asset managers must prepare for sustained capital outflows from traditional Western large-cap equities into Eastern technology ecosystems.",
-        "sentiment": "bear",
-        "reason": "Weighs on US dollar liquidity and large-cap equity multiples as foreign capital pools reallocate overseas."
-      },
-      {
-        "title": "Bond Market Flashes Five Percent Warning Sign for Stocks and Economy",
-        "summary": "Benchmark bond yields are signaling severe stress for corporate borrowers and equity valuations as financing costs remain restrictive. The persistent 5 percent threshold acts as a gravitational pull, forcing risk-parity funds to deleverage equity holdings. Investors must rotate out of leveraged balance sheets and focus entirely on cash-generative value stocks.",
-        "sentiment": "bear",
-        "reason": "Raises corporate borrowing costs across the investment-grade and high-yield credit markets, choking earnings growth."
-      },
-      {
-        "title": "Copper Prices Surge Following Implementation of Fifteen Percent Tariff",
-        "summary": "Copper futures experienced their largest single-day jump since mid-2025 immediately following the announcement of a new 15 percent import tariff. This supply bottleneck forces domestic industrial consumers to pay a steep premium for critical electrification materials. Mining conglomerates and physical metal holders will capture significant windfall profits from this structural supply constriction.",
-        "sentiment": "bull",
-        "reason": "Boosts revenues and cash flows for major copper miners and raw material commodity ETFs."
-      },
-      {
-        "title": "Nvidia Suffers Worst Year Since 2022 as Analysts Eye 2027 Rebound",
-        "summary": "Nvidia shares closed out a punishing calendar year, marking their worst performance relative to expectations since 2022. Despite the drawdown, institutional analysts maintain high conviction in a fundamental recovery driven by enterprise artificial intelligence deployments. Market breadth will depend heavily on whether semiconductor bellwethers can reclaim their leadership status.",
-        "sentiment": "bull",
-        "reason": "Creates an attractive entry point for institutional accumulation in high-grade artificial intelligence hardware leaders."
-      },
-      {
-        "title": "US Dollar Posts Strongest Annual Performance in a Decade",
-        "summary": "The US dollar index concluded the year with its most dominant annual gain in ten years, driven by resilient domestic growth and shifting rate differentials. This currency strength punishes multinational corporations with substantial overseas earnings exposure while depressing emerging market currencies. Portfolio managers must hedge foreign currency risk or overweight domestic-focused small-cap indices.",
+        "title": "New York's RAISE Act Takes Effect, Regulating Major AI Developers",
+        "summary": "New York state's RAISE Act officially went into effect, establishing direct regulatory oversight over major artificial intelligence developers including OpenAI, Anthropic, Google, and Meta. This statute imposes strict compliance frameworks on foundational model development and deployment within a major economic jurisdiction. Technology conglomerates must allocate substantial resources toward regulatory compliance, setting a precedent for federal oversight.",
         "sentiment": "neutral",
-        "reason": "Reduces international earnings translation for US multinational corporations and pressures emerging market debt."
+        "reason": "Heightened regulatory friction increases compliance costs for mega-cap technology firms developing frontier AI models."
       },
       {
-        "title": "Norfolk Southern Reaches One Hundred Sixty-Five Million Dollar Settlement for Ohio Derailment",
-        "summary": "Norfolk Southern has finalized a $165 million financial settlement to resolve outstanding legal liabilities tied to the 2023 Ohio train derailment. While the cash outflow is substantial, the resolution removes a persistent overhang on the railroad operator's balance sheet. Transport sector investors can now value the equity on operating fundamentals rather than litigation tail risk.",
-        "sentiment": "bull",
-        "reason": "Removes a multi-year legal liability and valuation discount for the specific rail operator."
+        "title": "US Stocks Stumble to Fourth Consecutive Decline to End 2026",
+        "summary": "US equity markets finished the final trading sessions of 2026 with consecutive losses, capping a weak year-end close without a traditional Santa Claus rally. This downward momentum reflects profit-taking and cautious positioning ahead of incoming macroeconomic data releases. Institutional portfolios are entering the new year with reduced risk appetite and defensive asset allocations.",
+        "sentiment": "bear",
+        "reason": "Weak year-end momentum spills over into early January trading, depressing valuations across broad market indices."
       },
       {
-        "title": "Federal Reserve Injectz Twenty Point Five Billion Dollars via Repo Facility",
-        "summary": "The Federal Reserve executed a $20.5 billion liquidity injection through its repo facility to alleviate year-end funding pressures in the interbank market. This intervention highlights transient cash scarcity and structural collateral bottlenecks within the domestic banking system. Short-term money market funds and primary dealers must navigate elevated funding volatility as quantitative tightening continues.",
+        "title": "Retail Investors Allocate Heavily to Fixed Income Over US Equities",
+        "summary": "Retail investors channelized capital predominantly into fixed income instruments rather than US equities during the final month of 2026. This rotation highlights a growing yield-chasing behavior and risk aversion among household portfolios following an extended market run. Fixed income demand remains robust as retail participants lock in elevated yields before anticipated monetary easing.",
         "sentiment": "neutral",
-        "reason": "Highlights short-term funding market strains and guides money market positioning for year-end liquidity squeezes."
+        "reason": "Sustained retail capital flows into bonds rather than equities signal lingering caution toward risk asset valuations."
+      },
+      {
+        "title": "Sovereign Wealth Funds Rotate Capital Out of US Equities Toward AI and Asia",
+        "summary": "Major sovereign wealth funds are actively trimming their US equity allocations in favor of targeted Asian markets and artificial intelligence infrastructure. This structural reallocation reflects a desire for geographic diversification and exposure to high-growth technological frontiers. Capital flows are shifting away from traditional US large-cap benchmarks toward specialized regional and thematic assets.",
+        "sentiment": "neutral",
+        "reason": "Macro capital flows are fragmenting, with sovereign entities favoring Asian growth markets and specialized AI infrastructure over broad US exposure."
+      },
+      {
+        "title": "China's BYD Reports Weakest Annual Sales Growth in Six Years",
+        "summary": "BYD posted its weakest annual sales growth in six years as domestic and international automotive competition intensifies significantly. Price wars and margin pressures are eroding profitability across the electric vehicle manufacturing sector. This deceleration confirms broader overcapacity and slowing adoption curves within the global EV market.",
+        "sentiment": "bear",
+        "reason": "Intensifying price competition in the electric vehicle sector compresses margins for battery and auto manufacturers."
+      },
+      {
+        "title": "North Korean Economy Stays Afloat Through Uneven Ties With Russia and China",
+        "summary": "Economic analysis indicates that North Korea's state economy remains supported primarily by deepening bilateral trade ties with Russia and China. However, these economic gains remain highly uneven and restricted to targeted sectors. This geopolitical alignment solidifies alternate economic blocs outside traditional Western financial systems.",
+        "sentiment": "neutral",
+        "reason": "Bilateral trade dependencies reinforce geopolitical fragmentation without generating direct investable market opportunities."
+      },
+      {
+        "title": "Strongest El Niño in Decades Threatens Global Shipping and Food Prices",
+        "summary": "Meteorological conditions indicate the arrival of the strongest El Niño cycle in decades, threatening global agricultural yields and maritime logistics. These environmental disruptions will likely drive up shipping rates and agricultural commodity prices in the coming quarters. Consumer staples and logistics firms face operational headwinds and inflationary cost pressures.",
+        "sentiment": "bear",
+        "reason": "Agricultural and logistics disruptions will inflate input costs for consumer staples and supply chain operators."
+      },
+      {
+        "title": "Binance Wallet Suspends Crypto Relay Services Following Security Incident",
+        "summary": "Binance Wallet temporarily suspended its crypto relay services in response to a sudden security breach. This technical disruption highlights ongoing vulnerabilities within decentralized finance and digital asset custody infrastructure. Digital asset markets experienced immediate downward price pressure as risk aversion spread across tokens.",
+        "sentiment": "bear",
+        "reason": "Custody security incidents trigger immediate liquidity contraction and downside volatility across cryptocurrency assets."
       }
     ],
     "keywords": [
-      "#Tariffs",
-      "#InterestRates",
-      "#Energy"
+      "#GeopoliticalRisk",
+      "#TariffEscalation",
+      "#AIRegulation"
     ],
-    "marketSentiment": "Equities face intense downward pressure as aggressive tariff implementation, rising rate hike expectations, and a five percent bond yield warning compress valuation multiples."
+    "marketSentiment": "Global equities face severe risk-off pressure driven by US-Iran military escalation, aggressive trade tariffs, and defensive positioning."
   }
 }

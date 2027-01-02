@@ -1,0 +1,95 @@
+{
+  "date": "2027-01-02",
+  "timestamp": "2027-01-02T02:47:16.589Z",
+  "newsCount": 48,
+  "outputLanguage": "en",
+  "fearGreedIndex": {
+    "score": 41,
+    "rating": "fear",
+    "timestamp": "2027-01-01T01:00:00+00:00"
+  },
+  "oneWayIndex": {
+    "score": 44,
+    "direction": "bear",
+    "label": "Moderate Trend",
+    "components": {
+      "adx": 30,
+      "maAlignment": 50,
+      "rsiTrend": 50,
+      "bbWidth": 70,
+      "vix": 20,
+      "volume": 40,
+      "fearGreed": 40
+    }
+  },
+  "analysis": {
+    "topNews": [
+      {
+        "title": "US and Israel Launch Airstrikes Against Iran, Sending Oil Prices Higher",
+        "summary": "The United States and Israel launched military airstrikes against Iran, triggering immediate explosions across Tehran and surrounding cities. This military escalation threatens critical Middle Eastern energy infrastructure and key supply corridors. Consequently, global oil prices surged in offshore trading as markets reprice geopolitical risk premia.",
+        "sentiment": "bear",
+        "reason": "Geopolitical risk premium immediately penalizes global equities while driving a flight to safety in crude oil and defensive fixed income."
+      },
+      {
+        "title": "US Raises Tariffs on Canadian Autos to 35% and Copper to 15%",
+        "summary": "The US administration escalated trade tensions by imposing a 35% tariff on Canadian automotive imports and a 15% levy on copper. These protectionist measures disrupt deeply integrated North American supply chains and industrial input costs. Automotive manufacturers and industrial consumers face immediate margin compression and higher input expenses.",
+        "sentiment": "bear",
+        "reason": "Cross-border supply chain disruption directly impacts automotive OEM margins and industrial manufacturing cost structures."
+      },
+      {
+        "title": "New York's RAISE Act Takes Effect, Regulating Major AI Developers",
+        "summary": "New York state's RAISE Act officially went into effect, establishing direct regulatory oversight over major artificial intelligence developers including OpenAI, Anthropic, Google, and Meta. This statute imposes strict compliance frameworks on foundational model development and deployment within a major economic jurisdiction. Technology conglomerates must allocate substantial resources toward regulatory compliance, setting a precedent for federal oversight.",
+        "sentiment": "neutral",
+        "reason": "Heightened regulatory friction increases compliance costs for mega-cap technology firms developing frontier AI models."
+      },
+      {
+        "title": "US Stocks Stumble to Fourth Consecutive Decline to End 2026",
+        "summary": "US equity markets finished the final trading sessions of 2026 with consecutive losses, capping a weak year-end close without a traditional Santa Claus rally. This downward momentum reflects profit-taking and cautious positioning ahead of incoming macroeconomic data releases. Institutional portfolios are entering the new year with reduced risk appetite and defensive asset allocations.",
+        "sentiment": "bear",
+        "reason": "Weak year-end momentum spills over into early January trading, depressing valuations across broad market indices."
+      },
+      {
+        "title": "Retail Investors Allocate Heavily to Fixed Income Over US Equities",
+        "summary": "Retail investors channelized capital predominantly into fixed income instruments rather than US equities during the final month of 2026. This rotation highlights a growing yield-chasing behavior and risk aversion among household portfolios following an extended market run. Fixed income demand remains robust as retail participants lock in elevated yields before anticipated monetary easing.",
+        "sentiment": "neutral",
+        "reason": "Sustained retail capital flows into bonds rather than equities signal lingering caution toward risk asset valuations."
+      },
+      {
+        "title": "Sovereign Wealth Funds Rotate Capital Out of US Equities Toward AI and Asia",
+        "summary": "Major sovereign wealth funds are actively trimming their US equity allocations in favor of targeted Asian markets and artificial intelligence infrastructure. This structural reallocation reflects a desire for geographic diversification and exposure to high-growth technological frontiers. Capital flows are shifting away from traditional US large-cap benchmarks toward specialized regional and thematic assets.",
+        "sentiment": "neutral",
+        "reason": "Macro capital flows are fragmenting, with sovereign entities favoring Asian growth markets and specialized AI infrastructure over broad US exposure."
+      },
+      {
+        "title": "China's BYD Reports Weakest Annual Sales Growth in Six Years",
+        "summary": "BYD posted its weakest annual sales growth in six years as domestic and international automotive competition intensifies significantly. Price wars and margin pressures are eroding profitability across the electric vehicle manufacturing sector. This deceleration confirms broader overcapacity and slowing adoption curves within the global EV market.",
+        "sentiment": "bear",
+        "reason": "Intensifying price competition in the electric vehicle sector compresses margins for battery and auto manufacturers."
+      },
+      {
+        "title": "North Korean Economy Stays Afloat Through Uneven Ties With Russia and China",
+        "summary": "Economic analysis indicates that North Korea's state economy remains supported primarily by deepening bilateral trade ties with Russia and China. However, these economic gains remain highly uneven and restricted to targeted sectors. This geopolitical alignment solidifies alternate economic blocs outside traditional Western financial systems.",
+        "sentiment": "neutral",
+        "reason": "Bilateral trade dependencies reinforce geopolitical fragmentation without generating direct investable market opportunities."
+      },
+      {
+        "title": "Strongest El Niño in Decades Threatens Global Shipping and Food Prices",
+        "summary": "Meteorological conditions indicate the arrival of the strongest El Niño cycle in decades, threatening global agricultural yields and maritime logistics. These environmental disruptions will likely drive up shipping rates and agricultural commodity prices in the coming quarters. Consumer staples and logistics firms face operational headwinds and inflationary cost pressures.",
+        "sentiment": "bear",
+        "reason": "Agricultural and logistics disruptions will inflate input costs for consumer staples and supply chain operators."
+      },
+      {
+        "title": "Binance Wallet Suspends Crypto Relay Services Following Security Incident",
+        "summary": "Binance Wallet temporarily suspended its crypto relay services in response to a sudden security breach. This technical disruption highlights ongoing vulnerabilities within decentralized finance and digital asset custody infrastructure. Digital asset markets experienced immediate downward price pressure as risk aversion spread across tokens.",
+        "sentiment": "bear",
+        "reason": "Custody security incidents trigger immediate liquidity contraction and downside volatility across cryptocurrency assets."
+      }
+    ],
+    "keywords": [
+      "#GeopoliticalRisk",
+      "#TariffEscalation",
+      "#AIRegulation"
+    ],
+    "marketSentiment": "Global equities face severe risk-off pressure driven by US-Iran military escalation, aggressive trade tariffs, and defensive positioning."
+  }
+}
